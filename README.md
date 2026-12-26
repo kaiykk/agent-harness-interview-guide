@@ -7,7 +7,7 @@
 聊天记录里的总结会随上下文失忆，传统“论文搬运清单”则容易沦为死链坟场。本仓库直接用 **Harness Engineering** 理念运营自己：
 - **冷打开独立可读**：任意点开一篇 Markdown，不依赖历史聊天背景，用通用工程语言 5–10 分钟吃透核心因果。
 - **问题驱动的双向证据网**：每道高职级（50–80K）面试拷问，均锚定一手论文实证、大厂线上账单与可运行实验代码。
-- **外置机械门禁 + 冷读者盲审**：每次提交均经过 [verify_handbook.py](scripts/verify_handbook.py) 自动化质检（死链、聊天残余词、套话过滤、口播时长 ≤ 60 秒、Lab 实跑验真）与独立冷读者审查。
+- **外置机械门禁 + 双独立裁判盲审**：每次提交均经过 [verify_handbook.py](scripts/verify_handbook.py) 自动化质检（死链、聊天残余词、套话过滤、Frontmatter 图谱与防陈旧校验、口播时长 ≤ 60 秒、Lab 实跑验真），并由**冷读者裁判 + 一手溯源/80K 面试官裁判**双盲把关。
 
 ---
 
@@ -25,18 +25,18 @@
    - `[Survey]` [arXiv:2606.20683 · 从问答到任务完成：Agent 系统与 Harness 设计综述](02-papers/surveys/2606.20683-agent-harness-survey.md)
 3. **业界生产实践复盘**
    - `[上下文压缩]` [腾讯 MUR AI · 六大 Agent 上下文压缩横评与四级水位线实战](03-industry-cases/tencent-mur-context-compaction.md)
-4. **可运行最小复现实验（100 行代码验真）**
-   - `[Lab 01]` [KV Cache 滑窗击穿 vs 单调边界成本模拟器](05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
+4. **可运行最小复现实验（轻量 Python 脚本验真）**
+   - `[Lab 01]` [KV Cache 滑窗击穿 vs 双阈值单调滞回成本模拟器](05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 
 ---
 
 ## 本地运行门禁与实验
 
 ```bash
-# 运行全库机械质检（含死链、冷打开、Frontmatter 知识图谱双向校验、口播估时与 Lab 实跑）
-python scripts/verify_handbook.py --write-graph --garden
+# 运行全库机械质检（含死链、冷打开、Frontmatter 知识图谱双向与防陈旧校验、口播估时与 Lab 实跑）
+python scripts/verify_handbook.py --write-graph --check-graph --garden
 
-# 单独运行 Lab 01 成本模拟器
+# 单独运行 Lab 01 成本模拟器（可选叠加 --simulate-ttl 模拟跨轮 5 分钟缓存失效）
 python 05-labs/lab01-kv-cache-sliding-vs-monotonic/run_lab.py
 ```
 
