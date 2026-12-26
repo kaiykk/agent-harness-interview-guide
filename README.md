@@ -33,11 +33,11 @@
 ## 本地运行门禁与实验
 
 ```bash
-# 运行全库机械质检（含死链、冷打开检查、口播估时与全部 Lab 实跑）
-python scripts/verify_handbook.py
+# 运行全库机械质检（含死链、冷打开、Frontmatter 知识图谱双向校验、口播估时与 Lab 实跑）
+python scripts/verify_handbook.py --write-graph --garden
 
 # 单独运行 Lab 01 成本模拟器
 python 05-labs/lab01-kv-cache-sliding-vs-monotonic/run_lab.py
 ```
 
-仓库协作与演进规范见 [AGENTS.md](AGENTS.md)，当前进度见 [PROGRESS.md](PROGRESS.md)。
+仓库协作与双裁判规范见 [AGENTS.md](AGENTS.md)，服务器端真源码解剖与重型 Lab 交接见 [HANDOFF_SERVER_LABS.md](HANDOFF_SERVER_LABS.md)，机器可读知识图谱见 [docs-graph.json](docs-graph.json)，当前进度见 [PROGRESS.md](PROGRESS.md)。

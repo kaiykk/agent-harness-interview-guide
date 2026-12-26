@@ -1,3 +1,12 @@
+---
+id: Q01
+type: question
+harness_layers: [I_obs, C, L, I_act, S, V]
+concepts: [harness, trajectory, context-rot, kv-cache, oracle, oracle-control, ablation]
+answers_questions: []
+status: verified
+---
+
 # Q01｜既然大模型越来越强，Agent 性能瓶颈到底在底座模型、外部 Harness，还是两者的耦合？
 
 > **适用面试场景**：AI Agent 算法 / 系统架构师一面与终面高频灵魂拷问。面试官本质在测你：**有没有真实长程 Agent 落地体感？能不能用证据讲清“模型能力”与“工程控制面”的边界，而不是喊空洞口号？**

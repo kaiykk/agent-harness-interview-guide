@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "glossary_concept_count": 35,
+  "node_count": 4,
+  "nodes": {
+    "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
+      "id": "Q01",
+      "type": "question",
+      "concepts": [
+        "harness",
+        "trajectory",
+        "context-rot",
+        "kv-cache",
+        "oracle",
+        "oracle-control",
+        "ablation"
+      ],
+      "answers_questions": [],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/GLOSSARY.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/tencent-mur-context-compaction.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/tencent-mur-context-compaction.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "README.md"
+      ]
+    },
+    "01-foundations/01-four-paradigms-and-six-layers.md": {
+      "id": "F01",
+      "type": "foundation",
+      "concepts": [
+        "harness",
+        "context-rot",
+        "ablation",
+        "monotonic-boundary",
+        "kv-cache",
+        "react"
+      ],
+      "answers_questions": [
+        "Q01"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/GLOSSARY.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/tencent-mur-context-compaction.md"
+      ],
+      "inbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "HANDOFF_SERVER_LABS.md",
+        "README.md"
+      ]
+    },
+    "02-papers/surveys/2606.20683-agent-harness-survey.md": {
+      "id": "P-2606-20683",
+      "type": "paper",
+      "concepts": [
+        "harness",
+        "trajectory",
+        "oracle",
+        "steelman"
+      ],
+      "answers_questions": [
+        "Q01"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/tencent-mur-context-compaction.md"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "README.md"
+      ]
+    },
+    "03-industry-cases/tencent-mur-context-compaction.md": {
+      "id": "C-tencent-mur-compaction",
+      "type": "case",
+      "concepts": [
+        "context-rot",
+        "stub",
+        "monotonic-boundary",
+        "incremental-summary",
+        "object-storage",
+        "fallback",
+        "sse-observability",
+        "kv-cache"
+      ],
+      "answers_questions": [
+        "Q01"
+      ],
+      "harness_layers": [
+        "C",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/GLOSSARY.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "README.md"
+      ]
+    }
+  }
+}

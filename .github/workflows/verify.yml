@@ -18,5 +18,5 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run mechanical quality gate and labs
-        run: python scripts/verify_handbook.py
+      - name: Run mechanical quality gate, knowledge graph check, and labs
+        run: python scripts/verify_handbook.py --garden

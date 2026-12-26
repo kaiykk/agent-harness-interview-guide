@@ -1,3 +1,12 @@
+---
+id: C-tencent-mur-compaction
+type: case
+harness_layers: [C, S, V]
+concepts: [context-rot, stub, monotonic-boundary, incremental-summary, object-storage, fallback, sse-observability, kv-cache]
+answers_questions: [Q01]
+status: verified
+---
+
 # 腾讯 MUR AI｜六大 Agent 上下文压缩横评与四级水位线实战
 
 > - **一手来源**：腾讯技术工程《横向拆解 Claude Code、Codex 等六大 Agent 上下文压缩策略后，我们做了第 7 个》（MUR AI 用研云端多用户 Agent 团队）

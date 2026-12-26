@@ -1,3 +1,12 @@
+---
+id: F01
+type: foundation
+harness_layers: [I_obs, C, L, I_act, S, V]
+concepts: [harness, context-rot, ablation, monotonic-boundary, kv-cache, react]
+answers_questions: [Q01]
+status: verified
+---
+
 # Agent 工程四阶段演进与执行 Harness 六大耦合职责
 
 > **定位**：本手册的全局坐标系（[术语总表](GLOSSARY.md)）。无论读论文、拆大厂实战还是答系统设计题，所有零散技术点都可以直接放进下面两套坐标里定位。
