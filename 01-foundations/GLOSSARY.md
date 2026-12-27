@@ -65,6 +65,23 @@
 - **所属领域**：后端缓存与 LLM API 计费
 - **大白话**：一条缓存在内存中被允许存活的最长时间，超时后自动失效清除。在 Agent 场景里有两层常见 TTL：一是模型服务商侧的 **Prompt Cache TTL**（如 Anthropic 默认 5 分钟、可选 1 小时）；二是业务侧 **Redis 截断决策缓存 TTL**（若过短，用户跨时段返回重算截断会导致历史视图变化）。
 
+<a id="logit-masking"></a>
+### 动作遮蔽与响应预填充（Logit Masking vs Response Prefill）
+- **所属领域**：LLM 解码控制与工具路由
+- **大白话**：为了不通过动态增删工具定义来破坏前缀缓存，把完整工具列表固定在提示词前部不动，改为在解码阶段约束动作空间。注意两者机制不同：
+  1. **Logit 遮蔽 / 约束解码（Logit Masking / Constrained Decoding）**：在每一步采样前修改词表原始打分（`logits`），配合有限状态机（如 `xgrammar` / `Outlines`）按完整语法逐 token 屏蔽非法词，能表达任意白名单、黑名单（禁止某组工具）与多组并集。
+  2. **响应预填充（Response Prefill）**：在开源原始模板（如 Hermes）下预先填入回复开头前缀（如 `{"name": "browser_`），无需有状态 logits 处理器即可低成本强制单一正向工具前缀，但无法表达排除规则或多组并集，且受限于商业 API 支持度与 BPE 分词边界（Token Healing，即分词边界修复）。
+
+<a id="reversible-compression"></a>
+### 可恢复压缩（Reversible Compression）
+- **所属领域**：上下文工程与外部记忆
+- **大白话**：清理上下文中的冗长正文（如网页全文、大文件内容）时，不彻底丢弃信息，而是将抓取快照或完整日志持久化到沙盒文件系统或对象存储，上下文中保留不可变快照路径（而非仅留易变或带鉴权的在线 URL），需要时 Agent 可按路径再次准确读取。
+
+<a id="attention-recitation"></a>
+### 尾端复述（Attention Recitation）
+- **所属领域**：上下文工程与长程规划
+- **大白话**：模型对上下文开头和最末尾关注度最高、中段容易遗忘（Lost-in-the-Middle）。通过周期性更新并重写待办清单（如 `todo.md`），把全局目标和进度不断推到上下文最末尾的近期注意力热区，防止长链路跑偏。
+
 ## 三、云端多租户与后端基础
 
 <a id="object-storage"></a>

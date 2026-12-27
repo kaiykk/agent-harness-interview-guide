@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 16,
-  "node_count": 5,
+  "glossary_concept_count": 19,
+  "node_count": 7,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -29,6 +29,7 @@
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
@@ -45,8 +46,70 @@
         "00-interview-questions/INDEX.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "README.md"
+      ]
+    },
+    "00-interview-questions/Q02-kv-cache-and-compaction.md": {
+      "id": "Q02",
+      "type": "question",
+      "concepts": [
+        "harness",
+        "context-rot",
+        "kv-cache",
+        "stub",
+        "monotonic-boundary",
+        "incremental-summary",
+        "ttl",
+        "logit-masking",
+        "reversible-compression",
+        "attention-recitation",
+        "object-storage",
+        "fallback",
+        "sse-observability",
+        "ablation"
+      ],
+      "answers_questions": [],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/manus-context-engineering.md",
+        "03-industry-cases/tencent-mur-context-compaction.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+      ],
+      "glossary_body_refs": [
+        "ablation",
+        "attention-recitation",
+        "context-rot",
+        "fallback",
+        "harness",
+        "incremental-summary",
+        "kv-cache",
+        "logit-masking",
+        "monotonic-boundary",
+        "object-storage",
+        "reversible-compression",
+        "sse-observability",
+        "stub",
+        "ttl"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "03-industry-cases/manus-context-engineering.md",
+        "03-industry-cases/tencent-mur-context-compaction.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -59,7 +122,8 @@
         "ablation",
         "monotonic-boundary",
         "kv-cache",
-        "react"
+        "react",
+        "logit-masking"
       ],
       "answers_questions": [
         "Q01"
@@ -75,8 +139,10 @@
       "status": "verified",
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md"
       ],
       "glossary_body_refs": [
@@ -84,11 +150,13 @@
         "context-rot",
         "harness",
         "kv-cache",
+        "logit-masking",
         "monotonic-boundary",
         "react"
       ],
       "inbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "HANDOFF_SERVER_LABS.md",
         "README.md"
@@ -138,6 +206,57 @@
         "README.md"
       ]
     },
+    "03-industry-cases/manus-context-engineering.md": {
+      "id": "C-manus-context-engineering",
+      "type": "case",
+      "concepts": [
+        "harness",
+        "kv-cache",
+        "context-rot",
+        "logit-masking",
+        "reversible-compression",
+        "attention-recitation",
+        "ttl",
+        "steelman"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q02"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/tencent-mur-context-compaction.md"
+      ],
+      "glossary_body_refs": [
+        "attention-recitation",
+        "context-rot",
+        "harness",
+        "kv-cache",
+        "logit-masking",
+        "reversible-compression",
+        "steelman",
+        "ttl"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
     "03-industry-cases/tencent-mur-context-compaction.md": {
       "id": "C-tencent-mur-compaction",
       "type": "case",
@@ -154,7 +273,8 @@
         "steelman"
       ],
       "answers_questions": [
-        "Q01"
+        "Q01",
+        "Q02"
       ],
       "harness_layers": [
         "C",
@@ -164,6 +284,7 @@
       "status": "verified",
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
@@ -182,8 +303,10 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/manus-context-engineering.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
         "README.md"
       ]
@@ -198,7 +321,8 @@
         "ttl"
       ],
       "answers_questions": [
-        "Q01"
+        "Q01",
+        "Q02"
       ],
       "harness_layers": [
         "C",
@@ -207,7 +331,9 @@
       "status": "verified",
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
+        "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md"
       ],
       "glossary_body_refs": [
@@ -217,6 +343,7 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "README.md"
       ]

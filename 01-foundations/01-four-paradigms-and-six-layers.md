@@ -2,7 +2,7 @@
 id: F01
 type: foundation
 harness_layers: [I_obs, C, L, I_act, S, V]
-concepts: [harness, context-rot, ablation, monotonic-boundary, kv-cache, react]
+concepts: [harness, context-rot, ablation, monotonic-boundary, kv-cache, react, logit-masking]
 answers_questions: [Q01]
 status: verified
 ---
@@ -58,7 +58,7 @@ $$\mathcal{H} = \langle \mathcal{I}_{\mathrm{obs}},\ \mathcal{C},\ \mathcal{L},\
 | **1. 观测接口（Observation Interface, $\mathcal{I}_{\mathrm{obs}}$）** | 外部世界哪些信号暴露给模型、渲染成什么粒度？ | 终端输出截断、网页 DOM（文档对象模型）快照与截图、结构化日志/指标查询（避免原始噪音淹没决策信号） |
 | **2. 上下文管理（Context Manager, $\mathcal{C}$）** | 有限窗口里留什么、压什么、怎么保住缓存？ | 基于 API 真实 token 计数的分级压缩、[单调边界与双阈值滞回](GLOSSARY.md#monotonic-boundary)保 [KV Cache](GLOSSARY.md#kv-cache)、保护最近几轮对话与用户原文 |
 | **3. 控制循环（Control Loop, $\mathcal{L}$）** | 任务怎么推进、何时拆步、何时停止或重试？ | [ReAct](GLOSSARY.md#react) 原子循环、显式 TODO 规划、步数/预算熔断、Subagent 隔离（子任务独立上下文） |
-| **4. 动作接口（Action Interface, $\mathcal{I}_{\mathrm{act}}$）** | 模型能调用哪些工具、参数怎么约束？ | 原生 Tool Calling、MCP（模型上下文协议）、CodeAct（写脚本合并多步操作）、工具遮蔽（保留固定工具定义在前缀中，仅在解码或路由层屏蔽不可用工具，避免改动前缀缓存） |
+| **4. 动作接口（Action Interface, $\mathcal{I}_{\mathrm{act}}$）** | 模型能调用哪些工具、参数怎么约束？ | 原生 Tool Calling、MCP（模型上下文协议）、CodeAct（写脚本合并多步操作）、[工具遮蔽](GLOSSARY.md#logit-masking)而非动态删定义（避免修改工具 schema 破坏前缀缓存） |
 | **5. 状态与产物存储（State & Artifact Store, $\mathcal{S}$）** | 单会话外置大产物和跨会话长期经验存哪里？ | 沙箱文件系统外置（留回取路径）、长期记忆分层隔离与软更新（版本化标记失效而非物理覆盖）、跨实例状态持久化 |
 | **6. 验证与治理（Verification & Governance, $\mathcal{V}$）** | 怎么防止模型自卖自夸、跑偏和越权？ | 动作前权限/沙盒门控、自动化测试/Linter 校验、独立裁判（Evaluator）、多租户隔离与白盒可观测性 |
 
@@ -69,5 +69,7 @@ $$\mathcal{H} = \langle \mathcal{I}_{\mathrm{obs}},\ \mathcal{C},\ \mathcal{L},\
 ## 延伸阅读
 
 - [Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](../00-interview-questions/Q01-model-vs-harness-bottleneck.md)
+- [Q02 · 单会话上下文压缩怎么防止成本爆炸与模型失忆？](../00-interview-questions/Q02-kv-cache-and-compaction.md)
 - [arXiv:2606.20683 综述反向拆装](../02-papers/surveys/2606.20683-agent-harness-survey.md)
+- [Manus 上下文工程六大实战原则](../03-industry-cases/manus-context-engineering.md)
 - [腾讯 MUR AI 上下文压缩实战](../03-industry-cases/tencent-mur-context-compaction.md)

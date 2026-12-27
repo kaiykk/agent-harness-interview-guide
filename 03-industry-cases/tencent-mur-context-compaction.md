@@ -3,7 +3,7 @@ id: C-tencent-mur-compaction
 type: case
 harness_layers: [C, S, V]
 concepts: [context-rot, stub, monotonic-boundary, incremental-summary, object-storage, fallback, sse-observability, kv-cache, ttl, steelman]
-answers_questions: [Q01]
+answers_questions: [Q01, Q02]
 status: verified
 ---
 
@@ -11,7 +11,7 @@ status: verified
 
 > - **一手来源**：腾讯技术工程《横向拆解 Claude Code、Codex 等六大 Agent 上下文压缩策略后，我们做了第 7 个》（MUR AI 用研云端多用户 Agent 团队）
 > - **系统定位**：聚焦执行 Harness 六层职责中的 **上下文管理（$\mathcal{C}$）+ 状态存储（$\mathcal{S}$）**，用真实生产账单揭示单会话长任务的压缩架构与云端多租户改造。
-> - **对应面试真题**：[Q01 · 模型与 Harness 耦合瓶颈](../00-interview-questions/Q01-model-vs-harness-bottleneck.md) · 配套实验：[Lab 01 滑窗击穿 vs 双阈值滞回成本模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
+> - **对应面试真题**：[Q01 · 模型与 Harness 耦合瓶颈](../00-interview-questions/Q01-model-vs-harness-bottleneck.md) · [Q02 · 单会话上下文压缩防爆与防失忆](../00-interview-questions/Q02-kv-cache-and-compaction.md) · 配套实验：[Lab 01 滑窗击穿 vs 双阈值滞回成本模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 
 ---
 

@@ -3,7 +3,7 @@ id: L01
 type: lab
 harness_layers: [C, S]
 concepts: [kv-cache, stub, monotonic-boundary, ttl]
-answers_questions: [Q01]
+answers_questions: [Q01, Q02]
 status: verified
 ---
 
@@ -56,4 +56,6 @@ monotonic_hysteresis  |    109,760 |        0 |        11.56 |          0.41 |  
 ## 关联阅读
 
 - [腾讯 MUR AI 四级水位线上下文压缩实战](../../03-industry-cases/tencent-mur-context-compaction.md)
+- [Manus 上下文工程六大实战原则](../../03-industry-cases/manus-context-engineering.md)
 - [Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](../../00-interview-questions/Q01-model-vs-harness-bottleneck.md)
+- [Q02 · 单会话上下文压缩怎么防止成本爆炸与模型失忆？](../../00-interview-questions/Q02-kv-cache-and-compaction.md)
