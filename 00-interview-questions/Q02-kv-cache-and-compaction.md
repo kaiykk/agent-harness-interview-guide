@@ -2,7 +2,7 @@
 id: Q02
 type: question
 harness_layers: [I_obs, C, I_act, S, V]
-concepts: [harness, context-rot, kv-cache, stub, monotonic-boundary, incremental-summary, ttl, logit-masking, reversible-compression, attention-recitation, object-storage, fallback, sse-observability, ablation]
+concepts: [harness, context-rot, kv-cache, stub, monotonic-boundary, incremental-summary, ttl, logit-masking, reversible-compression, attention-recitation, context-anxiety, context-reset, object-storage, fallback, sse-observability, ablation]
 answers_questions: []
 status: verified
 ---
@@ -84,7 +84,7 @@ status: verified
 |---|---|
 | **“Anthropic 5 分钟 Prompt Cache TTL 一过缓存就没了，怎么量化决定要不要开 1 小时 TTL？”** | 直接算盈亏平衡：Anthropic 5 分钟 TTL 写缓存是 `1.25×` 基础价，若 1 小时内仅出现 **1 次**超过 5 分钟的人类思考停顿被迫重写，累计写成本即达 `2.50×`；而 1 小时 TTL 写缓存 `2.00×` + 命中读 `0.10×` 仅 `2.10×`。因此**只要单会话 1 小时内跨轮停顿 >5 分钟 ≥1 次、且前缀没被频繁压缩自毁，开 1 小时 TTL 反而更省钱**。 |
 | **“既然大模型越来越便宜，以后能不能只靠超长窗口不做压缩？或者直接用 Subagent 拆分？”** | 第一，200K 以上往往有 2× 长上下文加价且首字延迟拉长，且 [Context Rot](../01-foundations/GLOSSARY.md#context-rot) 是注意力信噪比问题而非单纯省钱；第二，对独立批量子任务（如审 20 份简历）确实适合用 **前缀共享型 Subagent Fork**（所有子 Agent 共享完全一致的系统提示与工具前缀以吃满前缀缓存，仅隔离发散尾部），但这解决的是“横向分流”，单条深度长链路仍需双阈值滞回压缩。 |
-| **“增量摘要反复合并 8 轮后约束还是丢了，除了重做摘要还有什么根本办法？”** | 两条根治路径：① 把硬约束、目标与待办剥离出自由文本摘要，固化为独立结构化状态槽并在每步**尾端只追加复述**（严禁原地改写系统前缀）；② 设连续合并次数上限，超限后按业务真值重建检查点（代码任务回读 git 与当前文件，非代码任务回读落库的核心产物与用户原始需求）。 |
+| **“增量摘要反复合并 8 轮后约束还是丢了，什么情况下该放弃原地压缩、直接做硬重置（Context Reset）？”** | 两条根治路径：① 常规长任务先把硬约束与待办拆入独立结构化状态槽并在每步**尾端只追加复述**（严禁原地改写系统前缀）；② 当出现多轮摘要失真或旧代模型触发[上下文焦虑](../01-foundations/GLOSSARY.md#context-anxiety)提前收尾（如 Anthropic 实测 `Sonnet 4.5`）时，改用**[上下文重置（Context Reset）](../01-foundations/GLOSSARY.md#context-reset)**：基于业务真值（代码任务回读 git 与文件，非代码任务回读落库产物与原始需求）生成 5K–15K token 结构化交接文档并清空窗口重启新实例。**缓存权衡**：重置会放弃旧会话 KV Cache 并承担交接损耗，但能换来“干净白板”与更小的后续缓存读开销；当新一代模型（如 `Opus 4.5+`）不再焦虑后，应优先回退到双阈值滞回原地压缩。 |
 
 ---
 
@@ -108,5 +108,6 @@ status: verified
 
 - [业界复盘：Manus 上下文工程六大实战原则](../03-industry-cases/manus-context-engineering.md)
 - [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-industry-cases/tencent-mur-context-compaction.md)
+- [业界复盘：Anthropic 长程应用控制面（Context Reset vs Compaction 实证）](../03-industry-cases/anthropic-long-running-harness.md)
 - [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](../01-foundations/01-four-paradigms-and-six-layers.md)

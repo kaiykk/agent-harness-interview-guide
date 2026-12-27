@@ -19,14 +19,17 @@
 - **Q02**：[单会话上下文压缩怎么防止成本爆炸与模型失忆？](00-interview-questions/Q02-kv-cache-and-compaction.md)
 
 ### 入口 B：按系统层级由浅入深
-1. **底层坐标系与统一词典（先看这 2 篇建立全局视图）**
+1. **底层坐标系与统一词典（先看这 3 篇建立全局视图）**
    - [Agent 工程四阶段演进与执行 Harness 六大耦合职责](01-foundations/01-four-paradigms-and-six-layers.md)
+   - [ReAct 演进与长程 Agent 三层验证闭环](01-foundations/02-react-and-feedback-loop.md)
    - [统一专业术语人话词典（GLOSSARY）](01-foundations/GLOSSARY.md)
 2. **论文反向拆装（双向钢人）**
    - `[Survey]` [arXiv:2606.20683 · 从问答到任务完成：Agent 系统与 Harness 设计综述](02-papers/surveys/2606.20683-agent-harness-survey.md)
 3. **业界生产实践复盘**
    - `[上下文工程]` [Manus · 上下文工程六大实战原则：KV 缓存经济学与注意力操控](03-industry-cases/manus-context-engineering.md)
    - `[上下文压缩]` [腾讯 MUR AI · 六大 Agent 上下文压缩横评与四级水位线实战](03-industry-cases/tencent-mur-context-compaction.md)
+   - `[长程控制面]` [OpenAI · 0 行手写代码交付百万行产品的五条运行机制](03-industry-cases/openai-harness-engineering.md)
+   - `[长程控制面]` [Anthropic · GAN 式三智能体对抗与随模型升级消融减负](03-industry-cases/anthropic-long-running-harness.md)
 4. **可运行最小复现实验（轻量 Python 脚本验真）**
    - `[Lab 01]` [KV Cache 滑窗击穿 vs 双阈值单调滞回成本模拟器](05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 

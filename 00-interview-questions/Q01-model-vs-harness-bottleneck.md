@@ -85,7 +85,10 @@ status: verified
 ## 延伸证据链
 
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](../01-foundations/01-four-paradigms-and-six-layers.md)
+- [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
 - [论文反向拆装：arXiv:2606.20683 Agent System & Harness Design 综述](../02-papers/surveys/2606.20683-agent-harness-survey.md)
 - [业界复盘：Manus 上下文工程六大实战原则](../03-industry-cases/manus-context-engineering.md)
+- [业界复盘：OpenAI Harness Engineering 百万行代码实战](../03-industry-cases/openai-harness-engineering.md)
+- [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../03-industry-cases/anthropic-long-running-harness.md)
 - [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-industry-cases/tencent-mur-context-compaction.md)
 - [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
