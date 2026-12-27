@@ -17,11 +17,14 @@
 见总控表：[00-interview-questions/INDEX.md](00-interview-questions/INDEX.md)
 - **Q01**：[既然大模型越来越强，Agent 性能瓶颈到底在底座模型、外部 Harness，还是两者的耦合？](00-interview-questions/Q01-model-vs-harness-bottleneck.md)
 - **Q02**：[单会话上下文压缩怎么防止成本爆炸与模型失忆？](00-interview-questions/Q02-kv-cache-and-compaction.md)
+- **Q03**：[长期记忆越用越脏、旧事实冲突与适用范围丢失怎么治理？](00-interview-questions/Q03-long-term-memory-hygiene.md)
+- **Q04**：[怎么证明你做的记忆、压缩或 Harness 真的有效，而不是自嗨？](00-interview-questions/Q04-eval-and-attribution.md)
 
 ### 入口 B：按系统层级由浅入深
-1. **底层坐标系与统一词典（先看这 3 篇建立全局视图）**
+1. **底层坐标系与统一词典（先看这 4 篇建立全局视图）**
    - [Agent 工程四阶段演进与执行 Harness 六大耦合职责](01-foundations/01-four-paradigms-and-six-layers.md)
    - [ReAct 演进与长程 Agent 三层验证闭环](01-foundations/02-react-and-feedback-loop.md)
+   - [Agent 长期记忆架构与评测全景（三类记忆 × 八大基准）](01-foundations/03-memory-architecture-and-eval.md)
    - [统一专业术语人话词典（GLOSSARY）](01-foundations/GLOSSARY.md)
 2. **论文反向拆装（双向钢人）**
    - `[Survey]` [arXiv:2606.20683 · 从问答到任务完成：Agent 系统与 Harness 设计综述](02-papers/surveys/2606.20683-agent-harness-survey.md)
@@ -30,6 +33,7 @@
    - `[上下文压缩]` [腾讯 MUR AI · 六大 Agent 上下文压缩横评与四级水位线实战](03-industry-cases/tencent-mur-context-compaction.md)
    - `[长程控制面]` [OpenAI · 0 行手写代码交付百万行产品的五条运行机制](03-industry-cases/openai-harness-engineering.md)
    - `[长程控制面]` [Anthropic · GAN 式三智能体对抗与随模型升级消融减负](03-industry-cases/anthropic-long-running-harness.md)
+   - `[长期记忆]` [腾讯 Octop Memory · 三层晋升闸门、范围防丢与可编排内核](03-industry-cases/tencent-octop-memory.md)
 4. **可运行最小复现实验（轻量 Python 脚本验真）**
    - `[Lab 01]` [KV Cache 滑窗击穿 vs 双阈值单调滞回成本模拟器](05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 

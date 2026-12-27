@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 24,
-  "node_count": 10,
+  "glossary_concept_count": 30,
+  "node_count": 14,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -116,11 +116,111 @@
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "03-industry-cases/anthropic-long-running-harness.md",
         "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "README.md"
+      ]
+    },
+    "00-interview-questions/Q03-long-term-memory-hygiene.md": {
+      "id": "Q03",
+      "type": "question",
+      "concepts": [
+        "harness",
+        "scope-erosion",
+        "truth-hierarchy",
+        "soft-invalidation",
+        "retrieval-orchestrator",
+        "sse-observability",
+        "abstention-accuracy",
+        "capacity-cliff"
+      ],
+      "answers_questions": [],
+      "harness_layers": [
+        "C",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/tencent-octop-memory.md"
+      ],
+      "glossary_body_refs": [
+        "abstention-accuracy",
+        "capacity-cliff",
+        "harness",
+        "retrieval-orchestrator",
+        "scope-erosion",
+        "soft-invalidation",
+        "sse-observability",
+        "truth-hierarchy"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "03-industry-cases/tencent-octop-memory.md",
+        "HANDOFF_SERVER_LABS.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
+    "00-interview-questions/Q04-eval-and-attribution.md": {
+      "id": "Q04",
+      "type": "question",
+      "concepts": [
+        "harness",
+        "oracle",
+        "oracle-control",
+        "ablation",
+        "abstention-accuracy",
+        "capacity-cliff",
+        "deterministic-verifier",
+        "self-evaluation-bias",
+        "sse-observability"
+      ],
+      "answers_questions": [],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "01-foundations/02-react-and-feedback-loop.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "01-foundations/GLOSSARY.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "03-industry-cases/anthropic-long-running-harness.md",
+        "03-industry-cases/tencent-octop-memory.md",
+        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+      ],
+      "glossary_body_refs": [
+        "ablation",
+        "abstention-accuracy",
+        "capacity-cliff",
+        "deterministic-verifier",
+        "harness",
+        "oracle",
+        "oracle-control",
+        "self-evaluation-bias",
+        "sse-observability"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "03-industry-cases/tencent-octop-memory.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -215,8 +315,54 @@
         "trajectory"
       ],
       "inbound_links": [
+        "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
         "03-industry-cases/openai-harness-engineering.md",
+        "README.md"
+      ]
+    },
+    "01-foundations/03-memory-architecture-and-eval.md": {
+      "id": "F03",
+      "type": "foundation",
+      "concepts": [
+        "harness",
+        "soft-invalidation",
+        "retrieval-orchestrator",
+        "sse-observability",
+        "oracle-control",
+        "abstention-accuracy",
+        "capacity-cliff"
+      ],
+      "answers_questions": [
+        "Q03",
+        "Q04"
+      ],
+      "harness_layers": [
+        "C",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/tencent-octop-memory.md"
+      ],
+      "glossary_body_refs": [
+        "abstention-accuracy",
+        "capacity-cliff",
+        "harness",
+        "oracle-control",
+        "retrieval-orchestrator",
+        "soft-invalidation",
+        "sse-observability"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -261,6 +407,7 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "README.md"
       ]
@@ -309,8 +456,8 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -401,7 +548,6 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -459,6 +605,52 @@
         "README.md"
       ]
     },
+    "03-industry-cases/tencent-octop-memory.md": {
+      "id": "C-tencent-octop-memory",
+      "type": "case",
+      "concepts": [
+        "harness",
+        "scope-erosion",
+        "truth-hierarchy",
+        "soft-invalidation",
+        "retrieval-orchestrator",
+        "sse-observability",
+        "steelman"
+      ],
+      "answers_questions": [
+        "Q03",
+        "Q04"
+      ],
+      "harness_layers": [
+        "C",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/GLOSSARY.md"
+      ],
+      "glossary_body_refs": [
+        "harness",
+        "retrieval-orchestrator",
+        "scope-erosion",
+        "soft-invalidation",
+        "sse-observability",
+        "steelman",
+        "truth-hierarchy"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "HANDOFF_SERVER_LABS.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
     "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md": {
       "id": "L01",
       "type": "lab",
@@ -492,6 +684,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "README.md"
       ]

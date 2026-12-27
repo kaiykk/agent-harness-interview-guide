@@ -46,13 +46,13 @@
   5. 附 45–55 秒 `<!-- spoken-script:start -->` 独立口播，并在 `00-interview-questions/Q01-model-vs-harness-bottleneck.md` 延伸证据链中双向挂载。
 
 ### Task S2｜源码剖析：`04-repo-teardowns/octop-memory.md`
-- **依赖状态（防 CI 失败）**：对应面试题 `Q03` 规划在本机 M1 落地。**若开始执行 S2 时 `00-interview-questions/Q03-*.md` 尚未合并进 `origin/main`，请先在 Frontmatter 中设 `answers_questions: []`、`status: draft`**（切勿自行抢建 `Q03` 与本机冲突，也不要引用不存在的 `Q03` 导致 CI 报 `[UNKNOWN QUESTION]`）；待 `Q03` 落地后再补挂反链。
+- **依赖状态（已解锁）**：对应面试题 [Q03](00-interview-questions/Q03-long-term-memory-hygiene.md) 与官方博客拆解 [tencent-octop-memory.md](03-industry-cases/tencent-octop-memory.md) 均已合并进 `origin/main`，执行 S2 时可直接完成双向挂载（并补齐 `Q03` 的第 3 条实证证据链）。
 - **背景与目标**：核验腾讯开源 `octop-memory` 的真实代码实现，对比博客宣传与源码落地细节，重点剖析 `RawEvent → Candidate → AtomCard` 三层闸门与防“范围丢失（Scope Erosion）”机制。
 - **输入源**：`https://github.com/TencentCloud/octop-memory`（记录 commit hash）
 - **产出要求**：
   1. 核查真实存储 Schema（SQLite / PostgreSQL 表结构）、入口清洗逻辑（去回显/脱敏）、冲突判定与 `reconcile_manual_documents`（手动强记忆压制）的真实源码位置；
-  2. 核查文章宣传与代码实际实现的差异或未完成部分（如 Eval 基准、并发锁处理）；
-  3. 符合 Frontmatter 契约（`id: R-octop-memory`、`type: repo`）与冷打开独立可读标准，附 45–55 秒口播，并在 `README.md` 挂载避免成为孤岛文档。
+  2. 核查文章宣传与代码实际实现的差异或未完成部分（如 Eval 基准、并发锁处理、隐私级联硬删除支持度），逐项对照 [tencent-octop-memory.md](03-industry-cases/tencent-octop-memory.md)；
+  3. 符合 Frontmatter 契约（`id: R-octop-memory`、`type: repo`、`answers_questions: [Q03]`）与冷打开独立可读标准，附 45–55 秒口播，并在 `00-interview-questions/Q03-long-term-memory-hygiene.md` 与 `README.md` 双向挂载。
 
 ### Task S3｜可运行实战实验：`05-labs/lab02-planner-generator-evaluator/`
 - **背景与目标**：复现 Anthropic Long-Running Harness 的最小 GAN 式三 Agent 对抗闭环（`Planner + Generator + 独立 Evaluator`），与单 Agent 基线在同一具体任务（例如生成一个可运行带交互与单测的轻量 Web 小工具或 CLI 引擎）上对比。
