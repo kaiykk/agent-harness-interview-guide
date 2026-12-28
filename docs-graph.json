@@ -62,6 +62,7 @@
         "03-industry-cases/stripe-minions-coding-agents.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -478,6 +479,8 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
+        "AGENTS.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -528,7 +531,6 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -713,7 +715,6 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },

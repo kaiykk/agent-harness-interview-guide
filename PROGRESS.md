@@ -14,8 +14,8 @@
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
 
 - **Tier 1｜核心面试真题（5 篇）**：
-  1. `[NEXT]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（同步清理 `Vendor scaffold` 旧口径与黑箱框架堆砌）
-  2. `[TODO]` `00-interview-questions/Q02-kv-cache-and-compaction.md`
+  1. `[DONE]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（升级版双裁判两轮签收）
+  2. `[NEXT]` `00-interview-questions/Q02-kv-cache-and-compaction.md`
   3. `[TODO]` `00-interview-questions/Q03-long-term-memory-hygiene.md`
   4. `[TODO]` `00-interview-questions/Q04-eval-and-attribution.md`
   5. `[TODO]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 1 篇单篇翻新**：[00-interview-questions/Q01-model-vs-harness-bottleneck.md](00-interview-questions/Q01-model-vs-harness-bottleneck.md)（`55.2s` 第一人称口播，0 P0 / 0 P1）。清理了 `Vendor scaffold` 旧口径残留与主干黑箱框架堆砌，补齐三大具象画面、六层一线排错检查点与 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮拦截 5 P0 → 第 2 轮 PASS）与裁判 B（两轮 PASS，0 回归）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 2 篇——翻新 `00-interview-questions/Q02-kv-cache-and-compaction.md`。
 - **2026-12-28 [agy + Upgraded Dual Evaluators + User Loop-4 Sign-off] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.6（真人校准样板间与 v2 治理规范固化）**：
     - 依据真人冷打开 `2606.20683` 的卡壳反馈，定位出 LLM 裁判膨胀、黑箱报菜名、缺乏具象过程与生硬“双向钢人”板块四大执行病灶；
