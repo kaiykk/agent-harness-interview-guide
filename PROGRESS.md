@@ -24,8 +24,8 @@
   7. `[DONE]` `03-industry-cases/manus-context-engineering.md`（升级版双裁判两轮签收）
   8. `[DONE]` `03-industry-cases/anthropic-long-running-harness.md`（升级版双裁判两轮签收）
   9. `[DONE]` `03-industry-cases/openai-harness-engineering.md`（升级版双裁判两轮签收）
-  10. `[NEXT]` `03-industry-cases/stripe-minions-coding-agents.md`
-  11. `[TODO]` `03-industry-cases/ramp-inspect-background-agent.md`
+  10. `[DONE]` `03-industry-cases/stripe-minions-coding-agents.md`（升级版双裁判两轮签收）
+  11. `[NEXT]` `03-industry-cases/ramp-inspect-background-agent.md`
   12. `[TODO]` `03-industry-cases/shopify-dispatch-security-harness.md`
   13. `[TODO]` `03-industry-cases/tencent-octop-memory.md`
 - **Tier 3｜底层坐标系（3 篇，去希腊字母与大表压缩）**：
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 10 篇单篇翻新（Tier 2 大厂案例第 5 篇）**：[03-industry-cases/stripe-minions-coding-agents.md](03-industry-cases/stripe-minions-coding-agents.md)（`56.7s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；对照 Stripe Part 1（2026.02.09）与 Part 2（2026.02.19）两篇一手官博，精确解耦 Part 2 Blueprint 确定性节点与 Part 1 独立前后置环节、修正 `0 Token 开销` 与“按经验规则挑出的本地预推检查 <5 秒”口径、厘清 CLI/Web UI 分工与“隔绝任意公网直连 vs 受控内部工具网关”架构边界，补齐开篇与机关具象画面并翻清 14 处黑箱行话（含 Ruby 非 Rails/Sorbet、Bazel 与持续代码生成服务、`Cursor/Claude Code/goose`、状态机、守护进程、功能开关平台、容器镜像快照、服务端分支保护与代理审计、消融实验），将技术栈明细、蓝图节点划分与本仓库延伸防线下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照两篇一手官博，两轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动第 11 篇——翻新 `03-industry-cases/ramp-inspect-background-agent.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 9 篇单篇翻新（Tier 2 大厂案例第 4 篇）**：[03-industry-cases/openai-harness-engineering.md](03-industry-cases/openai-harness-engineering.md)（`57.2s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；对照 OpenAI 官方工程博客一手原稿，解耦“常见单次 6 小时+ 夜间长跑”与“近期跨过门槛的 11 步端到端闭环（含人工升级与暂不可假设自动泛化）”、修正内部用户与外部 Alpha 测试者并列关系、显式标清折叠库 ④ 为本仓库延伸对策、翻清 11 处黑箱行话并理顺 7 处因果画面（含 3→7 人共享基建杠杆、Linter 与文档园丁分工、报错自带修法因果、审批权限隔离防跨 PR 放水），将仓库目录树、六层单向依赖明细、`LogQL/PromQL/OpenTelemetry/Ralph Wiggum` 与生产防线术语下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照 OpenAI 官博一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 10 篇——翻新 `03-industry-cases/stripe-minions-coding-agents.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。

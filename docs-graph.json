@@ -746,7 +746,7 @@
         "sandbox-prewarming",
         "progressive-disclosure",
         "deterministic-verifier",
-        "steelman"
+        "ablation"
       ],
       "answers_questions": [
         "Q01",
@@ -767,19 +767,20 @@
         "01-foundations/GLOSSARY.md"
       ],
       "glossary_body_refs": [
+        "ablation",
         "blueprint-orchestration",
         "deterministic-verifier",
         "harness",
         "progressive-disclosure",
         "sandbox-prewarming",
-        "shift-left-verification",
-        "steelman"
+        "shift-left-verification"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
