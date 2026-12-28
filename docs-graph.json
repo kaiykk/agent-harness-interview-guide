@@ -502,7 +502,8 @@
         "self-evaluation-bias",
         "ablation",
         "oracle",
-        "steelman"
+        "deterministic-verifier",
+        "cross-model-verification"
       ],
       "answers_questions": [
         "Q01",
@@ -512,6 +513,7 @@
         "I_obs",
         "C",
         "L",
+        "I_act",
         "S",
         "V"
       ],
@@ -526,10 +528,11 @@
         "context-anxiety",
         "context-reset",
         "context-rot",
+        "cross-model-verification",
+        "deterministic-verifier",
         "harness",
         "oracle",
-        "self-evaluation-bias",
-        "steelman"
+        "self-evaluation-bias"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
@@ -538,6 +541,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

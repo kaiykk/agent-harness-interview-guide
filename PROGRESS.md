@@ -22,8 +22,8 @@
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
   6. `[DONE]` `03-industry-cases/tencent-mur-context-compaction.md`（升级版双裁判两轮签收）
   7. `[DONE]` `03-industry-cases/manus-context-engineering.md`（升级版双裁判两轮签收）
-  8. `[NEXT]` `03-industry-cases/anthropic-long-running-harness.md`
-  9. `[TODO]` `03-industry-cases/openai-harness-engineering.md`
+  8. `[DONE]` `03-industry-cases/anthropic-long-running-harness.md`（升级版双裁判两轮签收）
+  9. `[NEXT]` `03-industry-cases/openai-harness-engineering.md`
   10. `[TODO]` `03-industry-cases/stripe-minions-coding-agents.md`
   11. `[TODO]` `03-industry-cases/ramp-inspect-background-agent.md`
   12. `[TODO]` `03-industry-cases/shopify-dispatch-security-harness.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 8 篇单篇翻新（Tier 2 大厂案例第 3 篇，全库半程 8/16 达成！）**：[03-industry-cases/anthropic-long-running-harness.md](03-industry-cases/anthropic-long-running-harness.md)（`58.3s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；对照 Anthropic 前传（2025.11）与续篇（2026.03）两篇官博一手原稿，删去旧版脑补的 `5K–15K Token` 交接文档与“放弃旧前缀缓存”口径、理顺 `Sonnet 4.5 → Opus 4.5 → Opus 4.6` 两条交叠时间线与阶段 0（单角色）vs 阶段 2（三角色）压缩差异、逐项翻清 9 处黑箱术语并补齐角色接力动线、大删翻车及 DAW 3 轮返工复验画面，将跨代演进总表、游戏制作器三类硬 Bug 源码行号与 DAW V2 完整分轮账单下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照两篇一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动第 9 篇——翻新 `03-industry-cases/openai-harness-engineering.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 7 篇单篇翻新（Tier 2 大厂案例第 2 篇）**：[03-industry-cases/manus-context-engineering.md](03-industry-cases/manus-context-engineering.md)（`55.6s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；开篇用“调研 10 家竞品写报告”具体画面讲透大模型无状态重发导致的 `100:1` 滚雪球因果，逐项翻清 11 处黑箱术语并严守 Manus 官博一手口径（修正口播文档留路径 vs 网页留链接、移除“闭源/单机沙盒”误伤、修正服务端缓存接口失真并列、将 `Hermes` 模板与自托管集群栈下沉至 `<details>` 折叠证据库）；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照 Manus 官博一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 8 篇——翻新 `03-industry-cases/anthropic-long-running-harness.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
