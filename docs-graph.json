@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 30,
-  "node_count": 14,
+  "glossary_concept_count": 34,
+  "node_count": 17,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -33,6 +33,8 @@
         "03-industry-cases/anthropic-long-running-harness.md",
         "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/openai-harness-engineering.md",
+        "03-industry-cases/ramp-inspect-background-agent.md",
+        "03-industry-cases/stripe-minions-coding-agents.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
@@ -47,12 +49,15 @@
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "03-industry-cases/anthropic-long-running-harness.md",
         "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/openai-harness-engineering.md",
+        "03-industry-cases/ramp-inspect-background-agent.md",
+        "03-industry-cases/stripe-minions-coding-agents.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
         "README.md"
@@ -167,7 +172,6 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "03-industry-cases/tencent-octop-memory.md",
         "HANDOFF_SERVER_LABS.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -218,8 +222,57 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "03-industry-cases/tencent-octop-memory.md",
+        "README.md"
+      ]
+    },
+    "00-interview-questions/Q05-background-agents-and-durable-harness.md": {
+      "id": "Q05",
+      "type": "question",
+      "concepts": [
+        "harness",
+        "blueprint-orchestration",
+        "shift-left-verification",
+        "sandbox-prewarming",
+        "delegated-auth-pr",
+        "progressive-disclosure",
+        "deterministic-verifier",
+        "sse-observability"
+      ],
+      "answers_questions": [],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/02-react-and-feedback-loop.md",
+        "01-foundations/GLOSSARY.md",
+        "03-industry-cases/openai-harness-engineering.md",
+        "03-industry-cases/ramp-inspect-background-agent.md",
+        "03-industry-cases/stripe-minions-coding-agents.md"
+      ],
+      "glossary_body_refs": [
+        "blueprint-orchestration",
+        "delegated-auth-pr",
+        "deterministic-verifier",
+        "progressive-disclosure",
+        "sandbox-prewarming",
+        "shift-left-verification",
+        "sse-observability"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "03-industry-cases/ramp-inspect-background-agent.md",
+        "03-industry-cases/stripe-minions-coding-agents.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -318,6 +371,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "03-industry-cases/openai-harness-engineering.md",
         "README.md"
       ]
@@ -363,7 +417,6 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -547,7 +600,98 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/02-react-and-feedback-loop.md",
+        "README.md"
+      ]
+    },
+    "03-industry-cases/ramp-inspect-background-agent.md": {
+      "id": "C-ramp-inspect",
+      "type": "case",
+      "concepts": [
+        "harness",
+        "sandbox-prewarming",
+        "delegated-auth-pr",
+        "sse-observability",
+        "steelman"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q05"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/GLOSSARY.md"
+      ],
+      "glossary_body_refs": [
+        "delegated-auth-pr",
+        "harness",
+        "sandbox-prewarming",
+        "sse-observability",
+        "steelman"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
+    "03-industry-cases/stripe-minions-coding-agents.md": {
+      "id": "C-stripe-minions",
+      "type": "case",
+      "concepts": [
+        "harness",
+        "blueprint-orchestration",
+        "shift-left-verification",
+        "sandbox-prewarming",
+        "progressive-disclosure",
+        "deterministic-verifier",
+        "steelman"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q05"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/GLOSSARY.md"
+      ],
+      "glossary_body_refs": [
+        "blueprint-orchestration",
+        "deterministic-verifier",
+        "harness",
+        "progressive-disclosure",
+        "sandbox-prewarming",
+        "shift-left-verification",
+        "steelman"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -647,7 +791,6 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "HANDOFF_SERVER_LABS.md",
-        "PROGRESS.md",
         "README.md"
       ]
     },
