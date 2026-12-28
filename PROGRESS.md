@@ -21,8 +21,8 @@
   5. `[DONE]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（升级版双裁判签收，**Tier 1 全部收官！**）
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
   6. `[DONE]` `03-industry-cases/tencent-mur-context-compaction.md`（升级版双裁判两轮签收）
-  7. `[NEXT]` `03-industry-cases/manus-context-engineering.md`
-  8. `[TODO]` `03-industry-cases/anthropic-long-running-harness.md`
+  7. `[DONE]` `03-industry-cases/manus-context-engineering.md`（升级版双裁判两轮签收）
+  8. `[NEXT]` `03-industry-cases/anthropic-long-running-harness.md`
   9. `[TODO]` `03-industry-cases/openai-harness-engineering.md`
   10. `[TODO]` `03-industry-cases/stripe-minions-coding-agents.md`
   11. `[TODO]` `03-industry-cases/ramp-inspect-background-agent.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 7 篇单篇翻新（Tier 2 大厂案例第 2 篇）**：[03-industry-cases/manus-context-engineering.md](03-industry-cases/manus-context-engineering.md)（`55.6s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；开篇用“调研 10 家竞品写报告”具体画面讲透大模型无状态重发导致的 `100:1` 滚雪球因果，逐项翻清 11 处黑箱术语并严守 Manus 官博一手口径（修正口播文档留路径 vs 网页留链接、移除“闭源/单机沙盒”误伤、修正服务端缓存接口失真并列、将 `Hermes` 模板与自托管集群栈下沉至 `<details>` 折叠证据库）；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照 Manus 官博一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动第 8 篇——翻新 `03-industry-cases/anthropic-long-running-harness.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 6 篇单篇翻新（Tier 2 大厂案例第 1 篇）**：[03-industry-cases/tencent-mur-context-compaction.md](03-industry-cases/tencent-mur-context-compaction.md)（`58.5s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；开篇直接以 177 步烧 77.3 美元真账单破题，对齐微信一手原稿（删去原文未写的 5 分钟 TTL、标清双阈值批量压缩为本仓库补齐改法、区分 step 与 turn 击穿机制），补齐 188 条中段背景与稳定前缀检查点直觉，并将六大产品横评、Langfuse Step 5–58 原始日志与代码常量下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照微信一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 7 篇——翻新 `03-industry-cases/manus-context-engineering.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。

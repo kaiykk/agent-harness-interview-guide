@@ -552,7 +552,9 @@
         "reversible-compression",
         "attention-recitation",
         "ttl",
-        "steelman"
+        "monotonic-boundary",
+        "object-storage",
+        "fallback"
       ],
       "answers_questions": [
         "Q01",
@@ -575,11 +577,13 @@
       "glossary_body_refs": [
         "attention-recitation",
         "context-rot",
+        "fallback",
         "harness",
         "kv-cache",
         "logit-masking",
+        "monotonic-boundary",
+        "object-storage",
         "reversible-compression",
-        "steelman",
         "ttl"
       ],
       "inbound_links": [
@@ -589,6 +593,7 @@
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
