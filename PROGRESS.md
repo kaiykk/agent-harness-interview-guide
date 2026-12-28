@@ -17,8 +17,8 @@
   1. `[DONE]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（升级版双裁判两轮签收）
   2. `[DONE]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（升级版双裁判两轮签收）
   3. `[DONE]` `00-interview-questions/Q03-long-term-memory-hygiene.md`（升级版双裁判两轮签收）
-  4. `[NEXT]` `00-interview-questions/Q04-eval-and-attribution.md`
-  5. `[TODO]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`
+  4. `[DONE]` `00-interview-questions/Q04-eval-and-attribution.md`（升级版双裁判两轮签收）
+  5. `[NEXT]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
   6. `[TODO]` `03-industry-cases/tencent-mur-context-compaction.md`
   7. `[TODO]` `03-industry-cases/manus-context-engineering.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 4 篇单篇翻新**：[00-interview-questions/Q04-eval-and-attribution.md](00-interview-questions/Q04-eval-and-attribution.md)（`53.4s` 第一人称口播，0 P0 / 0 P1）。用季度复盘翻车现场破题，修正 `LoCoMo` 单段 26K 口径、拆分“验收测试只读 vs 留出评测集彻底隐藏”、校准 Shopify 30+ 候选判伪/降级定性、理顺三条对照基线与单轮 Oracle 冲突归因，并将 25 项专业指标英文名、八大基准梯度表与 Wilson/McNemar 统计学口径下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮拦截 4 条红线 P0 → 第 2 轮 PASS）与裁判 B（第 1 轮拦截 3 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 5 篇（Tier 1 面试考题收官）——翻新 `00-interview-questions/Q05-background-agents-and-durable-harness.md`。
 - **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 3 篇单篇翻新**：[00-interview-questions/Q03-long-term-memory-hygiene.md](00-interview-questions/Q03-long-term-memory-hygiene.md)（`58.3s` 第一人称口播，0 P0 / 0 P1）。用“三个月编码助理改坏老 v1 接口”真实场景破题，翻清原子记忆/向量索引/实体汇总页/实体图谱/重排/命名空间/语义近邻等全部黑箱词，补齐双时间轴延迟补录因果、冷热四档命名、被动预取与近期缓冲统一口径，拆分改值泄漏与空白拒答两类评测用例并修正 GDPR 通用架构边界及多 Agent 冲突/同义重复分流；通过全新冷启动的升级版裁判 A（第 1 轮拦截 14 P0 → 第 2 轮 PASS）与裁判 B（第 1 轮拦截 2 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 4 篇——翻新 `00-interview-questions/Q04-eval-and-attribution.md`。

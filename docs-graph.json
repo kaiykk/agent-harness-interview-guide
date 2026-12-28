@@ -185,6 +185,7 @@
       "type": "question",
       "concepts": [
         "harness",
+        "kv-cache",
         "oracle",
         "oracle-control",
         "ablation",
@@ -222,6 +223,7 @@
         "cross-model-verification",
         "deterministic-verifier",
         "harness",
+        "kv-cache",
         "oracle",
         "oracle-control",
         "self-evaluation-bias",
@@ -234,6 +236,7 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "03-industry-cases/shopify-dispatch-security-harness.md",
         "03-industry-cases/tencent-octop-memory.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
