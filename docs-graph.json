@@ -281,6 +281,7 @@
         "cross-model-verification",
         "delegated-auth-pr",
         "deterministic-verifier",
+        "harness",
         "progressive-disclosure",
         "sandbox-prewarming",
         "shift-left-verification",
@@ -291,6 +292,7 @@
         "03-industry-cases/ramp-inspect-background-agent.md",
         "03-industry-cases/shopify-dispatch-security-harness.md",
         "03-industry-cases/stripe-minions-coding-agents.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

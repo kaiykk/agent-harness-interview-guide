@@ -18,9 +18,9 @@
   2. `[DONE]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（升级版双裁判两轮签收）
   3. `[DONE]` `00-interview-questions/Q03-long-term-memory-hygiene.md`（升级版双裁判两轮签收）
   4. `[DONE]` `00-interview-questions/Q04-eval-and-attribution.md`（升级版双裁判两轮签收）
-  5. `[NEXT]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`
+  5. `[DONE]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（升级版双裁判签收，**Tier 1 全部收官！**）
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
-  6. `[TODO]` `03-industry-cases/tencent-mur-context-compaction.md`
+  6. `[NEXT]` `03-industry-cases/tencent-mur-context-compaction.md`
   7. `[TODO]` `03-industry-cases/manus-context-engineering.md`
   8. `[TODO]` `03-industry-cases/anthropic-long-running-harness.md`
   9. `[TODO]` `03-industry-cases/openai-harness-engineering.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 5 篇单篇翻新（Tier 1 全部 5 篇核心面试真题 `Q01–Q05` 收官！）**：[00-interview-questions/Q05-background-agents-and-durable-harness.md](00-interview-questions/Q05-background-agents-and-durable-harness.md)（`57.6s` 第一人称口播，0 P0 / 0 P1）。开篇用 10 年存量老系统三连踩雷破题，彻底切清 Stripe / Ramp / Shopify 原文机制与本仓库安全补丁归属，统一外网代理过滤边界、理顺 Shopify `30+` 候选 vs `300+` 高置信度发现语境、补齐代码平台禁止自审机理与 13 处架构词人话解释，并将三家精确技术栈与 Fine-Grained Token/Rulesets/RBAC 明细收进 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮 13 黑箱+5 因果 P0 → 第 2 轮 2 P0 → 第 3 轮 PASS）与裁判 B（第 1 轮 3 归因越界 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动 Tier 2 大厂实战案例第 1 篇（全库第 6 篇）——翻新 `03-industry-cases/tencent-mur-context-compaction.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 4 篇单篇翻新**：[00-interview-questions/Q04-eval-and-attribution.md](00-interview-questions/Q04-eval-and-attribution.md)（`53.4s` 第一人称口播，0 P0 / 0 P1）。用季度复盘翻车现场破题，修正 `LoCoMo` 单段 26K 口径、拆分“验收测试只读 vs 留出评测集彻底隐藏”、校准 Shopify 30+ 候选判伪/降级定性、理顺三条对照基线与单轮 Oracle 冲突归因，并将 25 项专业指标英文名、八大基准梯度表与 Wilson/McNemar 统计学口径下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮拦截 4 条红线 P0 → 第 2 轮 PASS）与裁判 B（第 1 轮拦截 3 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 5 篇（Tier 1 面试考题收官）——翻新 `00-interview-questions/Q05-background-agents-and-durable-harness.md`。
