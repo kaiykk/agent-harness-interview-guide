@@ -609,7 +609,7 @@
         "progressive-disclosure",
         "deterministic-verifier",
         "sse-observability",
-        "steelman"
+        "cross-model-verification"
       ],
       "answers_questions": [
         "Q01"
@@ -618,6 +618,7 @@
         "I_obs",
         "C",
         "L",
+        "I_act",
         "S",
         "V"
       ],
@@ -628,11 +629,11 @@
         "01-foundations/GLOSSARY.md"
       ],
       "glossary_body_refs": [
+        "cross-model-verification",
         "deterministic-verifier",
         "harness",
         "progressive-disclosure",
-        "sse-observability",
-        "steelman"
+        "sse-observability"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
@@ -640,6 +641,7 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
