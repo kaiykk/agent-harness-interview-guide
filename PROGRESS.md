@@ -20,8 +20,8 @@
   4. `[DONE]` `00-interview-questions/Q04-eval-and-attribution.md`（升级版双裁判两轮签收）
   5. `[DONE]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（升级版双裁判签收，**Tier 1 全部收官！**）
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
-  6. `[NEXT]` `03-industry-cases/tencent-mur-context-compaction.md`
-  7. `[TODO]` `03-industry-cases/manus-context-engineering.md`
+  6. `[DONE]` `03-industry-cases/tencent-mur-context-compaction.md`（升级版双裁判两轮签收）
+  7. `[NEXT]` `03-industry-cases/manus-context-engineering.md`
   8. `[TODO]` `03-industry-cases/anthropic-long-running-harness.md`
   9. `[TODO]` `03-industry-cases/openai-harness-engineering.md`
   10. `[TODO]` `03-industry-cases/stripe-minions-coding-agents.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 6 篇单篇翻新（Tier 2 大厂案例第 1 篇）**：[03-industry-cases/tencent-mur-context-compaction.md](03-industry-cases/tencent-mur-context-compaction.md)（`58.5s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；开篇直接以 177 步烧 77.3 美元真账单破题，对齐微信一手原稿（删去原文未写的 5 分钟 TTL、标清双阈值批量压缩为本仓库补齐改法、区分 step 与 turn 击穿机制），补齐 188 条中段背景与稳定前缀检查点直觉，并将六大产品横评、Langfuse Step 5–58 原始日志与代码常量下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照微信一手原稿，两轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动第 7 篇——翻新 `03-industry-cases/manus-context-engineering.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-28 [agy + Upgraded Dual Evaluators] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 5 篇单篇翻新（Tier 1 全部 5 篇核心面试真题 `Q01–Q05` 收官！）**：[00-interview-questions/Q05-background-agents-and-durable-harness.md](00-interview-questions/Q05-background-agents-and-durable-harness.md)（`57.6s` 第一人称口播，0 P0 / 0 P1）。开篇用 10 年存量老系统三连踩雷破题，彻底切清 Stripe / Ramp / Shopify 原文机制与本仓库安全补丁归属，统一外网代理过滤边界、理顺 Shopify `30+` 候选 vs `300+` 高置信度发现语境、补齐代码平台禁止自审机理与 13 处架构词人话解释，并将三家精确技术栈与 Fine-Grained Token/Rulesets/RBAC 明细收进 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮 13 黑箱+5 因果 P0 → 第 2 轮 2 P0 → 第 3 轮 PASS）与裁判 B（第 1 轮 3 归因越界 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动 Tier 2 大厂实战案例第 1 篇（全库第 6 篇）——翻新 `03-industry-cases/tencent-mur-context-compaction.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。

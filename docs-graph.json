@@ -784,8 +784,7 @@
         "fallback",
         "sse-observability",
         "kv-cache",
-        "ttl",
-        "steelman"
+        "ttl"
       ],
       "answers_questions": [
         "Q01",
@@ -811,7 +810,6 @@
         "monotonic-boundary",
         "object-storage",
         "sse-observability",
-        "steelman",
         "stub",
         "ttl"
       ],
@@ -823,6 +821,7 @@
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "03-industry-cases/manus-context-engineering.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
