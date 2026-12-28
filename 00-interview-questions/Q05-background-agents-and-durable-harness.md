@@ -2,7 +2,7 @@
 id: Q05
 type: question
 harness_layers: [I_obs, C, L, I_act, S, V]
-concepts: [harness, blueprint-orchestration, shift-left-verification, sandbox-prewarming, delegated-auth-pr, progressive-disclosure, deterministic-verifier, sse-observability]
+concepts: [harness, blueprint-orchestration, shift-left-verification, sandbox-prewarming, delegated-auth-pr, progressive-disclosure, deterministic-verifier, context-partitioning, cross-model-verification, sse-observability]
 answers_questions: []
 status: verified
 ---
@@ -17,7 +17,7 @@ status: verified
 
 空仓库写原型靠模型智力就能惊艳，但数百万到数亿行存量业务库（陌生内部库、严苛安全合规、百万级存量测试）里，**单靠升级底座模型绝对跑不通无人值守研发**。
 
-综合 Stripe（支付巨无霸每周 1,300+ 零手写合并 PR）与 Ramp（高增长科技公司 ~30% 合并 PR 占比）的一线生产实践，存量业务落地后台 Agent 且让控制面“活得比单个模型更长”，必须做好**五个工程解耦层**：
+综合 Stripe（支付巨无霸每周 1,300+ 零手写合并 PR）、Ramp（高增长科技公司 ~30% 合并 PR 占比）与 Shopify（80+ 应用 300+ 有效安全发现、>\$40 万等值赏金的安全验证控制面）的一线生产实践，存量业务落地后台 Agent 且让控制面“活得比单个模型更长”，必须做好**五个工程解耦层**：
 1. **沙盒层（分级预热且安全隔离）**：按仓库热度分级预热云沙盒 + 生产隔离 + 快照密钥擦除，让 Agent 免弹窗满权限干活；
 2. **编排层（外硬内弹的混合蓝图）**：把安全与确定性外框写死进代码状态机，内层推理循环保持弹性；
 3. **上下文与工具层（条件加载 + 小工具盒）**：按子目录按需加载规则 + 集中网关精选子集 + 跨工具共享同一套规范；
@@ -28,7 +28,7 @@ status: verified
 
 ## 2. 为什么“模型厂绿地经验”不能直接照搬到存量业务？
 
-| 维度 | 模型厂绿地实验（如 OpenAI 内部新项目） | 真实存量业务（如 Stripe / Ramp） | 存量架构必须做的调整 |
+| 维度 | 模型厂绿地实验（如 OpenAI 内部新项目） | 真实存量业务（如 Stripe / Ramp / Shopify） | 存量架构必须做的调整 |
 |---|---|---|---|
 | **代码库状态** | 从空仓库第一天按 Agent 可读性设计 | 数百万至数亿行历史代码、冷门语言/自研库多 | 不能依赖全局大手册，必须**按目录作用域条件加载规则** + 预水合工单/文档上下文 |
 | **合并与事故半径** | 内部 Beta、低阻塞门禁、Agent 可自合 PR | 年交易万亿级支付/核心金融、严苛合规红线 | **保留人类最终 Code Review**，并用**外置个人令牌代开 PR + 分支 Rulesets** 堵死自审与注入漏洞 |
@@ -52,14 +52,14 @@ status: verified
 - **子会话派生硬熔断**：如果允许 Agent 自主派生子会话（如 Ramp `spawn session` 跨仓调研或拆小 PR），必须在控制面写死**最大嵌套深度（≤2）、最大并发数与总 Token 硬上限**，严禁依赖模型“自觉”。
 
 ### 第 3 层：按目录[渐进式披露](../01-foundations/GLOSSARY.md#progressive-disclosure) + 集中 MCP 网关配“小工具盒”
-- **规则文件按目录条件生效且跨工具统一**：大仓绝不能塞满全局无条件规则；按子目录与文件通配符动态挂载规则，并让后台 Agent 与人类日常用的 Cursor / Claude Code 共用一套规则源（避免多套文档互相腐烂）；
+- **规则文件按目录条件生效且跨工具统一**：大仓绝不能塞满全局无条件规则；按子目录与文件通配符动态挂载规则，并让后台 Agent 与人类日常用的 Cursor / Claude Code 共用一套规则源（避免多套文档互相腐烂）；对全仓安全审计或大范围扫描，还应做**[语义分区与窗口留白](../01-foundations/GLOSSARY.md#context-partitioning)**（如 Shopify 将单分区压在模型窗口的 **20%–30%**，把 70%–80% 留给深度工具探索）；
 - **大平台集中托管，单任务精选小子集**：像 Stripe `Toolshed` 把 400–500 个内部系统工具收口到统一 MCP 网关，让整个公司所有 Agent 共享能力建设；但每次运行只按任务类型下发**精选小子集**（避免工具过多撑爆前缀与拉低选工具精度），且外接监控/特性开关工具默认锁死**只读最小权限**。
 
 ### 第 4 层：[检查左移 + CI 轮次封顶](../01-foundations/GLOSSARY.md#shift-left-verification) + [防自审与防间接注入安全边界](../01-foundations/GLOSSARY.md#delegated-auth-pr)
 - **三层验证把成本压到最低**：
   1. **本地秒级[确定性验证器](../01-foundations/GLOSSARY.md#deterministic-verifier)**：借守护进程预计算 Lint 缓存，在 1–5 秒内把格式、类型和基础架构违规全部在本地拦死；
   2. **远程 CI 封顶止损**：推送后从存量测试库中精选相关用例执行并自动应用 `Autofix`（自动修复器），无自动修复的失败最多回流给 Agent 修 1 轮——**封顶 1–2 轮完整 CI 即交给人**（复杂重构可分层放宽本地集成测试轮次，但仍控远程重型 CI 额度）；
-  3. **运行态视觉/遥测取证**：后端查测试与监控日志，前端自动录屏或附修改前后截图到 PR 描述，把人类评审时间从“本地拉分支复现”压到“直接看证据审 Diff”。
+  3. **运行态视觉/遥测取证与[异构跨模型验证](../01-foundations/GLOSSARY.md#cross-model-verification)**：后端查测试与监控日志，前端附修改前后截图；面对缺乏天然编译器报错的高噪声任务（如安全漏洞审计），采用**不同模型家族的独立验证器编写并实跑完整集成测试作为 Oracle**（如 Shopify 把更强模型报出的 30+ 条自信候选全部滤除/降级），并配**确定性 AST 静态门禁防验证器打桩作弊**与**“已证实 / 已证伪 / 无法定论转人工”三桶分流**防漏报。
 - **合规安全四道红线（防间接提示词注入与代理人越权）**：
   1. **个人最小权限令牌严留外置 API**：用户个人 GitHub/GitLab 令牌**绝不进入沙盒虚拟机**，仅由外置 API 用 Fine-Grained Token（仅开 `pull_requests: write`，严禁 `workflows: write`）代开 PR，彻底堵死机器账号建 PR 导致员工自审自合；
   2. **分支与敏感路径 Rulesets 锁死**：沙盒推送凭据仅允许推 `agent/*` 分支，**强制拦截无人值守推送修改 `.github/workflows/**` 与 `CODEOWNERS`**，防 Slack/Sentry 里的间接提示词注入篡改 CI；
@@ -105,6 +105,7 @@ status: verified
 
 - [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../03-industry-cases/stripe-minions-coding-agents.md)
 - [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../03-industry-cases/ramp-inspect-background-agent.md)
+- [业界复盘：Shopify Dispatch 比模型更长寿的安全验证控制面实战](../03-industry-cases/shopify-dispatch-security-harness.md)
 - [业界复盘：OpenAI Harness Engineering 百万行绿地实验对比](../03-industry-cases/openai-harness-engineering.md)
 - [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
 - [关联真题：Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](Q01-model-vs-harness-bottleneck.md)

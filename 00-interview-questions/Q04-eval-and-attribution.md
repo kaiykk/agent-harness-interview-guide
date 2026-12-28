@@ -2,7 +2,7 @@
 id: Q04
 type: question
 harness_layers: [I_obs, C, L, I_act, S, V]
-concepts: [harness, oracle, oracle-control, ablation, abstention-accuracy, capacity-cliff, deterministic-verifier, self-evaluation-bias, sse-observability]
+concepts: [harness, oracle, oracle-control, ablation, abstention-accuracy, capacity-cliff, deterministic-verifier, self-evaluation-bias, cross-model-verification, sse-observability]
 answers_questions: []
 status: verified
 ---
@@ -62,7 +62,7 @@ status: verified
 - **每次只拿掉一个组件做消融**（参考 [Anthropic 长程控制面实践](../03-industry-cases/anthropic-long-running-harness.md) 从 `Opus 4.5` 到 `Opus 4.6` 拆掉 Sprint 机制但保留 Planner 与 8.3% 成本的 QA 裁判）：凡是拿掉后核心指标不跌的组件果断删减，避免过度设计变成历史负债；
 - **防评测自嗨三道锁**：
   1. **确定性优先**：能写成[确定性验证器](../01-foundations/GLOSSARY.md#deterministic-verifier)（单测、断言、Schema 校验、状态码检查）的绝不交给大模型主观打分；
-  2. **独立且防偏置的校准裁判**：必须与生成角色分离（对抗[自我评价偏差](../01-foundations/GLOSSARY.md#self-evaluation-bias)），显式治理三大裁判偏置——**位置偏置**（成对比较时 A/B 互换顺序）、**冗长偏置**（拆原子二元清单替代笼统 1–5 分）、**同源偏爱**（跨模型家族评审）；同时**锁死裁判模型快照与提示词哈希**并用固定黄金锚点防历史曲线静默漂移；
+  2. **独立且防偏置的校准裁判**：必须与生成角色分离（对抗[自我评价偏差](../01-foundations/GLOSSARY.md#self-evaluation-bias)），显式治理三大裁判偏置——**位置偏置**（成对比较时 A/B 互换顺序）、**冗长偏置**（拆原子二元清单替代笼统 1–5 分）、**同源偏爱**（采用[异构跨模型验证](../01-foundations/GLOSSARY.md#cross-model-verification)，如 Shopify 安全审计用异构验证器配实跑集成测试滤除更强模型报出的 30+ 条自信误报/降级候选）；同时**锁死裁判模型快照与提示词哈希**并用固定黄金锚点防历史曲线静默漂移；
   3. **防奖励作弊与数据泄漏**：验收测试与留出评测集对生成 Agent 物理只读隔离，合并前拦截删断言与屏蔽检查注释，防止模型靠“改考卷”刷出虚假高分。
 
 ---
@@ -99,5 +99,6 @@ status: verified
 - [业界复盘：腾讯 Octop Memory 三层晋升闸门与范围防丢实战](../03-industry-cases/tencent-octop-memory.md)
 - [论文反向拆装：arXiv:2606.20683（含 Table VIII 四维帕累托与混杂警示）](../02-papers/surveys/2606.20683-agent-harness-survey.md)
 - [业界复盘：Anthropic 长程控制面（8.3% 独立 QA 裁判与逐组件消融）](../03-industry-cases/anthropic-long-running-harness.md)
+- [业界复盘：Shopify Dispatch（30+ 误报降噪与异构跨模型实跑集成测试 Oracle）](../03-industry-cases/shopify-dispatch-security-harness.md)
 - [闭环原理：ReAct 演进与三层验证闭环（含防奖励作弊三道锁）](../01-foundations/02-react-and-feedback-loop.md)
 - [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)

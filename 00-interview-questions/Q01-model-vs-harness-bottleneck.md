@@ -92,5 +92,6 @@ status: verified
 - [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../03-industry-cases/anthropic-long-running-harness.md)
 - [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../03-industry-cases/stripe-minions-coding-agents.md)
 - [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../03-industry-cases/ramp-inspect-background-agent.md)
+- [业界复盘：Shopify Dispatch 安全验证控制面与异构测试 Oracle](../03-industry-cases/shopify-dispatch-security-harness.md)
 - [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-industry-cases/tencent-mur-context-compaction.md)
 - [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
