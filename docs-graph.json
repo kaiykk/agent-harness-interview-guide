@@ -130,6 +130,7 @@
         "03-industry-cases/manus-context-engineering.md",
         "03-industry-cases/tencent-mur-context-compaction.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

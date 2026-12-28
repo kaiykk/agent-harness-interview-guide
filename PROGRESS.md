@@ -15,8 +15,8 @@
 
 - **Tier 1｜核心面试真题（5 篇）**：
   1. `[DONE]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（升级版双裁判两轮签收）
-  2. `[NEXT]` `00-interview-questions/Q02-kv-cache-and-compaction.md`
-  3. `[TODO]` `00-interview-questions/Q03-long-term-memory-hygiene.md`
+  2. `[DONE]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（升级版双裁判两轮签收）
+  3. `[NEXT]` `00-interview-questions/Q03-long-term-memory-hygiene.md`
   4. `[TODO]` `00-interview-questions/Q04-eval-and-attribution.md`
   5. `[TODO]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`
 - **Tier 2｜大厂一线实战案例（8 篇，去“双向钢人” + 改「场景→机制→边界+折叠库」）**：
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 2 篇单篇翻新**：[00-interview-questions/Q02-kv-cache-and-compaction.md](00-interview-questions/Q02-kv-cache-and-compaction.md)（`58.8s` 第一人称口播，0 P0 / 0 P1）。用“60 轮修 Bug”具体画面破题，统一云端缓存三档计费标尺（`0.1× / 1.0× / 1.25× / 2.0×`）与 70%–80%–95% 水位口径，精准修正“整段后缀重写”与“1 小时 TTL 固定前缀前提”，将自托管集群组件与底层 API 下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮拦截 16 P0 → 第 2 轮 PASS）与裁判 B（第 1 轮拦截 2 P0 → 第 2 轮无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 3 篇——翻新 `00-interview-questions/Q03-long-term-memory-hygiene.md`。
 - **2026-12-28 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 1 篇单篇翻新**：[00-interview-questions/Q01-model-vs-harness-bottleneck.md](00-interview-questions/Q01-model-vs-harness-bottleneck.md)（`55.2s` 第一人称口播，0 P0 / 0 P1）。清理了 `Vendor scaffold` 旧口径残留与主干黑箱框架堆砌，补齐三大具象画面、六层一线排错检查点与 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（第 1 轮拦截 5 P0 → 第 2 轮 PASS）与裁判 B（两轮 PASS，0 回归）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动 M1.7 第 2 篇——翻新 `00-interview-questions/Q02-kv-cache-and-compaction.md`。
