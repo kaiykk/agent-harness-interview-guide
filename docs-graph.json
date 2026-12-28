@@ -439,8 +439,7 @@
         "trajectory",
         "oracle",
         "ablation",
-        "kv-cache",
-        "steelman"
+        "kv-cache"
       ],
       "answers_questions": [
         "Q01"
@@ -458,14 +457,20 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/tencent-mur-context-compaction.md"
+        "03-industry-cases/anthropic-long-running-harness.md",
+        "03-industry-cases/manus-context-engineering.md",
+        "03-industry-cases/openai-harness-engineering.md",
+        "03-industry-cases/ramp-inspect-background-agent.md",
+        "03-industry-cases/shopify-dispatch-security-harness.md",
+        "03-industry-cases/stripe-minions-coding-agents.md",
+        "03-industry-cases/tencent-mur-context-compaction.md",
+        "03-industry-cases/tencent-octop-memory.md"
       ],
       "glossary_body_refs": [
         "ablation",
         "harness",
         "kv-cache",
         "oracle",
-        "steelman",
         "trajectory"
       ],
       "inbound_links": [
@@ -522,6 +527,7 @@
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -572,6 +578,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
         "README.md"
       ]
@@ -614,6 +621,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/02-react-and-feedback-loop.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "README.md"
       ]
     },
@@ -656,6 +664,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "README.md"
       ]
     },
@@ -703,6 +712,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -750,6 +760,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "README.md"
       ]
     },
@@ -848,6 +859,7 @@
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/03-memory-architecture-and-eval.md",
+        "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "HANDOFF_SERVER_LABS.md",
         "README.md"
       ]
