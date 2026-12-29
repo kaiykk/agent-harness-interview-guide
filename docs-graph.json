@@ -652,8 +652,7 @@
         "harness",
         "sandbox-prewarming",
         "delegated-auth-pr",
-        "sse-observability",
-        "steelman"
+        "sse-observability"
       ],
       "answers_questions": [
         "Q01",
@@ -677,14 +676,14 @@
         "delegated-auth-pr",
         "harness",
         "sandbox-prewarming",
-        "sse-observability",
-        "steelman"
+        "sse-observability"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
