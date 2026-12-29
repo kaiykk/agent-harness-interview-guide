@@ -105,6 +105,7 @@ status: verified
 - [论文拆解：arXiv:2606.20683 Agent System & Harness Design 综述](../02-harness-core/papers/2606.20683-agent-harness-survey.md)
 - [论文拆解：arXiv:2611.41417 No Reset 持久会话评测与 Seq-RL 协同训练](../02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)
 - [论文拆解：arXiv:2608.25512 Cordis 时空可组合编程范式（DeepSeek Harness 微内核理论）](../02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md)
+- [源码剖析：DeepSeek Harness（`dsh`）真源码架构与三篇非安全实证体检](../02-harness-core/repos/deepseek-harness.md)
 - [业界复盘：Manus 上下文工程六大实战原则](../03-memory-and-context/cases/manus-context-engineering.md)
 - [业界复盘：OpenAI Harness Engineering 百万行代码实战](../02-harness-core/cases/openai-harness-engineering.md)
 - [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../02-harness-core/cases/anthropic-long-running-harness.md)

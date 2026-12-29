@@ -125,6 +125,7 @@ status: verified
 - [业界复盘：OpenAI Harness Engineering 百万行绿地实验对比](../02-harness-core/cases/openai-harness-engineering.md)
 - [业界复盘：多智能体架构论战与 2026“多读单写”生产共识](../02-harness-core/cases/multi-agent-vs-single-agent-debate.md)
 - [业界复盘：持久目标自治循环（Claude `/goal` vs Codex & GPT-6.3 Astra Persistent）](../02-harness-core/cases/claude-vs-codex-goal-mode.md)
+- [源码剖析：DeepSeek Harness（`dsh`）能力接缝、单调护栏与事件溯源日志](../02-harness-core/repos/deepseek-harness.md)
 - [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
 - [关联真题：Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](Q01-model-vs-harness-bottleneck.md)
 - [关联真题：Q04 · 怎么证明你做的记忆、压缩或 Harness 真的有效？](Q04-eval-and-attribution.md)

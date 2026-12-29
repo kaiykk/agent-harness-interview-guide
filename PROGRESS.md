@@ -10,7 +10,7 @@
 | **M1.6 · 真人校准 v2 样板间与治理升级** | 根因复盘 LLM 裁判膨胀病灶；重写 `2606.20683` 为「场景→机制→骨架+折叠证据库」无双向钢人样板间并通过真人验货（`c69e12c`）；升级 `AGENTS.md` 固化双裁判新红线与逐篇翻新纪律 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
-| **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析 | `IN_PROGRESS (4/5)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -41,9 +41,24 @@
 2. `[DONE]` `02-harness-core/cases/claude-vs-codex-goal-mode.md`（升级版双裁判两轮 0 P0 / 0 P1 签收）
 3. `[DONE]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（升级版双裁判两轮 0 P0 签收）
 4. `[DONE]` `02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md`（Cordis 时空可组合编程范式原论文 + 3 张 2× Retina 高清架构图，升级版双裁判 0 P0 / 0 P1 签收）
-5. `[TODO]` `02-harness-core/repos/deepseek-harness.md`（`deepseek-ai/deepseek-harness` 真源码剖析 + 融合 `2608.23953` / `2610.00917` / `2610.32813` 非安全实证）
+5. `[DONE]` `02-harness-core/repos/deepseek-harness.md`（`deepseek-ai/deepseek-harness` 锁定 commit `c66d0951` 真源码剖析 + 3 张少字具象架构图 + 融合 `2608.23953` / `2610.00917` / `2610.32813` 非安全实证，升级版双裁判 0 P0 / 0 P1 签收，**Wave 1 全部 5/5 收官！**）
+
+## 后续 Wave 2–4 主题域候选排期池（按需勾选，严格单篇 0→1 闭环）
+
+- **Wave 2 · 工具接口与协议栈（补齐 `04-tools-mcp-skills/` 空域）**：
+  - `MCP` vs `Skills` vs `CodeAct / PTC`（程序化批量工具调用）接口范式对比与工程选型
+  - Progressive Tool Disclosure（渐进式工具披露、Schema 瘦身与大规模工具路由）
+- **Wave 3 · Agent 原生强化学习（补齐 `06-agentic-rl/` 空域）**：
+  - Agentic RL 轨迹合成、可验证奖励（RLVR）与长程 Credit Assignment（串联 `No Reset` 的 `Seq-RL` 与一线开源编码 RL 体系）
+- **Wave 4 · 前沿控制面递归自进化 & 记忆补强（补齐 `07-harness-rsi/` 空域 + 清零 `Q03` 薄证据提示）**：
+  - `Meta-Harness` 与 `HarnessMinusMinus`（可执行决策图 + RSI 自动搜索进化控制面）专题拆解
+  - 长期记忆一手新范式（如 Mem0 / Zep / Letta 架构对比）入库 `03-memory-and-context/`，补足 `Q03` 证据链至 ≥3 篇
 
 ## 交接日志
+
+- **2026-12-29 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.9 Wave 1 收官第 5 篇（`deepseek-ai/deepseek-harness` 真源码剖析 + 3 张少字具象架构图 + 3 篇非安全实证体检，Wave 1 5/5 全部收官！）**：[02-harness-core/repos/deepseek-harness.md](02-harness-core/repos/deepseek-harness.md)（锁定 `master` commit `c66d0951286d8351e85186dc50d660ae2703ba4c`，0 P0 / 0 P1），完成 `Q01` / `Q05` / `INDEX.md` / `02-harness-core/README.md` / `02-harness-core/repos/README.md` 与第 4 篇第 6 节的双向直连，并同步写入 Wave 2–4 主题域候选排期池。全篇以“修 `pay.ts` 空指针 Bug → 跑测试 → 切远程沙盒/审批 → 流式报错重试 → 分叉试第二种修法”单一实战场景，按 0→1 教学阶梯补齐 Cordis 之上剩余 30%（叠层装配、三角色能力接缝、Turn/Step 与四道工具安检流水线、“凡模型可见必先落盘”的事件溯源 Session 日志与 30 行分叉源码），并结合 `2608.23953` / `2610.00917` / `2610.32813` 做冷酷实证体检，配 3 张 2× Retina 推演图（`dsh-layer-and-seams.png`、`dsh-turn-tool-pipeline.png`、`dsh-session-projection-bench.png`）。首轮裁判 A 拦下 4 项 P0（图文四道安检门编号错位、第 4 节及图 2 源码符号过载、外部缩写与框架名缺人话铺垫、5 处因果补全），裁判 B 逐行抓出 5 组 P0 硬事实/行号纠偏（`id: agent` 应为 `id: agent-loop`、`surfaceOp` 键为 `startSeq/endSeq`、6 个源码文件精确行号校准）；合并修订并重绘 3 张图后，双裁判 Round-2 均以 0 P0 / 0 P1 签发 PASS，全仓机械 CI 0 报错通过。
+  - **下一步原子动作**：等用户冷打开验货第 5 篇与三张架构图，并从 Wave 2–4 候选排期池（`04-tools-mcp-skills/`、`06-agentic-rl/`、`07-harness-rsi/`）或服务器侧 M2 中确认下一波优先主题。
 
 - **2026-12-29 [agy + Ring-4 Human Calibration + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **环 4 真人冷读返修：按“0→1 新手入门 + 具象推演图”推倒重做第 4 篇（`arXiv:2608.25512`）并升级治理规范**：依据用户指出原版第 4 篇沦为“给已会的人看的 PLT 复习提纲”与配图偏文字墙、且论文类无需硬凑 50 秒口播的痛点，① 删除 `2606.20683` 口播并松绑 `verify_handbook.py`（仅 `question` 强校验口播，`d8131ee`）；② 升级 [AGENTS.md](AGENTS.md) 固化**0→1 教学阶梯红线（概念在前术语在后、贯穿案例 + 极简代码/剧本）**与**反文字墙具象推演配图红线**；③ 彻底重写 [02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md](02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md)（无强塞口播）：以 `db / llm / search-tool` 3 插件贯穿全文，用前后对比伪代码、4 步安全搬家剧本、4 文件 HMR 闭环与第 6 节“70% 微内核 vs 30% DeepSeek Harness 业务与数据面”拼图定位层层展开，并重绘 3 张少字具象推演 Retina 图（`cordis-spatiotemporal-paradigm.png`、`cordis-fiber-lifecycle-fsm.png`、`cordis-loader-hmr-boundary.png`）；经升级版双独立裁判两轮 0 P0 签收及全仓机械 CI 0 报错通过。
