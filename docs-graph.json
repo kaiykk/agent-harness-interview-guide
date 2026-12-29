@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 35,
-  "node_count": 18,
+  "glossary_concept_count": 36,
+  "node_count": 19,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -31,6 +31,7 @@
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
         "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/multi-agent-vs-single-agent-debate.md",
         "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
@@ -56,6 +57,7 @@
         "01-foundations/02-react-and-feedback-loop.md",
         "02-harness-core/README.md",
         "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/multi-agent-vs-single-agent-debate.md",
         "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
@@ -279,6 +281,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
+        "02-harness-core/cases/multi-agent-vs-single-agent-debate.md",
         "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
@@ -299,6 +302,7 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "02-harness-core/README.md",
+        "02-harness-core/cases/multi-agent-vs-single-agent-debate.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
         "05-eval-and-observability/cases/shopify-dispatch-security-harness.md",
@@ -526,6 +530,51 @@
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
+      ]
+    },
+    "02-harness-core/cases/multi-agent-vs-single-agent-debate.md": {
+      "id": "C-multi-agent-vs-single-agent",
+      "type": "case",
+      "topic": "harness-core",
+      "concepts": [
+        "harness",
+        "single-writer-multi-reader",
+        "context-rot",
+        "cross-model-verification",
+        "oracle",
+        "sse-observability"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q05"
+      ],
+      "harness_layers": [
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/GLOSSARY.md"
+      ],
+      "glossary_body_refs": [
+        "context-rot",
+        "cross-model-verification",
+        "harness",
+        "oracle",
+        "single-writer-multi-reader",
+        "sse-observability"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "02-harness-core/README.md",
+        "PROGRESS.md"
       ]
     },
     "02-harness-core/cases/openai-harness-engineering.md": {
