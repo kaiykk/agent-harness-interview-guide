@@ -695,8 +695,7 @@
         "oracle",
         "deterministic-verifier",
         "context-partitioning",
-        "cross-model-verification",
-        "steelman"
+        "cross-model-verification"
       ],
       "answers_questions": [
         "Q01",
@@ -723,8 +722,7 @@
         "cross-model-verification",
         "deterministic-verifier",
         "harness",
-        "oracle",
-        "steelman"
+        "oracle"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
@@ -732,6 +730,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

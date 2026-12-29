@@ -26,8 +26,8 @@
   9. `[DONE]` `03-industry-cases/openai-harness-engineering.md`（升级版双裁判两轮签收）
   10. `[DONE]` `03-industry-cases/stripe-minions-coding-agents.md`（升级版双裁判两轮签收）
   11. `[DONE]` `03-industry-cases/ramp-inspect-background-agent.md`（升级版双裁判两轮签收）
-  12. `[NEXT]` `03-industry-cases/shopify-dispatch-security-harness.md`
-  13. `[TODO]` `03-industry-cases/tencent-octop-memory.md`
+  12. `[DONE]` `03-industry-cases/shopify-dispatch-security-harness.md`（升级版双裁判签收）
+  13. `[NEXT]` `03-industry-cases/tencent-octop-memory.md`
 - **Tier 3｜底层坐标系（3 篇，去希腊字母与大表压缩）**：
   14. `[TODO]` `01-foundations/01-four-paradigms-and-six-layers.md`
   15. `[TODO]` `01-foundations/02-react-and-feedback-loop.md`
@@ -35,6 +35,9 @@
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 12 篇单篇翻新（Tier 2 大厂案例第 7 篇）**：[03-industry-cases/shopify-dispatch-security-harness.md](03-industry-cases/shopify-dispatch-security-harness.md)（`57.9s` 第一人称口播，0 P0 / 0 P1 / 0 P2）。彻底移除独立“双向钢人”板块、希腊字母与主干 9 行大表（下沉至 `<details>` 折叠证据库）；对照 Shopify Engineering Blog（2026.07.29）一手全文，精准修正“证实/丢弃二选一”为原文的“驳回或降级为中低危”、删去未提的“几十万行代码”、厘清确定性编排层开分支与修复智能体写补丁分工、修正 `compiler flags` 编译期内存检测开关释义与“普通内部草稿 PR”口径；翻清 15 处黑箱术语（含 `Ruby on Rails`、安全微调、确定性代码与去重、全局共享依赖、数据模型、自动化集成测试、路由与鉴权拦截层、测试夹具与打桩、代码结构安检门禁、权限中间件/路由总表/核心基类/调用关系、样本偏斜、主干）并闭环 5 处因果与表面矛盾（模型越强越易乱报假警报、30+ 假高危噪音 vs 300+ 经验证分级交付、跨模块翻查留白原因、网页越权不报错画面、凭据防日志外泄），重写对齐三套机制的 `57.9s` 自然口播；通过全新冷启动的升级版裁判 A（三轮 0 P0/0 P1 PASS）与裁判 B（两轮 0 P0/0 P1 无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动第 13 篇（Tier 2 大厂案例收官！）——翻新 `03-industry-cases/tencent-octop-memory.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 11 篇单篇翻新（Tier 2 大厂案例第 6 篇）**：[03-industry-cases/ramp-inspect-background-agent.md](03-industry-cases/ramp-inspect-background-agent.md)（`55.8s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；对照 Ramp Builders Blog（2026.01.12）一手全文，撤回原文未明示的“个人令牌绝不进沙盒”绝对承诺并精准划归本仓库安全加固对策、纠正子会话工具为自建自定义工具（去掉“内置”与虚构字面名）、统一前后端 ~30% 合并 PR 口径与 Cloudflare Durable Objects/Agents SDK 职责划分；翻清 10 处黑箱行话（预热池、`OpenCode` 引擎、`Durable Objects` 与空闲休眠、锁竞争、`Slack`、`DOM/React` 组件树与静默推送、硬熔断、14 天返工率、可观测性与功能开关解耦）并闭环 6 处运行画面与因果（选仓输入预热、二次开发读源码、提交署名 vs 个人令牌代开 PR、多人共享沙盒越权、组件树省 Token 因果、流水线脚本检查阶段高危性），将完整技术栈与本仓库防线下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照一手全文，两轮 0 P0/0 P1/0 P2 无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 12 篇——翻新 `03-industry-cases/shopify-dispatch-security-harness.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
