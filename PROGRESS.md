@@ -10,7 +10,7 @@
 | **M1.6 · 真人校准 v2 样板间与治理升级** | 根因复盘 LLM 裁判膨胀病灶；重写 `2606.20683` 为「场景→机制→骨架+折叠证据库」无双向钢人样板间并通过真人验货（`c69e12c`）；升级 `AGENTS.md` 固化双裁判新红线与逐篇翻新纪律 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
-| **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文 → 4. `arXiv:2608.25512` Cordis 原论文 → 5. `deepseek-harness` 真源码剖析 | `IN_PROGRESS (2/5)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文 → 5. `deepseek-harness` 真源码剖析 | `IN_PROGRESS (3/5)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -39,11 +39,15 @@
 
 1. `[DONE]` `02-harness-core/cases/multi-agent-vs-single-agent-debate.md`（升级版双裁判两轮 0 P0 / 0 P1 签收）
 2. `[DONE]` `02-harness-core/cases/claude-vs-codex-goal-mode.md`（升级版双裁判两轮 0 P0 / 0 P1 签收）
-3. `[TODO]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（*No Reset: Evaluating and Training Persistent Agents on Task Sequences*）
+3. `[DONE]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（升级版双裁判两轮 0 P0 签收）
 4. `[TODO]` `02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md`（Cordis 时空可组合编程范式原论文）
 5. `[TODO]` `02-harness-core/repos/deepseek-harness.md`（`deepseek-ai/deepseek-harness` 真源码剖析 + 融合 `2608.23953` / `2610.00917` / `2610.32813` 非安全实证）
 
 ## 交接日志
+
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.9 Wave 1 第 3 篇（`arXiv:2611.41417`《No Reset》论文拆解）**：[02-harness-core/papers/2611.41417-no-reset-persistent-agents.md](02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)（`54.6s` 第一人称口播，0 P0），完成 `Q01` / `Q04` / `INDEX.md` / `02-harness-core/README.md` 双向挂载。抓取 `arXiv:2611.41417` HTML 全文（93.5 KB）并逐表核验 Table 2–14；首轮盲审被裁判 A 拦下 `OpenClaw`/`Mini-SWE-Agent`/三测试集/`Seq-RL` 三步拆解/`MemoryArena` 与 `MRCR v2` 黑箱词、5 处核心因果桥与口播顺口度，被裁判 B 拦下 5 处 P0（1M 扩窗相对独立基线掉点、SWE-Bench Pro 基座 `-20.2 → -6.0` vs 单题 RL `-21.9` 统计无异、`MemoryArena/MRCR v2` 仅对比单题 RL 未含仅前缀对照组、1,574 次 Python 自动分页观察性统计、RL 阶段无软件工程修 Bug 数据）及 6 处精度微调；第二轮裁判 A 0 P0 PASS，裁判 B 精准拦下 1 处“仅前缀 vs 6 题序列输出差异”的超纲因果脑补并按原句收口定稿，全仓机械 CI 0 报错通过。
+  - **下一步原子动作**：启动 Wave 1 第 4 篇——抓取并撰写 `02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md`（DeepSeek-AI + 北大 Cordis 时空可组合编程范式原论文）。
 
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.9 Wave 1 第 2 篇（持久目标自治循环架构对比）**：[02-harness-core/cases/claude-vs-codex-goal-mode.md](02-harness-core/cases/claude-vs-codex-goal-mode.md)（`52.7s` 第一人称口播，0 P0 / 0 P1），新增术语锚点 [persistent-goal-loop](01-foundations/GLOSSARY.md#persistent-goal-loop) 并完成 `Q01` / `Q05` / `INDEX.md` / `02-harness-core/README.md` 双向挂载。完整抓取并核验 Anthropic Claude Code `/goal` 官方文档、OpenAI `long-running-work.md`、`developer-commands.md`、`Introducing GPT-6.3 Astra` 及 Responses API `persistent-reasoning.md` 五份一手原件；首轮盲审被裁判 A 拦下 9 处 P0（`Conversations API/truncation/Responses API` 拆解、托管钩子与流式 JSON 假死因果、留空 `reasoning.effort` 与托管时钟双向因果、崩溃重放自洽、后台巡检退避与空闲巡检关系、换默认 Haiku 映射波及因果及口播顺口度）、被裁判 B 拦下 5 处 P0（去掉无源月份统一为 2026 年、拆清 ChatGPT 桌面端 `Resting`/`∞`/`/persistent` vs CLI/IDE `/goal` vs API 24h 时钟、区分 Claude `Met` 的达成与自有停机规则、修正 `KernelGen 1P` 为定制 AI 硬件、修正崩溃重放双分支）；修订后双裁判第二轮 0 P0 / 0 P1 签收，全仓机械 CI 0 报错通过。

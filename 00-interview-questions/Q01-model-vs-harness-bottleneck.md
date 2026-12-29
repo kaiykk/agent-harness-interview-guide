@@ -103,6 +103,7 @@ status: verified
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](../01-foundations/01-four-paradigms-and-six-layers.md)
 - [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
 - [论文拆解：arXiv:2606.20683 Agent System & Harness Design 综述](../02-harness-core/papers/2606.20683-agent-harness-survey.md)
+- [论文拆解：arXiv:2611.41417 No Reset 持久会话评测与 Seq-RL 协同训练](../02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)
 - [业界复盘：Manus 上下文工程六大实战原则](../03-memory-and-context/cases/manus-context-engineering.md)
 - [业界复盘：OpenAI Harness Engineering 百万行代码实战](../02-harness-core/cases/openai-harness-engineering.md)
 - [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../02-harness-core/cases/anthropic-long-running-harness.md)
