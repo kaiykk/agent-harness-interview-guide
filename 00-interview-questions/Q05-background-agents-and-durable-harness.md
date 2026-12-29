@@ -119,10 +119,10 @@ status: verified
 
 ## 延伸证据链
 
-- [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../03-industry-cases/stripe-minions-coding-agents.md)
-- [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../03-industry-cases/ramp-inspect-background-agent.md)
-- [业界复盘：Shopify Dispatch 比模型更长寿的安全验证控制面实战](../03-industry-cases/shopify-dispatch-security-harness.md)
-- [业界复盘：OpenAI Harness Engineering 百万行绿地实验对比](../03-industry-cases/openai-harness-engineering.md)
+- [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../02-harness-core/cases/stripe-minions-coding-agents.md)
+- [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../02-harness-core/cases/ramp-inspect-background-agent.md)
+- [业界复盘：Shopify Dispatch 比模型更长寿的安全验证控制面实战](../05-eval-and-observability/cases/shopify-dispatch-security-harness.md)
+- [业界复盘：OpenAI Harness Engineering 百万行绿地实验对比](../02-harness-core/cases/openai-harness-engineering.md)
 - [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
 - [关联真题：Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](Q01-model-vs-harness-bottleneck.md)
 - [关联真题：Q04 · 怎么证明你做的记忆、压缩或 Harness 真的有效？](Q04-eval-and-attribution.md)

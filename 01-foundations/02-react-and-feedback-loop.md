@@ -37,12 +37,12 @@ status: verified
 真实工程里甚至更残酷——前一步的错会直接毒化后面几十步（比如第 3 步找错了订单服务文件，后面 10 步全改在了毫不相干的旧代码上）。要把长程成功率拉到 80%–90% 以上，靠的不是祈祷单步准确率涨到 99.9%，而是**每走几步就引入精准直指错因、少废话少误报的外部报错信号**——因为闷头连跑是“一步错、全盘崩”的连坐乘法，而每走几步就有外部程序当场报出具体错行，单步走歪立刻就地重改，等于把整条长链拆成了几十个可独立纠错的短回合，错误就不会滚成雪崩。反过来也要警惕：如果外部测试本身时好时坏、爱乱报假错，反而会把模型拽进反复瞎改的震荡死循环。
 
 ### 硬墙二：让模型“自己检查自己”有两处天然盲区
-既然需要检查，能不能在提示词最后加一句“提交前请仔细复查你的代码和结果”？一线大厂复盘（见 [Anthropic 长程控制面实战](../03-industry-cases/anthropic-long-running-harness.md)）反复证明这远远不够：
+既然需要检查，能不能在提示词最后加一句“提交前请仔细复查你的代码和结果”？一线大厂复盘（见 [Anthropic 长程控制面实战](../02-harness-core/cases/anthropic-long-running-harness.md)）反复证明这远远不够：
 1. **光盯着躺着没跑起来的源代码，猜不出程序真运行起来的故障**：不把服务拉起来发真实请求，模型靠脑内模拟很难发现补丁把两条网址分配规则（路由）写反了顺序——把请求路径里的英文单词误当成数字编号去解析，真发请求才直接拒收报错（HTTP 422 参数格式错）；做带界面的复杂功能时，更看不出网页画布拖放填充漏触发这类运行期故障；
 2. **[自我评价偏差](GLOSSARY.md#self-evaluation-bias)**：让刚写完代码的模型自己批改作业，它对自己的产出天然带有强烈好评滤镜；哪怕在复杂功能里藏着点下去根本没干活的空壳按钮，它也很容易自己说服自己放行。
 
 ### 硬墙三：没有护栏的仓库里，坏代码会被 AI 高速复制扩散
-在持续迭代的大型代码库里（见 [OpenAI 控制面实战](../03-industry-cases/openai-harness-engineering.md)），大模型极擅长照着眼皮底下的现成代码依样画葫芦。比如修这次订单 500 时，为了图快绕过统一校验层、直接硬改了数据结构，一旦合并进全团队共用的正式代码主干，后面全天高速批量改代码的 AI 就会疯狂模仿这份坏样本，把这种乱写法迅速复制到整个订单与支付模块。**哪怕你在提示词里用感叹号写十遍“严禁写坏代码”，模型读到的真实坏代码样本依然对它有极强模仿拉力；只有靠外部机械检查器在合并前硬拦截，才能截断坏样本扩散。**
+在持续迭代的大型代码库里（见 [OpenAI 控制面实战](../02-harness-core/cases/openai-harness-engineering.md)），大模型极擅长照着眼皮底下的现成代码依样画葫芦。比如修这次订单 500 时，为了图快绕过统一校验层、直接硬改了数据结构，一旦合并进全团队共用的正式代码主干，后面全天高速批量改代码的 AI 就会疯狂模仿这份坏样本，把这种乱写法迅速复制到整个订单与支付模块。**哪怕你在提示词里用感叹号写十遍“严禁写坏代码”，模型读到的真实坏代码样本依然对它有极强模仿拉力；只有靠外部机械检查器在合并前硬拦截，才能截断坏样本扩散。**
 
 ---
 
@@ -123,10 +123,10 @@ status: verified
 
 ### ④ 配套延伸阅读
 - [Q01 · 大模型越强，Agent 瓶颈到底在模型、Harness 还是耦合？](../00-interview-questions/Q01-model-vs-harness-bottleneck.md)
-- [业界复盘：OpenAI Harness Engineering 百万行代码实战](../03-industry-cases/openai-harness-engineering.md)
-- [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../03-industry-cases/anthropic-long-running-harness.md)
-- [业界复盘：Stripe Minions 蓝图编排与检查左移实战](../03-industry-cases/stripe-minions-coding-agents.md)
-- [业界复盘：Shopify Dispatch 长寿安全验证控制面实战](../03-industry-cases/shopify-dispatch-security-harness.md)
+- [业界复盘：OpenAI Harness Engineering 百万行代码实战](../02-harness-core/cases/openai-harness-engineering.md)
+- [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../02-harness-core/cases/anthropic-long-running-harness.md)
+- [业界复盘：Stripe Minions 蓝图编排与检查左移实战](../02-harness-core/cases/stripe-minions-coding-agents.md)
+- [业界复盘：Shopify Dispatch 长寿安全验证控制面实战](../05-eval-and-observability/cases/shopify-dispatch-security-harness.md)
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](01-four-paradigms-and-six-layers.md)
 
 </details>

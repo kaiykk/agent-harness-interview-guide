@@ -29,12 +29,34 @@ RULE_DOC_EXEMPT = {"AGENTS.md", "HANDOFF_SERVER_LABS.md", "PROGRESS.md"}
 FRONTMATTER_DIRS = {
     "00-interview-questions",
     "01-foundations",
-    "02-papers",
-    "03-industry-cases",
-    "04-repo-teardowns",
-    "05-labs",
+    "02-harness-core",
+    "03-memory-and-context",
+    "04-tools-mcp-skills",
+    "05-eval-and-observability",
+    "06-agentic-rl",
+    "07-harness-rsi",
 }
+TOPIC_SLOTS = {"papers", "cases", "repos", "labs"}
 FRONTMATTER_EXEMPT_NAMES = {"INDEX.md", "GLOSSARY.md"}
+
+
+def is_frontmatter_exempt(rel: str, name: str) -> bool:
+    if name in FRONTMATTER_EXEMPT_NAMES:
+        return True
+    parts = rel.split("/")
+    # Exempt domain overview README (`02-harness-core/README.md`) and
+    # empty 4-slot placeholder README (`04-tools-mcp-skills/papers/README.md`),
+    # while STILL requiring frontmatter for real lab docs (`<domain>/labs/<lab>/README.md`).
+    if name == "README.md":
+        if len(parts) == 2:
+            return True
+        if len(parts) == 3 and parts[1] in TOPIC_SLOTS:
+            return True
+    return False
+
+
+def derive_topic(top_dir: str) -> str:
+    return re.sub(r"^\d+-", "", top_dir)
 
 ALLOWED_TYPES = {"question", "foundation", "paper", "case", "repo", "lab"}
 ALLOWED_LAYERS = {"I_obs", "C", "L", "I_act", "S", "V"}
@@ -328,7 +350,7 @@ def check_knowledge_graph(
     for md in md_files:
         rel = str(md.relative_to(ROOT)).replace("\\", "/")
         top_dir = rel.split("/")[0]
-        if top_dir not in FRONTMATTER_DIRS or md.name in FRONTMATTER_EXEMPT_NAMES:
+        if top_dir not in FRONTMATTER_DIRS or is_frontmatter_exempt(rel, md.name):
             continue
         meta = parse_frontmatter(md)
         if not meta:
@@ -394,6 +416,7 @@ def check_knowledge_graph(
         nodes[rel] = {
             "id": doc_id,
             "type": doc_type,
+            "topic": derive_topic(top_dir),
             "concepts": concepts,
             "answers_questions": answers_q,
             "harness_layers": layers,
@@ -459,9 +482,9 @@ def check_knowledge_graph(
 
 def check_labs() -> list[str]:
     errors: list[str] = []
-    labs = sorted((ROOT / "05-labs").rglob("run_lab.py"))
+    labs = sorted(p for p in ROOT.rglob("run_lab.py") if ".git" not in p.parts)
     if not labs:
-        errors.append("[NO LABS] Expected at least one runnable lab under 05-labs/**/run_lab.py")
+        errors.append("[NO LABS] Expected at least one runnable lab (`**/labs/**/run_lab.py`)")
         return errors
     for lab in labs:
         rel_str = str(lab.relative_to(ROOT)).replace("\\", "/")
@@ -496,10 +519,13 @@ def check_labs() -> list[str]:
 def print_garden_report(graph: dict[str, object], glossary_concepts: set[str]) -> None:
     nodes: dict[str, dict[str, object]] = graph["nodes"]  # type: ignore[assignment]
     by_type: dict[str, int] = {}
+    by_topic: dict[str, int] = {}
     concept_usage: dict[str, int] = {}
     for info in nodes.values():
         t = str(info["type"])
         by_type[t] = by_type.get(t, 0) + 1
+        tp = str(info.get("topic", "unknown"))
+        by_topic[tp] = by_topic.get(tp, 0) + 1
         for c in info["concepts"]:  # type: ignore[union-attr]
             concept_usage[str(c).lower()] = concept_usage.get(str(c).lower(), 0) + 1
 
@@ -525,6 +551,7 @@ def print_garden_report(graph: dict[str, object], glossary_concepts: set[str]) -
     print("\n=== DOC-GARDENING HEALTH REPORT ===")
     print(f"Glossary explicit concepts   : {graph['glossary_concept_count']}")
     print(f"Graph nodes indexed          : {graph['node_count']} ({by_type})")
+    print(f"Nodes by domain topic        : {by_topic}")
     if concept_usage:
         top = sorted(concept_usage.items(), key=lambda kv: (-kv[1], kv[0]))[:6]
         print("Most linked concepts         :", ", ".join(f"{k}({v})" for k, v in top))

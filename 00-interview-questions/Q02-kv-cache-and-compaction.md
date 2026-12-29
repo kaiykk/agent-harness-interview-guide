@@ -124,8 +124,8 @@ status: verified
 
 ## 延伸证据链
 
-- [业界复盘：Manus 上下文工程六大实战原则](../03-industry-cases/manus-context-engineering.md)
-- [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-industry-cases/tencent-mur-context-compaction.md)
-- [业界复盘：Anthropic 长程应用控制面（Context Reset vs Compaction 实证）](../03-industry-cases/anthropic-long-running-harness.md)
-- [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
+- [业界复盘：Manus 上下文工程六大实战原则](../03-memory-and-context/cases/manus-context-engineering.md)
+- [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-memory-and-context/cases/tencent-mur-context-compaction.md)
+- [业界复盘：Anthropic 长程应用控制面（Context Reset vs Compaction 实证）](../02-harness-core/cases/anthropic-long-running-harness.md)
+- [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](../01-foundations/01-four-paradigms-and-six-layers.md)

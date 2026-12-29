@@ -2,7 +2,7 @@
 
 > **交接对象**：高内存 / GPU 服务器上的 Gemini Agent（或其他编程 Agent）  
 > **目标仓库**：`https://github.com/kaiykk/agent-harness-interview-guide`  
-> **交接原因**：本机内存与 GPU 资源受限，本机侧负责论文反向拆装、业界实战复盘、双裁判审查与面试题图谱维护；服务器侧专门承接**真实开源仓库源码级剖析（`04-repo-teardowns/`）**与**真实沙盒/模型运行级实验（`05-labs/`）**。
+> **交接原因**：本机内存与 GPU 资源受限，本机侧负责论文反向拆装、业界实战复盘、双裁判审查与面试题图谱维护；服务器侧专门承接各主题域下的**真实开源仓库源码级剖析（`*/repos/`）**与**真实沙盒/模型运行级实验（`*/labs/`）**。
 
 ---
 
@@ -35,26 +35,26 @@
 
 ## 3. 首批 3 张原子任务卡（按优先级依次执行）
 
-### Task S1｜源码剖析：`04-repo-teardowns/mini-swe-agent.md`
+### Task S1｜源码剖析：`02-harness-core/repos/mini-swe-agent.md`
 - **背景与目标**：`arXiv:2606.20683` Table VII 显示：在同模型 `Claude Opus 4` 上，极简 `mini-SWE-agent`（67.6%）仍低于重型 `SWE-agent+tools`（73.2%）；但升级到 `Claude Opus 4.5`（扩展思考）后，仅 ~100 行 Python 的 `mini-SWE-agent`（76.8%）已几乎追平重型沙盒 `OpenHands + CodeAct 2.1`（77.6%），并在 `GPT-5.5` 单行报告中达到 82.6%（而官方对齐控制面 `Vendor scaffold` 在 Opus 4.5 上仍以 80.9% 领先）。你需要直接克隆官方仓库读源码，回答面试官最爱问的“它到底删掉了哪些复杂度、又靠哪些核心原语承重？”
 - **输入源**：`https://github.com/SWE-agent/mini-swe-agent`（记录所读 commit hash）
 - **产出要求**：
   1. 符合 `AGENTS.md` Frontmatter 契约（`id: R-mini-swe-agent`、`type: repo`、`answers_questions: [Q01]`）；
   2. 给出核心执行循环的**真实文件路径、关键函数名与行号范围**；
   3. 逐层映射到本仓库 [六大耦合运行时职责](01-foundations/01-four-paradigms-and-six-layers.md)（哪几层被它极致压缩？哪几层它刻意不做？）；
-  4. 写清双向钢人（为什么在强推理模型 + 强单元测试 Oracle 下极简原语收益逼近重型沙盒，以及它在弱 Oracle / 云端多租户 / 需复杂工具编排场景下的失效边界）；
-  5. 附 45–55 秒 `<!-- spoken-script:start -->` 独立口播，并在 `00-interview-questions/Q01-model-vs-harness-bottleneck.md` 延伸证据链中双向挂载。
+  4. 按 `AGENTS.md` v2 标准写清核心工程机关与不能盲抄的失效边界（取消独立“双向钢人”硬板块：说明为什么在强推理模型 + 强单元测试 Oracle 下极简原语逼近重型沙盒，以及在弱 Oracle / 云端多租户 / 复杂工具编排场景下的失效边界）；
+  5. 附 45–55 秒 `<!-- spoken-script:start -->` 第一人称顺口口播，并在 `00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/README.md` 与 `README.md` 双向挂载。
 
-### Task S2｜源码剖析：`04-repo-teardowns/octop-memory.md`
-- **依赖状态（已解锁）**：对应面试题 [Q03](00-interview-questions/Q03-long-term-memory-hygiene.md) 与官方博客拆解 [tencent-octop-memory.md](03-industry-cases/tencent-octop-memory.md) 均已合并进 `origin/main`，执行 S2 时可直接完成双向挂载（并补齐 `Q03` 的第 3 条实证证据链）。
+### Task S2｜源码剖析：`03-memory-and-context/repos/octop-memory.md`
+- **依赖状态（已解锁）**：对应面试题 [Q03](00-interview-questions/Q03-long-term-memory-hygiene.md) 与官方博客拆解 [tencent-octop-memory.md](03-memory-and-context/cases/tencent-octop-memory.md) 均已合并进 `origin/main`，执行 S2 时可直接完成双向挂载（并补齐 `Q03` 的第 3 条实证证据链）。
 - **背景与目标**：核验腾讯开源 `octop-memory` 的真实代码实现，对比博客宣传与源码落地细节，重点剖析 `RawEvent → Candidate → AtomCard` 三层闸门与防“范围丢失（Scope Erosion）”机制。
 - **输入源**：`https://github.com/TencentCloud/octop-memory`（记录 commit hash）
 - **产出要求**：
   1. 核查真实存储 Schema（SQLite / PostgreSQL 表结构）、入口清洗逻辑（去回显/脱敏）、冲突判定与 `reconcile_manual_documents`（手动强记忆压制）的真实源码位置；
-  2. 核查文章宣传与代码实际实现的差异或未完成部分（如 Eval 基准、并发锁处理、隐私级联硬删除支持度），逐项对照 [tencent-octop-memory.md](03-industry-cases/tencent-octop-memory.md)；
-  3. 符合 Frontmatter 契约（`id: R-octop-memory`、`type: repo`、`answers_questions: [Q03]`）与冷打开独立可读标准，附 45–55 秒口播，并在 `00-interview-questions/Q03-long-term-memory-hygiene.md` 与 `README.md` 双向挂载。
+  2. 核查文章宣传与代码实际实现的差异或未完成部分（如 Eval 基准、并发锁处理、隐私级联硬删除支持度），逐项对照 [tencent-octop-memory.md](03-memory-and-context/cases/tencent-octop-memory.md)；
+  3. 符合 Frontmatter 契约（`id: R-octop-memory`、`type: repo`、`answers_questions: [Q03]`）与真人校准 v2 标准，附 45–55 秒第一人称口播，并在 `00-interview-questions/Q03-long-term-memory-hygiene.md`、`03-memory-and-context/README.md` 与 `README.md` 双向挂载。
 
-### Task S3｜可运行实战实验：`05-labs/lab02-planner-generator-evaluator/`
+### Task S3｜可运行实战实验：`02-harness-core/labs/lab02-planner-generator-evaluator/`
 - **背景与目标**：复现 Anthropic Long-Running Harness 的最小 GAN 式三 Agent 对抗闭环（`Planner + Generator + 独立 Evaluator`），与单 Agent 基线在同一具体任务（例如生成一个可运行带交互与单测的轻量 Web 小工具或 CLI 引擎）上对比。
 - **产出要求**：
   1. `README.md` 必须带标准 Frontmatter（`id: L02`、`type: lab`、`answers_questions: [Q01]`）并在 `Q01` 与 `README.md` 双向挂载；
@@ -67,7 +67,7 @@
 
 ```text
 请先读取仓库根目录的 AGENTS.md、PROGRESS.md 和 HANDOFF_SERVER_LABS.md。
-遵循双机 Git 分支纪律，先同步 origin/main 并创建新分支 feat/teardown-mini-swe-agent，开始执行 Task S1（剖析 SWE-agent/mini-swe-agent 真源码并产出冷打开独立可读的 04-repo-teardowns/mini-swe-agent.md）。
+遵循双机 Git 分支纪律，先同步 origin/main 并创建新分支 feat/teardown-mini-swe-agent，开始执行 Task S1（剖析 SWE-agent/mini-swe-agent 真源码并产出符合 v2 标准的 02-harness-core/repos/mini-swe-agent.md）。
 完成后：
 1. 若环境支持子代理，派两个独立裁判（冷读者裁判 + 一手源码溯源/80K 面试官裁判）盲审并修复全部 P0/P1 缺陷；若不支持，按 AGENTS.md 清单自检并保持 status: draft、标明 LOCALLY_VERIFIED 交由本机复审；
 2. 同步把新文档双向挂载到 Q01 与 README.md；

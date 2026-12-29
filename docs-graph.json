@@ -6,6 +6,7 @@
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
       "type": "question",
+      "topic": "interview-questions",
       "concepts": [
         "harness",
         "trajectory",
@@ -29,15 +30,15 @@
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -53,15 +54,16 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "02-harness-core/README.md",
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -69,6 +71,7 @@
     "00-interview-questions/Q02-kv-cache-and-compaction.md": {
       "id": "Q02",
       "type": "question",
+      "topic": "interview-questions",
       "concepts": [
         "harness",
         "context-rot",
@@ -99,10 +102,10 @@
       "outbound_links": [
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -126,10 +129,11 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -137,6 +141,7 @@
     "00-interview-questions/Q03-long-term-memory-hygiene.md": {
       "id": "Q03",
       "type": "question",
+      "topic": "interview-questions",
       "concepts": [
         "harness",
         "scope-erosion",
@@ -159,7 +164,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/tencent-octop-memory.md"
+        "03-memory-and-context/cases/tencent-octop-memory.md"
       ],
       "glossary_body_refs": [
         "abstention-accuracy",
@@ -174,7 +179,8 @@
       "inbound_links": [
         "00-interview-questions/INDEX.md",
         "01-foundations/03-memory-architecture-and-eval.md",
-        "03-industry-cases/tencent-octop-memory.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
         "HANDOFF_SERVER_LABS.md",
         "PROGRESS.md",
         "README.md"
@@ -183,6 +189,7 @@
     "00-interview-questions/Q04-eval-and-attribution.md": {
       "id": "Q04",
       "type": "question",
+      "topic": "interview-questions",
       "concepts": [
         "harness",
         "kv-cache",
@@ -210,11 +217,11 @@
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "01-foundations/GLOSSARY.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/tencent-octop-memory.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -234,8 +241,9 @@
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/03-memory-architecture-and-eval.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/tencent-octop-memory.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "05-eval-and-observability/README.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -243,6 +251,7 @@
     "00-interview-questions/Q05-background-agents-and-durable-harness.md": {
       "id": "Q05",
       "type": "question",
+      "topic": "interview-questions",
       "concepts": [
         "harness",
         "blueprint-orchestration",
@@ -270,10 +279,10 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md"
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "blueprint-orchestration",
@@ -289,9 +298,10 @@
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md",
+        "02-harness-core/README.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -299,6 +309,7 @@
     "01-foundations/01-four-paradigms-and-six-layers.md": {
       "id": "F01",
       "type": "foundation",
+      "topic": "foundations",
       "concepts": [
         "harness",
         "context-rot",
@@ -324,15 +335,15 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "03-industry-cases/tencent-octop-memory.md"
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -347,7 +358,11 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "04-tools-mcp-skills/README.md",
+        "06-agentic-rl/README.md",
+        "07-harness-rsi/README.md",
         "HANDOFF_SERVER_LABS.md",
         "PROGRESS.md",
         "README.md"
@@ -356,6 +371,7 @@
     "01-foundations/02-react-and-feedback-loop.md": {
       "id": "F02",
       "type": "foundation",
+      "topic": "foundations",
       "concepts": [
         "harness",
         "react",
@@ -381,10 +397,10 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md"
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -400,7 +416,9 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "03-industry-cases/openai-harness-engineering.md",
+        "02-harness-core/README.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "05-eval-and-observability/README.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -408,6 +426,7 @@
     "01-foundations/03-memory-architecture-and-eval.md": {
       "id": "F03",
       "type": "foundation",
+      "topic": "foundations",
       "concepts": [
         "harness",
         "soft-invalidation",
@@ -431,7 +450,7 @@
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/tencent-octop-memory.md"
+        "03-memory-and-context/cases/tencent-octop-memory.md"
       ],
       "glossary_body_refs": [
         "abstention-accuracy",
@@ -446,65 +465,16 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "03-memory-and-context/README.md",
+        "05-eval-and-observability/README.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "02-papers/surveys/2606.20683-agent-harness-survey.md": {
-      "id": "P-2606-20683",
-      "type": "paper",
-      "concepts": [
-        "harness",
-        "trajectory",
-        "oracle",
-        "ablation",
-        "kv-cache"
-      ],
-      "answers_questions": [
-        "Q01"
-      ],
-      "harness_layers": [
-        "I_obs",
-        "C",
-        "L",
-        "I_act",
-        "S",
-        "V"
-      ],
-      "status": "verified",
-      "outbound_links": [
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "01-foundations/01-four-paradigms-and-six-layers.md",
-        "01-foundations/GLOSSARY.md",
-        "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/openai-harness-engineering.md",
-        "03-industry-cases/ramp-inspect-background-agent.md",
-        "03-industry-cases/shopify-dispatch-security-harness.md",
-        "03-industry-cases/stripe-minions-coding-agents.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
-        "03-industry-cases/tencent-octop-memory.md"
-      ],
-      "glossary_body_refs": [
-        "ablation",
-        "harness",
-        "kv-cache",
-        "oracle",
-        "trajectory"
-      ],
-      "inbound_links": [
-        "00-interview-questions/INDEX.md",
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "00-interview-questions/Q04-eval-and-attribution.md",
-        "01-foundations/01-four-paradigms-and-six-layers.md",
-        "AGENTS.md",
-        "PROGRESS.md",
-        "README.md"
-      ]
-    },
-    "03-industry-cases/anthropic-long-running-harness.md": {
+    "02-harness-core/cases/anthropic-long-running-harness.md": {
       "id": "C-anthropic-long-running-harness",
       "type": "case",
+      "topic": "harness-core",
       "concepts": [
         "harness",
         "context-rot",
@@ -552,70 +522,16 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "03-industry-cases/manus-context-engineering.md": {
-      "id": "C-manus-context-engineering",
-      "type": "case",
-      "concepts": [
-        "harness",
-        "kv-cache",
-        "context-rot",
-        "logit-masking",
-        "reversible-compression",
-        "attention-recitation",
-        "ttl",
-        "monotonic-boundary",
-        "object-storage",
-        "fallback"
-      ],
-      "answers_questions": [
-        "Q01",
-        "Q02"
-      ],
-      "harness_layers": [
-        "I_obs",
-        "C",
-        "L",
-        "I_act",
-        "S"
-      ],
-      "status": "verified",
-      "outbound_links": [
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "00-interview-questions/Q02-kv-cache-and-compaction.md",
-        "01-foundations/GLOSSARY.md",
-        "03-industry-cases/tencent-mur-context-compaction.md"
-      ],
-      "glossary_body_refs": [
-        "attention-recitation",
-        "context-rot",
-        "fallback",
-        "harness",
-        "kv-cache",
-        "logit-masking",
-        "monotonic-boundary",
-        "object-storage",
-        "reversible-compression",
-        "ttl"
-      ],
-      "inbound_links": [
-        "00-interview-questions/INDEX.md",
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "00-interview-questions/Q02-kv-cache-and-compaction.md",
-        "01-foundations/01-four-paradigms-and-six-layers.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
-        "PROGRESS.md",
-        "README.md"
-      ]
-    },
-    "03-industry-cases/openai-harness-engineering.md": {
+    "02-harness-core/cases/openai-harness-engineering.md": {
       "id": "C-openai-harness-engineering",
       "type": "case",
+      "topic": "harness-core",
       "concepts": [
         "harness",
         "progressive-disclosure",
@@ -653,14 +569,16 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "03-industry-cases/ramp-inspect-background-agent.md": {
+    "02-harness-core/cases/ramp-inspect-background-agent.md": {
       "id": "C-ramp-inspect",
       "type": "case",
+      "topic": "harness-core",
       "concepts": [
         "harness",
         "sandbox-prewarming",
@@ -696,63 +614,17 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "04-tools-mcp-skills/README.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "03-industry-cases/shopify-dispatch-security-harness.md": {
-      "id": "C-shopify-dispatch",
-      "type": "case",
-      "concepts": [
-        "harness",
-        "oracle",
-        "deterministic-verifier",
-        "context-partitioning",
-        "cross-model-verification"
-      ],
-      "answers_questions": [
-        "Q01",
-        "Q04",
-        "Q05"
-      ],
-      "harness_layers": [
-        "I_obs",
-        "C",
-        "L",
-        "I_act",
-        "S",
-        "V"
-      ],
-      "status": "verified",
-      "outbound_links": [
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "00-interview-questions/Q04-eval-and-attribution.md",
-        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "01-foundations/GLOSSARY.md"
-      ],
-      "glossary_body_refs": [
-        "context-partitioning",
-        "cross-model-verification",
-        "deterministic-verifier",
-        "harness",
-        "oracle"
-      ],
-      "inbound_links": [
-        "00-interview-questions/INDEX.md",
-        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
-        "00-interview-questions/Q04-eval-and-attribution.md",
-        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "01-foundations/01-four-paradigms-and-six-layers.md",
-        "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "PROGRESS.md",
-        "README.md"
-      ]
-    },
-    "03-industry-cases/stripe-minions-coding-agents.md": {
+    "02-harness-core/cases/stripe-minions-coding-agents.md": {
       "id": "C-stripe-minions",
       "type": "case",
+      "topic": "harness-core",
       "concepts": [
         "harness",
         "blueprint-orchestration",
@@ -795,14 +667,130 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "04-tools-mcp-skills/README.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "03-industry-cases/tencent-mur-context-compaction.md": {
+    "02-harness-core/papers/2606.20683-agent-harness-survey.md": {
+      "id": "P-2606-20683",
+      "type": "paper",
+      "topic": "harness-core",
+      "concepts": [
+        "harness",
+        "trajectory",
+        "oracle",
+        "ablation",
+        "kv-cache"
+      ],
+      "answers_questions": [
+        "Q01"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/cases/anthropic-long-running-harness.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
+      ],
+      "glossary_body_refs": [
+        "ablation",
+        "harness",
+        "kv-cache",
+        "oracle",
+        "trajectory"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "02-harness-core/README.md",
+        "07-harness-rsi/README.md",
+        "AGENTS.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
+    "03-memory-and-context/cases/manus-context-engineering.md": {
+      "id": "C-manus-context-engineering",
+      "type": "case",
+      "topic": "memory-and-context",
+      "concepts": [
+        "harness",
+        "kv-cache",
+        "context-rot",
+        "logit-masking",
+        "reversible-compression",
+        "attention-recitation",
+        "ttl",
+        "monotonic-boundary",
+        "object-storage",
+        "fallback"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q02"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "01-foundations/GLOSSARY.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md"
+      ],
+      "glossary_body_refs": [
+        "attention-recitation",
+        "context-rot",
+        "fallback",
+        "harness",
+        "kv-cache",
+        "logit-masking",
+        "monotonic-boundary",
+        "object-storage",
+        "reversible-compression",
+        "ttl"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "PROGRESS.md",
+        "README.md"
+      ]
+    },
+    "03-memory-and-context/cases/tencent-mur-context-compaction.md": {
       "id": "C-tencent-mur-compaction",
       "type": "case",
+      "topic": "memory-and-context",
       "concepts": [
         "context-rot",
         "stub",
@@ -828,7 +816,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
       "glossary_body_refs": [
         "context-rot",
@@ -846,16 +834,18 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "03-industry-cases/tencent-octop-memory.md": {
+    "03-memory-and-context/cases/tencent-octop-memory.md": {
       "id": "C-tencent-octop-memory",
       "type": "case",
+      "topic": "memory-and-context",
       "concepts": [
         "harness",
         "scope-erosion",
@@ -896,15 +886,17 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/03-memory-architecture-and-eval.md",
-        "02-papers/surveys/2606.20683-agent-harness-survey.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "03-memory-and-context/README.md",
         "HANDOFF_SERVER_LABS.md",
         "PROGRESS.md",
         "README.md"
       ]
     },
-    "05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md": {
+    "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md": {
       "id": "L01",
       "type": "lab",
+      "topic": "memory-and-context",
       "concepts": [
         "kv-cache",
         "stub",
@@ -924,8 +916,8 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
-        "03-industry-cases/manus-context-engineering.md",
-        "03-industry-cases/tencent-mur-context-compaction.md"
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md"
       ],
       "glossary_body_refs": [
         "stub",
@@ -936,7 +928,59 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
-        "03-industry-cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "README.md"
+      ]
+    },
+    "05-eval-and-observability/cases/shopify-dispatch-security-harness.md": {
+      "id": "C-shopify-dispatch",
+      "type": "case",
+      "topic": "eval-and-observability",
+      "concepts": [
+        "harness",
+        "oracle",
+        "deterministic-verifier",
+        "context-partitioning",
+        "cross-model-verification"
+      ],
+      "answers_questions": [
+        "Q01",
+        "Q04",
+        "Q05"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/GLOSSARY.md"
+      ],
+      "glossary_body_refs": [
+        "context-partitioning",
+        "cross-model-verification",
+        "deterministic-verifier",
+        "harness",
+        "oracle"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/02-react-and-feedback-loop.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "05-eval-and-observability/README.md",
+        "PROGRESS.md",
         "README.md"
       ]
     }

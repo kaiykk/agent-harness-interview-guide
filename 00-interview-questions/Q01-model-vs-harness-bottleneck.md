@@ -29,10 +29,10 @@ status: verified
 ### 画面一：窗口变脏和缓存爆单是工程物理规律，模型再聪明也绕不过去
 - 多轮工具调用里，每查一次日志、读一次文件，输出都会不断往对话窗口里追加。在 128K–200K 主流窗口里，随着对话拉长和脏日志堆积，填满超过约 **70%** 就容易注意力稀释、忘掉最初指令，行业称作 **[Context Rot](../01-foundations/GLOSSARY.md#context-rot)**；
 - 更致命的是账单陷阱：大模型服务端靠 **[前缀缓存（KV Cache / Prompt Cache）](../01-foundations/GLOSSARY.md#kv-cache)** 省钱——只要历史对话从头开始一字不改，之前算过的中间状态就能直接复用；可一旦外围程序写错压缩规则，每走一步把刚滑出保留区的旧工具输出改成短占位符，就会破坏前缀匹配，逼着服务端把后面几万 Token 反复重算付费。
-- **真实生产账单**：腾讯 MUR AI 团队在一个 **177 步**、耗时 59 分钟的长任务里，就因为这种按步滑窗替换，一笔任务烧了 **\$77.3**，其中原文统计 **83%（\$64.8）** 全花在了单价是 5 分钟缓存有效期（TTL）命中读 **12.5 倍** 的缓存重写上。这笔冤枉钱，换再强的模型也省不下来（完整复盘见 [腾讯 MUR AI 压缩复盘](../03-industry-cases/tencent-mur-context-compaction.md)，成本复现见 [Lab 01 模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)）。
+- **真实生产账单**：腾讯 MUR AI 团队在一个 **177 步**、耗时 59 分钟的长任务里，就因为这种按步滑窗替换，一笔任务烧了 **\$77.3**，其中原文统计 **83%（\$64.8）** 全花在了单价是 5 分钟缓存有效期（TTL）命中读 **12.5 倍** 的缓存重写上。这笔冤枉钱，换再强的模型也省不下来（完整复盘见 [腾讯 MUR AI 压缩复盘](../03-memory-and-context/cases/tencent-mur-context-compaction.md)，成本复现见 [Lab 01 模拟器](../03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md)）。
 
 ### 画面二：同一个模型，换套外围控制面能直接拉开十几个百分点和近十倍开销
-拿 2026 年 Agent 系统综述（[arXiv:2606.20683](../02-papers/surveys/2606.20683-agent-harness-survey.md)）里的两组同模型对比，就能看清外围控制面有多大话语权：
+拿 2026 年 Agent 系统综述（[arXiv:2606.20683](../02-harness-core/papers/2606.20683-agent-harness-survey.md)）里的两组同模型对比，就能看清外围控制面有多大话语权：
 - **修代码场景（`SWE-bench Verified`，500 道带隐藏单元测试的真实 GitHub Issue）**：同样用 `GPT-4o`，用开放交互循环 **`SWE-agent`**（让模型自己反复敲命令行找文件、改代码、跑测试）只修好了 **23.2%**，因为自由探索在长轨迹里极易塞满无关代码并跑偏；换成固定三步流水线 **`Agentless`**（取消自由循环，硬切成“先定位 → 再生成修复 → 最后验证与补丁筛选”），解决率直接涨到 **38.8%（+15.6 个百分点）**。
 - **敲命令行场景（`Terminal-Bench 2.0`，445 次在隔离终端沙盒里查文件、装工具、看日志、改配置并跑通验收脚本的试验）**：同样用 `Claude Opus 4.6`，跑基准自带的轻输入参考脚手架（中位输入仅 `79.4K Token`）只拿到 **62.9%**，近两成任务跑超时（`18.2%`）；换上一套自动搜索优化提示词与运行时策略的重上下文脚手架后，成功率拉升到 **76.4%（+13.5 个百分点）**、超时率砍半（`7.9%`），代价却是中位输入暴涨到 **`755.0K Token`（9.5 倍）**。原论文这组数据属端到端资源观测、未公开逐行源码，但账单本身已说明真相：**外围提分与防超时不是免费午餐，本质是用更重的上下文与长轨迹成本去换可靠性**（具体框架名见文末折叠证据库）。
 
@@ -102,12 +102,12 @@ status: verified
 
 - [底层坐标系：Agent 工程四阶段演进与六大耦合职责](../01-foundations/01-four-paradigms-and-six-layers.md)
 - [闭环原理：ReAct 演进与长程 Agent 三层验证闭环](../01-foundations/02-react-and-feedback-loop.md)
-- [论文拆解：arXiv:2606.20683 Agent System & Harness Design 综述](../02-papers/surveys/2606.20683-agent-harness-survey.md)
-- [业界复盘：Manus 上下文工程六大实战原则](../03-industry-cases/manus-context-engineering.md)
-- [业界复盘：OpenAI Harness Engineering 百万行代码实战](../03-industry-cases/openai-harness-engineering.md)
-- [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../03-industry-cases/anthropic-long-running-harness.md)
-- [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../03-industry-cases/stripe-minions-coding-agents.md)
-- [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../03-industry-cases/ramp-inspect-background-agent.md)
-- [业界复盘：Shopify Dispatch 安全验证控制面与异构测试 Oracle](../03-industry-cases/shopify-dispatch-security-harness.md)
-- [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-industry-cases/tencent-mur-context-compaction.md)
-- [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../05-labs/lab01-kv-cache-sliding-vs-monotonic/README.md)
+- [论文拆解：arXiv:2606.20683 Agent System & Harness Design 综述](../02-harness-core/papers/2606.20683-agent-harness-survey.md)
+- [业界复盘：Manus 上下文工程六大实战原则](../03-memory-and-context/cases/manus-context-engineering.md)
+- [业界复盘：OpenAI Harness Engineering 百万行代码实战](../02-harness-core/cases/openai-harness-engineering.md)
+- [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../02-harness-core/cases/anthropic-long-running-harness.md)
+- [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../02-harness-core/cases/stripe-minions-coding-agents.md)
+- [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../02-harness-core/cases/ramp-inspect-background-agent.md)
+- [业界复盘：Shopify Dispatch 安全验证控制面与异构测试 Oracle](../05-eval-and-observability/cases/shopify-dispatch-security-harness.md)
+- [业界复盘：腾讯 MUR AI 上下文压缩与四级水位线实战](../03-memory-and-context/cases/tencent-mur-context-compaction.md)
+- [可运行实验：Lab 01 KV Cache 滑窗击穿 vs 双阈值滞回模拟器](../03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md)

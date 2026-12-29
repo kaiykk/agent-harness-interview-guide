@@ -111,6 +111,6 @@ status: verified
 ### ③ 配套延伸阅读
 - [Q03 · 长期记忆越用越脏、旧事实冲突与适用范围丢失怎么治理？](../00-interview-questions/Q03-long-term-memory-hygiene.md)
 - [Q04 · 怎么证明你做的记忆、压缩或 Harness 真的有效，而不是自嗨？](../00-interview-questions/Q04-eval-and-attribution.md)
-- [业界复盘：腾讯 Octop Memory 三层晋升闸门与范围防丢实战](../03-industry-cases/tencent-octop-memory.md)
+- [业界复盘：腾讯 Octop Memory 三层晋升闸门与范围防丢实战](../03-memory-and-context/cases/tencent-octop-memory.md)
 
 </details>
