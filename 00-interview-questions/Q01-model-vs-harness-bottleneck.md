@@ -107,6 +107,7 @@ status: verified
 - [业界复盘：OpenAI Harness Engineering 百万行代码实战](../02-harness-core/cases/openai-harness-engineering.md)
 - [业界复盘：Anthropic 长程应用三智能体对抗与消融实战](../02-harness-core/cases/anthropic-long-running-harness.md)
 - [业界复盘：多智能体架构论战与 2026“多读单写”生产共识](../02-harness-core/cases/multi-agent-vs-single-agent-debate.md)
+- [业界复盘：持久目标自治循环（Claude `/goal` vs Codex & GPT-6.3 Astra Persistent）](../02-harness-core/cases/claude-vs-codex-goal-mode.md)
 - [业界复盘：Stripe Minions 数亿行支付存量库每周 1,300+ 零手写 PR 实战](../02-harness-core/cases/stripe-minions-coding-agents.md)
 - [业界复盘：Ramp Inspect 秒级沙盒预热、多人协同与防自审架构](../02-harness-core/cases/ramp-inspect-background-agent.md)
 - [业界复盘：Shopify Dispatch 安全验证控制面与异构测试 Oracle](../05-eval-and-observability/cases/shopify-dispatch-security-harness.md)
