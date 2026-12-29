@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 36,
+  "glossary_concept_count": 35,
   "node_count": 18,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
@@ -446,6 +446,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

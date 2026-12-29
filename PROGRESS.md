@@ -8,7 +8,7 @@
 | **M1 · 第 1–3 批（Q01–Q04 核心体系收官）** | `Manus` / `OpenAI` / `Anthropic` / `Octop Memory` + `ReAct` 三层验证闭环 + 记忆架构与八大基准全景 + `Q02` / `Q03` / `Q04` + 解锁服务器 Task S2 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.5 · 第 1–2 批（后台 Agent 与长寿控制面）** | `Stripe Minions` + `Ramp Inspect` + `Shopify Dispatch` + Anthropic 前传融合 + `Q05` + 6 项新术语 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.6 · 真人校准 v2 样板间与治理升级** | 根因复盘 LLM 裁判膨胀病灶；重写 `2606.20683` 为「场景→机制→骨架+折叠证据库」无双向钢人样板间并通过真人验货（`c69e12c`）；升级 `AGENTS.md` 固化双裁判新红线与逐篇翻新纪律 | `DONE` | `INDEPENDENTLY_VERIFIED` |
-| **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `IN_PROGRESS` | — |
+| **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -31,10 +31,13 @@
 - **Tier 3｜底层坐标系（3 篇，去希腊字母与大表压缩）**：
   14. `[DONE]` `01-foundations/01-four-paradigms-and-six-layers.md`（升级版双裁判两轮签收）
   15. `[DONE]` `01-foundations/02-react-and-feedback-loop.md`（升级版双裁判两轮签收）
-  16. `[NEXT]` `01-foundations/03-memory-architecture-and-eval.md`
+  16. `[DONE]` `01-foundations/03-memory-architecture-and-eval.md`（升级版双裁判两轮签收，**Tier 3 与 M1.7 全部 16/16 完美收官！**）
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 16 篇单篇翻新（Tier 3 与全库 16/16 核心文档按真人校准 v2 标准全部收官！）**：[01-foundations/03-memory-architecture-and-eval.md](01-foundations/03-memory-architecture-and-eval.md)（0 P0 / 0 P1），并同步完成文档园丁清理——移除 [01-foundations/GLOSSARY.md](01-foundations/GLOSSARY.md) 中已无引用的旧 `steelman` 术语词条（实现全库 `Unused glossary concepts: none`）。本篇彻底移除主干 8 行 Benchmark 大表与两张术语表（全量下沉 `<details>` 折叠证据库）；用“半年编码兼生活助理”5 条线索完整贯穿三类记忆、五种存法、冷热四档、Oracle 两步排错与八大公开基准四个成长关口；对照 `Q03/Q04/Octop/GLOSSARY` 及一手论文口径精准补全 `LoCoMo` 大模型裁判百分制协议与“回答端 P95 延迟（不含写入）”、`LongMemEval` `115K` 子集与全量直塞 `GPT-4o` `60.2%` 基线及短集输/长集赢反转因果、`MemBench`/`BEAM` 跌落机理、`HippoRAG 2` 静态套件综合口径与 `MemoryAgentBench` 四项全科；通过全新冷启动的升级版裁判 A（两轮 0 P0/0 P1 PASS）与裁判 B（两轮 0 P0/0 P1 无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：本机轻量化 v2 翻新队列（M1.7）已 100% 清零；后续可按需进入真人冷打开抽检/口播背诵压测（环 4），或在服务器侧按 [HANDOFF_SERVER_LABS.md](HANDOFF_SERVER_LABS.md) 推进 M2（真源码剖析 `mini-SWE-agent` / `octop-memory` + Lab 02）。
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 15 篇单篇翻新（Tier 3 底层坐标系第 2 篇，全库 15/16 达成！）**：[01-foundations/02-react-and-feedback-loop.md](01-foundations/02-react-and-feedback-loop.md)（0 P0 / 0 P1）。彻底移除主干 LaTeX 公式（`0.95^50` 改纯中文直觉）与两张主干大表（三代演进表、三层验证阶梯表及防作弊配置细则下沉至 `<details>` 折叠证据库）；用“排查线上订单接口 HTTP 500 报错（追到优惠券空值根因）”主场景贯穿 2022/2024/2026 三代演进、三堵硬墙与三层验证阶梯，重绘经脚本校验像素对齐的分叉验证阶梯图（第 2 层出口显式区分“纯后端/可脚本验收直接放行”与“复杂交互/主观体验按需触发第 3 层”）；对照全库已验真案例精准校准 Anthropic“网页画布拖放填充漏触发”与“点下去只切换按钮状态、根本没采集麦克风声音”一手口径，补齐 20 处黑箱术语人话解释与 8 处因果桥梁；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照四篇已验真案例，两轮 0 P0/0 P1/0 P2 无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动最后一篇（第 16 篇，M1.7 全部收官！）——翻新 `01-foundations/03-memory-architecture-and-eval.md`（并同步清理 `GLOSSARY.md` 已无引用的 `steelman` 术语词条）。
