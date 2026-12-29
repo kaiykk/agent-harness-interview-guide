@@ -382,7 +382,9 @@
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
         "03-industry-cases/anthropic-long-running-harness.md",
-        "03-industry-cases/openai-harness-engineering.md"
+        "03-industry-cases/openai-harness-engineering.md",
+        "03-industry-cases/shopify-dispatch-security-harness.md",
+        "03-industry-cases/stripe-minions-coding-agents.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -399,6 +401,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "03-industry-cases/openai-harness-engineering.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
@@ -740,6 +743,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"
@@ -789,6 +793,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/02-react-and-feedback-loop.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "PROGRESS.md",
         "README.md"

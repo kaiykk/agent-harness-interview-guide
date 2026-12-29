@@ -30,11 +30,14 @@
   13. `[DONE]` `03-industry-cases/tencent-octop-memory.md`（升级版双裁判两轮签收，**Tier 2 全部收官！**）
 - **Tier 3｜底层坐标系（3 篇，去希腊字母与大表压缩）**：
   14. `[DONE]` `01-foundations/01-four-paradigms-and-six-layers.md`（升级版双裁判两轮签收）
-  15. `[NEXT]` `01-foundations/02-react-and-feedback-loop.md`
-  16. `[TODO]` `01-foundations/03-memory-architecture-and-eval.md`
+  15. `[DONE]` `01-foundations/02-react-and-feedback-loop.md`（升级版双裁判两轮签收）
+  16. `[NEXT]` `01-foundations/03-memory-architecture-and-eval.md`
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 15 篇单篇翻新（Tier 3 底层坐标系第 2 篇，全库 15/16 达成！）**：[01-foundations/02-react-and-feedback-loop.md](01-foundations/02-react-and-feedback-loop.md)（0 P0 / 0 P1）。彻底移除主干 LaTeX 公式（`0.95^50` 改纯中文直觉）与两张主干大表（三代演进表、三层验证阶梯表及防作弊配置细则下沉至 `<details>` 折叠证据库）；用“排查线上订单接口 HTTP 500 报错（追到优惠券空值根因）”主场景贯穿 2022/2024/2026 三代演进、三堵硬墙与三层验证阶梯，重绘经脚本校验像素对齐的分叉验证阶梯图（第 2 层出口显式区分“纯后端/可脚本验收直接放行”与“复杂交互/主观体验按需触发第 3 层”）；对照全库已验真案例精准校准 Anthropic“网页画布拖放填充漏触发”与“点下去只切换按钮状态、根本没采集麦克风声音”一手口径，补齐 20 处黑箱术语人话解释与 8 处因果桥梁；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照四篇已验真案例，两轮 0 P0/0 P1/0 P2 无回归 PASS）双签收及机械 CI 0 报错。
+  - **下一步原子动作**：按严格单篇闭环启动最后一篇（第 16 篇，M1.7 全部收官！）——翻新 `01-foundations/03-memory-architecture-and-eval.md`（并同步清理 `GLOSSARY.md` 已无引用的 `steelman` 术语词条）。
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 14 篇单篇翻新（Tier 3 底层坐标系第 1 篇）**：[01-foundations/01-four-paradigms-and-six-layers.md](01-foundations/01-four-paradigms-and-six-layers.md)（0 P0 / 0 P1）。彻底移除主干区全部希腊字母/LaTeX 公式与 6 行大表（将综述形式化六元组 `H = <I_obs, C, L, I_act, S, V>` 与四阶段速查表下沉至 `<details>` 折叠证据库）；让开篇“修支付回调偶发超时”具体场景完整贯穿全部 6 层职责并首尾呼应，重构经脚本校验全角像素对齐的竖向闭环流程图（按真实时序彻底拆开 `6a 事前拦截` 与 `6b 事后验真`）；对照 `arXiv:2606.20683` 与全库 `verified` 文档，校准四阶段演进主轴、阶段 4 完整原名 `Agent-Native Training and Co-Evolution` 及内化能力（移除未提的“部分记忆管理”）、第 4 层 MCP（本地+远程）与商业接口 vs 自托管动作遮蔽边界（精准改为“选中概率清零”并挂钩 Ramp + Manus），翻清 11 组黑箱术语与 4 处因果断层；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照论文原件与全库口径，两轮无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 15 篇（Tier 3 第 2 篇）——翻新 `01-foundations/02-react-and-feedback-loop.md`（去希腊字母与大表压缩）。
