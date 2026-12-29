@@ -845,7 +845,7 @@
         "soft-invalidation",
         "retrieval-orchestrator",
         "sse-observability",
-        "steelman"
+        "abstention-accuracy"
       ],
       "answers_questions": [
         "Q03",
@@ -853,6 +853,7 @@
       ],
       "harness_layers": [
         "C",
+        "I_act",
         "S",
         "V"
       ],
@@ -863,12 +864,12 @@
         "01-foundations/GLOSSARY.md"
       ],
       "glossary_body_refs": [
+        "abstention-accuracy",
         "harness",
         "retrieval-orchestrator",
         "scope-erosion",
         "soft-invalidation",
         "sse-observability",
-        "steelman",
         "truth-hierarchy"
       ],
       "inbound_links": [
@@ -878,6 +879,7 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "02-papers/surveys/2606.20683-agent-harness-survey.md",
         "HANDOFF_SERVER_LABS.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },

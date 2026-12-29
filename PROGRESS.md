@@ -27,14 +27,17 @@
   10. `[DONE]` `03-industry-cases/stripe-minions-coding-agents.md`（升级版双裁判两轮签收）
   11. `[DONE]` `03-industry-cases/ramp-inspect-background-agent.md`（升级版双裁判两轮签收）
   12. `[DONE]` `03-industry-cases/shopify-dispatch-security-harness.md`（升级版双裁判签收）
-  13. `[NEXT]` `03-industry-cases/tencent-octop-memory.md`
+  13. `[DONE]` `03-industry-cases/tencent-octop-memory.md`（升级版双裁判两轮签收，**Tier 2 全部收官！**）
 - **Tier 3｜底层坐标系（3 篇，去希腊字母与大表压缩）**：
-  14. `[TODO]` `01-foundations/01-four-paradigms-and-six-layers.md`
+  14. `[NEXT]` `01-foundations/01-four-paradigms-and-six-layers.md`
   15. `[TODO]` `01-foundations/02-react-and-feedback-loop.md`
   16. `[TODO]` `01-foundations/03-memory-architecture-and-eval.md`
 
 ## 交接日志
 
+- **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.7 第 13 篇单篇翻新（Tier 2 大厂案例 8/8 全部收官！）**：[03-industry-cases/tencent-octop-memory.md](03-industry-cases/tencent-octop-memory.md)（`57.4s` 第一人称口播，0 P0 / 0 P1）。彻底移除独立“双向钢人”板块、希腊字母与主干大表；对照腾讯技术工程公众号一手全文，还原 L22“工具当时返回的结果”、撤回未查源码就断言 `memory_save` 必绕过冲突检查、补齐硬边界三与双路写入的前置条件衔接、拆清官方 2.0 规划与本仓库并发推演边界；围绕“仅 v2 新接口改用 JSON，旧接口保持原样”一条主线彻底闭环双路写入/审核流/重复合并因果，补齐机关三单机与多团队运维故障画面，翻清全部 7 处黑箱术语（含 `JSON`、向量库、宿主/原子记忆、`Token 软预算`、`重复抑制阈值`、`SQLite/PostgreSQL`、改值泄漏/空白拒答/长轨迹基准并补挂 `GLOSSARY.md#abstention-accuracy`），重写 `57.4s` 自然口播并将精确对象/接口与三类助手配比下沉至 `<details>` 折叠证据库；通过全新冷启动的升级版裁判 A（两轮 PASS）与裁判 B（对照一手全文，两轮无回归 PASS）双签收及机械 CI 0 报错。（注：8 篇大厂案例全部移除独立“双向钢人”后，`--garden` 提示 `steelman` 术语锚点暂无引用，待 Tier 3 收官一并清理 `GLOSSARY.md`。）
+  - **下一步原子动作**：按严格单篇闭环进入 Tier 3 底层坐标系第 1 篇（全库第 14 篇）——翻新 `01-foundations/01-four-paradigms-and-six-layers.md`（去希腊字母与大表压缩）。
 - **2026-12-29 [agy + Upgraded Dual Evaluators] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.7 第 12 篇单篇翻新（Tier 2 大厂案例第 7 篇）**：[03-industry-cases/shopify-dispatch-security-harness.md](03-industry-cases/shopify-dispatch-security-harness.md)（`57.9s` 第一人称口播，0 P0 / 0 P1 / 0 P2）。彻底移除独立“双向钢人”板块、希腊字母与主干 9 行大表（下沉至 `<details>` 折叠证据库）；对照 Shopify Engineering Blog（2026.07.29）一手全文，精准修正“证实/丢弃二选一”为原文的“驳回或降级为中低危”、删去未提的“几十万行代码”、厘清确定性编排层开分支与修复智能体写补丁分工、修正 `compiler flags` 编译期内存检测开关释义与“普通内部草稿 PR”口径；翻清 15 处黑箱术语（含 `Ruby on Rails`、安全微调、确定性代码与去重、全局共享依赖、数据模型、自动化集成测试、路由与鉴权拦截层、测试夹具与打桩、代码结构安检门禁、权限中间件/路由总表/核心基类/调用关系、样本偏斜、主干）并闭环 5 处因果与表面矛盾（模型越强越易乱报假警报、30+ 假高危噪音 vs 300+ 经验证分级交付、跨模块翻查留白原因、网页越权不报错画面、凭据防日志外泄），重写对齐三套机制的 `57.9s` 自然口播；通过全新冷启动的升级版裁判 A（三轮 0 P0/0 P1 PASS）与裁判 B（两轮 0 P0/0 P1 无回归 PASS）双签收及机械 CI 0 报错。
   - **下一步原子动作**：按严格单篇闭环启动第 13 篇（Tier 2 大厂案例收官！）——翻新 `03-industry-cases/tencent-octop-memory.md`（去“双向钢人” + 改「场景→机制→边界+折叠库」）。
