@@ -371,6 +371,7 @@
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-harness-core/README.md",
+        "02-harness-core/cases/claude-vs-codex-goal-mode.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "04-tools-mcp-skills/README.md",
         "06-agentic-rl/README.md",
@@ -568,7 +569,12 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/01-four-paradigms-and-six-layers.md",
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/goal-durable-wal-idempotency.png",
+        "02-harness-core/assets/goal-liveness-fault-fsm.png",
+        "02-harness-core/assets/goal-loop-two-paradigms.png",
+        "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md"
       ],
       "glossary_body_refs": [
         "ablation",
@@ -881,6 +887,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "02-harness-core/README.md",
+        "02-harness-core/cases/claude-vs-codex-goal-mode.md",
         "PROGRESS.md"
       ]
     },

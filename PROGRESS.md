@@ -45,6 +45,10 @@
 
 ## 交接日志
 
+- **2026-12-29 [agy + Ring-4 Human Calibration + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **环 4 真人冷读返修 + 架构可视化升级（Wave 1 第 2 篇）**：根据用户指出旧版 `claude-vs-codex-goal-mode.md` 偏向“产品说明书 + 过度口水化”且缺可视化配图的痛点，① 升级 [AGENTS.md](AGENTS.md) 明确**50–80K 资深系统工程师专业人话底线**（严禁产品说明书与幼稚口水比喻）及**各专题域 `assets/` 高清架构 PNG 配图规范**；② 渲染并经视觉验核嵌入 3 张 2× Retina 高清架构图（`02-harness-core/assets/goal-loop-two-paradigms.png`、`goal-liveness-fault-fsm.png`、`goal-durable-wal-idempotency.png`）；③ 将 [02-harness-core/cases/claude-vs-codex-goal-mode.md](02-harness-core/cases/claude-vs-codex-goal-mode.md) 彻底重写为可直接上白板讲的四柱 Harness 控制面架构设计（外环控制与停机真值器、活性退避与三级故障状态机、跨小时 WAL 幂等恢复与双分支对账、权限正交与运行护栏，`57.2s` 架构师口播），经升级版双独立裁判两轮 0 P0 PASS 签收及机械 CI 0 报错通过。
+  - **下一步原子动作**：等用户冷打开验货新版第 2 篇与三张架构图，确认达标后按同套“架构师水位 + 高清可视化配图”推进 Wave 1 第 4 篇（`arXiv:2608.25512` Cordis 原论文）与第 5 篇（`deepseek-harness` 真源码剖析）。
+
 - **2026-12-29 [agy + Upgraded Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.9 Wave 1 第 3 篇（`arXiv:2611.41417`《No Reset》论文拆解）**：[02-harness-core/papers/2611.41417-no-reset-persistent-agents.md](02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)（`54.6s` 第一人称口播，0 P0），完成 `Q01` / `Q04` / `INDEX.md` / `02-harness-core/README.md` 双向挂载。抓取 `arXiv:2611.41417` HTML 全文（93.5 KB）并逐表核验 Table 2–14；首轮盲审被裁判 A 拦下 `OpenClaw`/`Mini-SWE-Agent`/三测试集/`Seq-RL` 三步拆解/`MemoryArena` 与 `MRCR v2` 黑箱词、5 处核心因果桥与口播顺口度，被裁判 B 拦下 5 处 P0（1M 扩窗相对独立基线掉点、SWE-Bench Pro 基座 `-20.2 → -6.0` vs 单题 RL `-21.9` 统计无异、`MemoryArena/MRCR v2` 仅对比单题 RL 未含仅前缀对照组、1,574 次 Python 自动分页观察性统计、RL 阶段无软件工程修 Bug 数据）及 6 处精度微调；第二轮裁判 A 0 P0 PASS，裁判 B 精准拦下 1 处“仅前缀 vs 6 题序列输出差异”的超纲因果脑补并按原句收口定稿，全仓机械 CI 0 报错通过。
   - **下一步原子动作**：启动 Wave 1 第 4 篇——抓取并撰写 `02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md`（DeepSeek-AI + 北大 Cordis 时空可组合编程范式原论文）。
