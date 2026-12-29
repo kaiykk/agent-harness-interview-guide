@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "glossary_concept_count": 37,
-  "node_count": 21,
+  "glossary_concept_count": 38,
+  "node_count": 22,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -37,6 +37,7 @@
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md",
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "03-memory-and-context/cases/manus-context-engineering.md",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md",
@@ -65,6 +66,7 @@
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
+        "02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md",
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "03-memory-and-context/cases/manus-context-engineering.md",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md",
@@ -589,6 +591,7 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "02-harness-core/README.md",
+        "02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md",
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "PROGRESS.md"
       ]
@@ -837,6 +840,49 @@
         "AGENTS.md",
         "PROGRESS.md",
         "README.md"
+      ]
+    },
+    "02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md": {
+      "id": "P-2608-25512",
+      "type": "paper",
+      "topic": "harness-core",
+      "concepts": [
+        "harness",
+        "spatiotemporal-composability",
+        "deterministic-verifier",
+        "sse-observability"
+      ],
+      "answers_questions": [
+        "Q01"
+      ],
+      "harness_layers": [
+        "I_obs",
+        "C",
+        "L",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/cordis-fiber-lifecycle-fsm.png",
+        "02-harness-core/assets/cordis-loader-hmr-boundary.png",
+        "02-harness-core/assets/cordis-spatiotemporal-paradigm.png",
+        "02-harness-core/cases/claude-vs-codex-goal-mode.md"
+      ],
+      "glossary_body_refs": [
+        "deterministic-verifier",
+        "harness",
+        "spatiotemporal-composability",
+        "sse-observability"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
+        "02-harness-core/README.md",
+        "PROGRESS.md"
       ]
     },
     "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md": {
