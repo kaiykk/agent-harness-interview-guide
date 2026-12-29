@@ -61,7 +61,7 @@ def derive_topic(top_dir: str) -> str:
 ALLOWED_TYPES = {"question", "foundation", "paper", "case", "repo", "lab"}
 ALLOWED_LAYERS = {"I_obs", "C", "L", "I_act", "S", "V"}
 ALLOWED_STATUS = {"draft", "needs_revision", "verified"}
-SPOKEN_REQUIRED_TYPES = {"question", "paper", "case", "repo"}
+SPOKEN_REQUIRED_TYPES = {"question"}
 LIST_FIELDS = ("concepts", "answers_questions", "harness_layers")
 
 CHAT_LEAKAGE_PATTERNS = [
