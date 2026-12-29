@@ -11,6 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 5 类病灶与 6 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；待按用户确认顺序逐篇返修（补 PNG 推演图、拆百科巨段、清非真题冗余口播） | `AUDIT_DONE (0/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -54,7 +55,32 @@
   - `Meta-Harness` 与 `HarnessMinusMinus`（可执行决策图 + RSI 自动搜索进化控制面）专题拆解
   - 长期记忆一手新范式（如 Mem0 / Zep / Letta 架构对比）入库 `03-memory-and-context/`，补足 `Q03` 证据链至 ≥3 篇
 
+## M1.10 全仓 23 篇深度体检与分级返修队列（2026-12-30 三路独立审计归档）
+
+> **全局统计**：已达标最新 0→1 + 高清配图标杆 **3 篇**（`claude-vs-codex-goal-mode.md`、`2608.25512`、`deepseek-harness.md`）；前配图时代存量 **20 篇**（PNG 配图均为 0，其中 10 篇旧 `case`/`paper` 仍挂有冗余电报口播），按病灶严重度分为高风险 11 篇、中风险 9 篇。
+
+- **高风险必返修（11 篇，建议按底座 → 最重案例 → 高频真题单篇逐个推进）**：
+  - 案例/论文（5 篇）：
+    1. `[TODO]` `03-memory-and-context/cases/tencent-octop-memory.md`（E1–E5 五病并发：417 字巨段 + 9 配置旋钮产品清单化 + 0 图 + 缺字段演进剧本 + 去口播）
+    2. `[TODO]` `02-harness-core/cases/ramp-inspect-background-agent.md`（机关三滑向客户端清单 + 缺推分支鉴权拼图 + 0 图 + 去口播）
+    3. `[TODO]` `02-harness-core/cases/stripe-minions-coding-agents.md`（4 条连甩 8+ 工具名 + 蓝图状态机缺单任务演练与 0 图 + 去口播）
+    4. `[TODO]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（`Seq-RL` 380 字巨段 + 外榜密集堆砌 + 0 图 + 去口播）
+    5. `[TODO]` `02-harness-core/cases/openai-harness-engineering.md`（六层依赖藏折叠区 + 缺 Linter 自愈真实报错样例 + 0 图 + 去口播）
+  - 底座与核心真题（6 篇）：
+    6. `[TODO]` `01-foundations/01-four-paradigms-and-six-layers.md`（简陋 ASCII + 单条 320 字甩 9 概念 → 换 2 张 PNG + 强拆巨段）
+    7. `[TODO]` `01-foundations/03-memory-architecture-and-eval.md`（0 图 + 八大基准 280 字文献墙 → 补 2 张 PNG + 降密）
+    8. `[TODO]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（0 图 + 滑窗击穿纯文字干推 + 250 字多机制巨段）
+    9. `[TODO]` `00-interview-questions/Q03-long-term-memory-hygiene.md`（0 图 + 六层硬删/7 并发机制巨段）
+    10. `[TODO]` `00-interview-questions/Q04-eval-and-attribution.md`（0 图 + 3×3 复习提纲 + 电报式口播重写）
+    11. `[TODO]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（0 图 + 嵌套文字防自审时序 + 拼贴段）
+- **中风险补图/去口播轻修（9 篇，文字底子扎实，核心补 1–2 张 PNG 具象图并清理非真题冗余口播）**：
+  - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
+
 ## 交接日志
+
+- **2026-12-30 [agy + 3 Parallel Repo-Audit Subagents] INDEPENDENTLY_VERIFIED**：
+  - **完成全仓 23 篇深度体检（M1.10）并将 5 类踩坑档案与 6 步纠偏 SOP 永久固化进双层记忆**：① 通过结构扫描器 + 3 路独立审计子代理全量精读其余 20 篇存量文档，确认 3 篇已达 0→1 + 配图标杆、11 篇高风险必返修、9 篇中风险建议补图与去冗余口播，完整诊断队列已归档至本文件 M1.10；② 将 5 类踩坑档案（E1–E5）与 6 步防滑坡纠偏 SOP 永久写入全局跨工具技能库 `D:\agent_skillry\skills\common\agent-tech-note\references\zero-to-one-visual-sop.md`（并在 `SKILL.md` 挂指针、执行 `sync-links.ps1` 同步全工具）以及本仓 [AGENTS.md](AGENTS.md) 第 6 节，跑通全仓 CI 门禁 0 报错。
+  - **下一步原子动作**：向用户汇报全仓 23 篇体检矩阵，按用户确认的优先级（先按高风险队列逐篇返修旧文，或先推进 Wave 2 新专题）严格执行单篇闭环。
 
 - **2026-12-29 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.9 Wave 1 收官第 5 篇（`deepseek-ai/deepseek-harness` 真源码剖析 + 3 张少字具象架构图 + 3 篇非安全实证体检，Wave 1 5/5 全部收官！）**：[02-harness-core/repos/deepseek-harness.md](02-harness-core/repos/deepseek-harness.md)（锁定 `master` commit `c66d0951286d8351e85186dc50d660ae2703ba4c`，0 P0 / 0 P1），完成 `Q01` / `Q05` / `INDEX.md` / `02-harness-core/README.md` / `02-harness-core/repos/README.md` 与第 4 篇第 6 节的双向直连，并同步写入 Wave 2–4 主题域候选排期池。全篇以“修 `pay.ts` 空指针 Bug → 跑测试 → 切远程沙盒/审批 → 流式报错重试 → 分叉试第二种修法”单一实战场景，按 0→1 教学阶梯补齐 Cordis 之上剩余 30%（叠层装配、三角色能力接缝、Turn/Step 与四道工具安检流水线、“凡模型可见必先落盘”的事件溯源 Session 日志与 30 行分叉源码），并结合 `2608.23953` / `2610.00917` / `2610.32813` 做冷酷实证体检，配 3 张 2× Retina 推演图（`dsh-layer-and-seams.png`、`dsh-turn-tool-pipeline.png`、`dsh-session-projection-bench.png`）。首轮裁判 A 拦下 4 项 P0（图文四道安检门编号错位、第 4 节及图 2 源码符号过载、外部缩写与框架名缺人话铺垫、5 处因果补全），裁判 B 逐行抓出 5 组 P0 硬事实/行号纠偏（`id: agent` 应为 `id: agent-loop`、`surfaceOp` 键为 `startSeq/endSeq`、6 个源码文件精确行号校准）；合并修订并重绘 3 张图后，双裁判 Round-2 均以 0 P0 / 0 P1 签发 PASS，全仓机械 CI 0 报错通过。
