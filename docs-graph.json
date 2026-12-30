@@ -1134,7 +1134,9 @@
       "outbound_links": [
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/GLOSSARY.md",
+        "03-memory-and-context/assets/octop-retrieval-and-async-gap.png",
+        "03-memory-and-context/assets/octop-three-tier-promotion.png"
       ],
       "glossary_body_refs": [
         "abstention-accuracy",

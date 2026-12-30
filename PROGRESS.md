@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 5 类病灶与 6 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；待按用户确认顺序逐篇返修（补 PNG 推演图、拆百科巨段、清非真题冗余口播） | `AUDIT_DONE (0/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 5 类病灶与 6 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；按用户确认顺序逐篇攻坚高风险队列（已完成 #1 `tencent-octop-memory.md`） | `IN_PROGRESS (1/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -61,7 +61,7 @@
 
 - **高风险必返修（11 篇，建议按底座 → 最重案例 → 高频真题单篇逐个推进）**：
   - 案例/论文（5 篇）：
-    1. `[TODO]` `03-memory-and-context/cases/tencent-octop-memory.md`（E1–E5 五病并发：417 字巨段 + 9 配置旋钮产品清单化 + 0 图 + 缺字段演进剧本 + 去口播）
+    1. `[DONE]` `03-memory-and-context/cases/tencent-octop-memory.md`（按 0→1 SOP 彻底重做：去冗余口播、砍 400 字百科段与 9 配置旋钮墙、补 L0/L1/L2 字段演进剧本 + 2 张少字具象 PNG，双裁判 0 P0 / 0 P1 签收）
     2. `[TODO]` `02-harness-core/cases/ramp-inspect-background-agent.md`（机关三滑向客户端清单 + 缺推分支鉴权拼图 + 0 图 + 去口播）
     3. `[TODO]` `02-harness-core/cases/stripe-minions-coding-agents.md`（4 条连甩 8+ 工具名 + 蓝图状态机缺单任务演练与 0 图 + 去口播）
     4. `[TODO]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（`Seq-RL` 380 字巨段 + 外榜密集堆砌 + 0 图 + 去口播）
@@ -77,6 +77,10 @@
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-30 [agy + Upgraded 0→1 Dual Evaluators] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 高风险 Top 1 单篇返修（1/20）：[03-memory-and-context/cases/tencent-octop-memory.md](03-memory-and-context/cases/tencent-octop-memory.md)**（0 P0 / 0 P1）。彻底清除旧版 E1–E5 五项病灶：① 移除冗余 57s 电报口播；② 砍掉 417 字百科巨段与 9 配置旋钮/存储迁移清单（全部有序下沉 `<details>`）；③ 用“仅 v2 新接口改用 JSON，旧接口保持原样”单一记录的 L0 `RawEvent (evt_104)` → L1 `Candidate (cand_29 范围洗丢)` → L2 `AtomCard (mem_88 纠回与软失效)` 教学示意结构贯穿全文；④ 在 `03-memory-and-context/assets/` 新增 2 张 2× Retina 少字具象推演图（`octop-three-tier-promotion.png`、`octop-retrieval-and-async-gap.png`）。裁判 A 首轮直接 0 P0 PASS；裁判 B 精准揪出图 2 右下角 1 处 P0（“偏单机”→“偏单 Agent 私有本”）及 3 项归属/措辞 P1，修正重绘后双裁判 0 P0 / 0 P1 签收，全仓 CI 0 报错通过。
+  - **下一步原子动作**：等用户冷打开验货新版 `tencent-octop-memory.md` 与 2 张架构图，确认后启动 M1.10 高风险 #2 `02-harness-core/cases/ramp-inspect-background-agent.md`。
 
 - **2026-12-30 [agy + 3 Parallel Repo-Audit Subagents] INDEPENDENTLY_VERIFIED**：
   - **完成全仓 23 篇深度体检（M1.10）并将 5 类踩坑档案与 6 步纠偏 SOP 永久固化进双层记忆**：① 通过结构扫描器 + 3 路独立审计子代理全量精读其余 20 篇存量文档，确认 3 篇已达 0→1 + 配图标杆、11 篇高风险必返修、9 篇中风险建议补图与去冗余口播，完整诊断队列已归档至本文件 M1.10；② 将 5 类踩坑档案（E1–E5）与 6 步防滑坡纠偏 SOP 永久写入全局跨工具技能库 `D:\agent_skillry\skills\common\agent-tech-note\references\zero-to-one-visual-sop.md`（并在 `SKILL.md` 挂指针、执行 `sync-links.ps1` 同步全工具）以及本仓 [AGENTS.md](AGENTS.md) 第 6 节，跑通全仓 CI 门禁 0 报错。
