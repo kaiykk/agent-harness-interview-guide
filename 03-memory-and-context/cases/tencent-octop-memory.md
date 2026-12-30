@@ -145,3 +145,10 @@ atom_card:
 - **多 Agent 并发语义防线**：在数据库行级乐观锁（CAS）与实体串行合并队列之外，叠加写后语义近邻检查（向量召回 + 模型矛盾判定）或作用域级序列化锁，防跨实体语义冲突与同义重复。
 
 </details>
+
+---
+
+## 延伸阅读
+
+- [姊妹篇｜真源码剖析：基于极简 `pi-agent` 宿主从 0 搭建生产级 Memory 体系与 `octop-memory` 源码解剖](../repos/octop-memory.md)
+- [关联真题：Q03 · 长期记忆防脏与适用范围丢失治理](../../00-interview-questions/Q03-long-term-memory-hygiene.md) · [Q04 · 评测闭环与误差归因](../../00-interview-questions/Q04-eval-and-attribution.md)

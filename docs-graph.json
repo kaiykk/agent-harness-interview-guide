@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "glossary_concept_count": 38,
-  "node_count": 23,
+  "node_count": 24,
   "nodes": {
     "00-interview-questions/Q01-model-vs-harness-bottleneck.md": {
       "id": "Q01",
@@ -174,7 +174,8 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "01-foundations/GLOSSARY.md",
-        "03-memory-and-context/cases/tencent-octop-memory.md"
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/repos/octop-memory.md"
       ],
       "glossary_body_refs": [
         "abstention-accuracy",
@@ -191,6 +192,7 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "03-memory-and-context/README.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "HANDOFF_SERVER_LABS.md",
         "PROGRESS.md",
         "README.md"
@@ -232,6 +234,7 @@
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
         "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
@@ -254,6 +257,7 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "05-eval-and-observability/README.md",
         "05-eval-and-observability/cases/shopify-dispatch-security-harness.md",
         "PROGRESS.md",
@@ -485,6 +489,7 @@
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "03-memory-and-context/README.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "05-eval-and-observability/README.md",
         "PROGRESS.md",
         "README.md"
@@ -991,6 +996,7 @@
         "02-harness-core/README.md",
         "02-harness-core/papers/2608.25512-cordis-spatiotemporal-composability.md",
         "02-harness-core/repos/README.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "PROGRESS.md"
       ]
     },
@@ -1048,6 +1054,7 @@
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "03-memory-and-context/README.md",
         "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "PROGRESS.md",
         "README.md"
       ]
@@ -1136,7 +1143,8 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/GLOSSARY.md",
         "03-memory-and-context/assets/octop-retrieval-and-async-gap.png",
-        "03-memory-and-context/assets/octop-three-tier-promotion.png"
+        "03-memory-and-context/assets/octop-three-tier-promotion.png",
+        "03-memory-and-context/repos/octop-memory.md"
       ],
       "glossary_body_refs": [
         "abstention-accuracy",
@@ -1155,6 +1163,7 @@
         "01-foundations/03-memory-architecture-and-eval.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "03-memory-and-context/README.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "HANDOFF_SERVER_LABS.md",
         "PROGRESS.md",
         "README.md"
@@ -1198,6 +1207,61 @@
         "03-memory-and-context/README.md",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md",
         "README.md"
+      ]
+    },
+    "03-memory-and-context/repos/octop-memory.md": {
+      "id": "R-octop-memory",
+      "type": "repo",
+      "topic": "memory-and-context",
+      "concepts": [
+        "harness",
+        "kv-cache",
+        "scope-erosion",
+        "truth-hierarchy",
+        "soft-invalidation",
+        "retrieval-orchestrator",
+        "sse-observability",
+        "abstention-accuracy",
+        "capacity-cliff",
+        "deterministic-verifier"
+      ],
+      "answers_questions": [
+        "Q03",
+        "Q04"
+      ],
+      "harness_layers": [
+        "C",
+        "I_act",
+        "S",
+        "V"
+      ],
+      "status": "verified",
+      "outbound_links": [
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/03-memory-architecture-and-eval.md",
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/repos/deepseek-harness.md",
+        "03-memory-and-context/assets/memory-five-paradigms-matrix.png",
+        "03-memory-and-context/assets/octop-source-pipeline-internals.png",
+        "03-memory-and-context/assets/pi-octop-wiring-architecture.png",
+        "03-memory-and-context/cases/manus-context-engineering.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md"
+      ],
+      "glossary_body_refs": [
+        "abstention-accuracy",
+        "capacity-cliff",
+        "kv-cache",
+        "soft-invalidation"
+      ],
+      "inbound_links": [
+        "00-interview-questions/INDEX.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "03-memory-and-context/README.md",
+        "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/repos/README.md",
+        "PROGRESS.md"
       ]
     },
     "05-eval-and-observability/cases/shopify-dispatch-security-harness.md": {

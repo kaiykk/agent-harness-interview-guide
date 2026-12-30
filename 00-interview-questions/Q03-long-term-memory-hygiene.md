@@ -107,5 +107,6 @@ status: verified
 
 - [底层架构与评测全景：三类记忆、生命周期与八大基准](../01-foundations/03-memory-architecture-and-eval.md)
 - [业界复盘：腾讯 Octop Memory 三层晋升闸门与范围防丢实战](../03-memory-and-context/cases/tencent-octop-memory.md)
+- [真源码剖析：`octop-memory` 源码解剖、极简 `pi-agent` 接线与五大流派横评](../03-memory-and-context/repos/octop-memory.md)
 - [关联真题：Q04 · 怎么证明你做的记忆、压缩或 Harness 真的有效？](Q04-eval-and-attribution.md)
 - [关联真题：Q02 · 单会话上下文压缩怎么防止成本爆炸与模型失忆？](Q02-kv-cache-and-compaction.md)

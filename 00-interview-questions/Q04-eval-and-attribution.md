@@ -133,6 +133,7 @@ status: verified
 
 - [底层架构与评测全景：三类记忆、生命周期与八大基准](../01-foundations/03-memory-architecture-and-eval.md)
 - [业界复盘：腾讯 Octop Memory 三层晋升闸门与范围防丢实战](../03-memory-and-context/cases/tencent-octop-memory.md)
+- [真源码剖析：`octop-memory` 源码与 `evals/` 三套活体评测拆解](../03-memory-and-context/repos/octop-memory.md)
 - [论文拆解：arXiv:2606.20683（含 Table VIII 四维帕累托与混杂警示）](../02-harness-core/papers/2606.20683-agent-harness-survey.md)
 - [论文拆解：arXiv:2611.41417 No Reset（拔掉重置后暴露的稳定性暴跌与容器作弊隐患）](../02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)
 - [业界复盘：Anthropic 长程控制面（8.3% 独立 QA 裁判与逐组件消融）](../02-harness-core/cases/anthropic-long-running-harness.md)

@@ -12,7 +12,7 @@
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
 | **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 5 类病灶与 6 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；按用户确认顺序逐篇攻坚高风险队列（已完成 #1 `tencent-octop-memory.md`） | `IN_PROGRESS (1/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
-| **M2 · 源码剖析与实验扩展（服务器侧）** | `mini-SWE-agent` / `octop-memory` 真源码剖析 + Lab 02（Planner–Generator–Evaluator 最小闭环） | `PENDING` | — |
+| **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
 
@@ -53,7 +53,7 @@
   - Agentic RL 轨迹合成、可验证奖励（RLVR）与长程 Credit Assignment（串联 `No Reset` 的 `Seq-RL` 与一线开源编码 RL 体系）
 - **Wave 4 · 前沿控制面递归自进化 & 记忆补强（补齐 `07-harness-rsi/` 空域 + 清零 `Q03` 薄证据提示）**：
   - `Meta-Harness` 与 `HarnessMinusMinus`（可执行决策图 + RSI 自动搜索进化控制面）专题拆解
-  - 长期记忆一手新范式（如 Mem0 / Zep / Letta 架构对比）入库 `03-memory-and-context/`，补足 `Q03` 证据链至 ≥3 篇
+  - `[DONE]` 长期记忆一手源码与五大经典流派对比入库 [03-memory-and-context/repos/octop-memory.md](03-memory-and-context/repos/octop-memory.md)（`Q03` 证据链已补足至 3 篇，全仓 `Questions with <3 evidence` 清零）
 
 ## M1.10 全仓 23 篇深度体检与分级返修队列（2026-12-30 三路独立审计归档）
 
@@ -77,6 +77,10 @@
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-30 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **新增 `type: repo` 真源码剖析长文：[03-memory-and-context/repos/octop-memory.md](03-memory-and-context/repos/octop-memory.md)**（锁定 `TencentCloud/octop-memory` `main` @ `5dfa2d3f7db3ab9afa6679c55ade3b65567f8127` / `release/1.0.10`，0 P0 / 0 P1）。与姊妹篇 `tencent-octop-memory.md` 形成“理念复盘 + 真源码实战”双壁，打通 `Q03` / `Q04` / `INDEX.md` / `03-memory-and-context/README.md` / `repos/README.md` 双向链路，并一举清零全仓最后一个 `Questions with <3 evidence: Q03(2)` 园丁告警！全篇按用户拍板的 7 节大纲写作：① 以极简透明宿主 `pi-agent` 演示 4 根接线（含 KV-Cache 保命边界与 `dsh`/`claude-code` 真实适配器对照）；② 精读 4 块锁定源码（SQLite 14 表+5 FTS5 与 PG 行锁、实锤解密 `memory_save` 跳过 5 步闸门且 HTTP MCP `server/mcp.py:143` 临时实例化 `MemoryService(memory)` 未注册复核调度器、`reconcile_manual_documents` 4 重防误杀、`pipeline/recall/` 5 因子重排 + `_CONTRAST` 反极性去重 + 1500 Token 静态预算）；③ 拆解仓库自带 3 套 `evals/` 活体评测（33 条路由金标 / 18 条召回负例 / 40 轮检查点膨胀压测）；④ 同题硬核横评五大经典流派（Claude Code / Mem0 / Zep-Graphiti / Letta-MemGPT / octop-memory）；⑤ 配备 35 秒白板开场 + 4 张高频追问应答卡（无生硬 50s 口播）及完整折叠源码地图；⑥ 渲染并高清验收 3 张 2× Retina 配图（`pi-octop-wiring-architecture.png`、`octop-source-pipeline-internals.png`、`memory-five-paradigms-matrix.png`）。首轮裁判 A 抓出 3 项 P0（L0/L1/L2 前置铺垫与图 2 L0→L1 提炼节点、段落/术语密度、第 6 节孤儿数字），裁判 B 逐行抓出 6 项 P0（`PROJECT_MAP.md:205–207`、`suppress.py:83`、`host_files.py:401–430`、`server/mcp.py:48–110/128–146`、HTTP MCP `memory_save` 未注册调度器实锤、`sqlite.py` DDL vs 常规 `transaction()` 锁机制）；合并彻底修复并重绘 3 图后，双裁判二轮均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `octop-memory.md` 与 3 张配图交付成果，确认后推进 M1.10 高风险 #2 `02-harness-core/cases/ramp-inspect-background-agent.md`（或按用户指定新任务执行）。
 
 - **2026-12-30 [agy + Upgraded 0→1 Dual Evaluators] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 高风险 Top 1 单篇返修（1/20）：[03-memory-and-context/cases/tencent-octop-memory.md](03-memory-and-context/cases/tencent-octop-memory.md)**（0 P0 / 0 P1）。彻底清除旧版 E1–E5 五项病灶：① 移除冗余 57s 电报口播；② 砍掉 417 字百科巨段与 9 配置旋钮/存储迁移清单（全部有序下沉 `<details>`）；③ 用“仅 v2 新接口改用 JSON，旧接口保持原样”单一记录的 L0 `RawEvent (evt_104)` → L1 `Candidate (cand_29 范围洗丢)` → L2 `AtomCard (mem_88 纠回与软失效)` 教学示意结构贯穿全文；④ 在 `03-memory-and-context/assets/` 新增 2 张 2× Retina 少字具象推演图（`octop-three-tier-promotion.png`、`octop-retrieval-and-async-gap.png`）。裁判 A 首轮直接 0 P0 PASS；裁判 B 精准揪出图 2 右下角 1 处 P0（“偏单机”→“偏单 Agent 私有本”）及 3 项归属/措辞 P1，修正重绘后双裁判 0 P0 / 0 P1 签收，全仓 CI 0 报错通过。

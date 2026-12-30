@@ -8,7 +8,7 @@
 |---|---|---|
 | [`papers/`](papers/) | 上下文工程与长期记忆论文拆解 | 待入库（如 `Mem0` / `Zep` / `HippoRAG 2` / `LongMemEval` / `BEAM`） |
 | [`cases/`](cases/) | 大厂压缩与长期记忆生产复盘 | [Manus 上下文工程六大原则](cases/manus-context-engineering.md) · [腾讯 MUR AI 四级压缩实战](cases/tencent-mur-context-compaction.md) · [腾讯 Octop Memory 三层记忆内核](cases/tencent-octop-memory.md) |
-| [`repos/`](repos/) | 开源记忆/上下文框架源码剖析 | 待入库（优先：`octop-memory`，见 [HANDOFF_SERVER_LABS.md](../HANDOFF_SERVER_LABS.md)） |
+| [`repos/`](repos/) | 开源记忆/上下文框架源码剖析 | [Octop Memory 真源码剖析与五大流派横评](repos/octop-memory.md) |
 | [`labs/`](labs/) | 可运行模拟器与实跑结果归档 | [Lab 01 · KV Cache 滑窗击穿 vs 双阈值单调滞回模拟器](labs/lab01-kv-cache-sliding-vs-monotonic/README.md) |
 
 ## 关联面试枢纽与底座
