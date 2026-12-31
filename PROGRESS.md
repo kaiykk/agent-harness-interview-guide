@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险案例/论文 5/5 全部收官，底座与核心真题队列已推进至 1/6（`01-four-paradigms-and-six-layers`） | `IN_PROGRESS (6/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险案例/论文 5/5 全部收官，底座与核心真题队列已推进至 2/6（`01-four-paradigms`、`03-memory-architecture-and-eval`，全部高风险底座已收官，即将进入 Q02–Q05 核心真题） | `IN_PROGRESS (7/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -68,7 +68,7 @@
     5. `[DONE]` `02-harness-core/cases/openai-harness-engineering.md`（Step 0 探针核实百万行产品仓与自定义 Linter 闭源、底层 `openai/codex` CLI 开源；以构造看板排障案例重写三套机关、将六层单向依赖提入正文并补 `[ARCH-01]` 自愈报错样例、去 57s 电报口播 + 2 张 2× Retina 高清拓扑图含统一向左 `import` 语义箭头 + 3 张追问卡，双裁判 0 P0 / 0 P1 签收，**高风险案例/论文 5/5 全部收官！**）
   - 底座与核心真题（6 篇）：
     6. `[DONE]` `01-foundations/01-four-paradigms-and-six-layers.md`（撤掉简陋 ASCII 框图并拆碎 250–360 字巨段；以“修支付回调接口偶发超时并提 PR”单一故障贯通四阶段演进与六层闭环，补齐 30 秒白板总导航与两句直球追问口径、去第 6 节内部 YAML 术语 + 新增 2 张 2× Retina 高清拓扑图，双裁判两轮 0 P0 / 0 P1 签收）
-    7. `[TODO]` `01-foundations/03-memory-architecture-and-eval.md`（0 图 + 八大基准 280 字文献墙 → 补 2 张 PNG + 降密）
+    7. `[DONE]` `01-foundations/03-memory-architecture-and-eval.md`（拆碎 250–340 字八大基准与生命周期密集文献墙，以“半年编码兼生活助理”5 类信息贯通全文，补齐 30 秒白板总导航 + 两句直球追问口径并挂接 `octop-memory` 源码剖析；新增 2 张 2× Retina 高清总图含完整绿色闭环与 9 根误差 `<1px` 的 0–100 标尺柱图，双裁判两轮 0 P0 / 0 P1 签收）
     8. `[TODO]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（0 图 + 滑窗击穿纯文字干推 + 250 字多机制巨段）
     9. `[TODO]` `00-interview-questions/Q03-long-term-memory-hygiene.md`（0 图 + 六层硬删/7 并发机制巨段）
     10. `[TODO]` `00-interview-questions/Q04-eval-and-attribution.md`（0 图 + 3×3 复习提纲 + 电报式口播重写）
@@ -77,6 +77,10 @@
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 高风险 #7 单篇返修（7/20，全部高风险底层坐标系 2/2 全部收官！）：[01-foundations/03-memory-architecture-and-eval.md](01-foundations/03-memory-architecture-and-eval.md)**（0 P0 / 0 P1）。① 拆碎旧版 250–340 字“形成/演化/八大基准”密集文献墙为清爽 ≤160 字阶梯，以“半年编码兼生活助理”5 类信息（8080 端口日志、搬家变迁、忌口与 v2 约定、修端口经验、删看病隐私）贯通全文，并补齐第 5 节 30 秒白板总导航、2 句高频直球追问与 `octop-memory` 源码剖析延伸链；② 在 `01-foundations/assets/` 新增 2 张 2× Retina 高清总地图：`memory-architecture-and-lifecycle.png`（三类记忆分仓 + 跨会话双仓分组 + 形成/演化/检索编排/装回工作台完整无交叉闭环 + 轨 A 双时间轴软失效 vs 轨 B 六层级联硬删与加密销毁）、`memory-benchmarks-and-eval-ladder.png`（9 根严格 0–100 比例误差 `<1px` 的 `LoCoMo`/`LongMemEval_S`/`MemBench`/`BEAM` 横向对比柱图 + 三层指标与三线对照 + 真值对照 `Oracle` 两步法）。首轮裁判 B 直接给出 0 P0 PASS（2 项溯源与单位对称 P1），裁判 A 精准抓出 2 项 P0（`Oracle`/`pp`/`RAG` 先抛后释、图 1 缺“步骤三→工作记忆”回流箭头与经验库连线）及 8 项 P1；合并修复重绘两图后，双裁判二轮均以 0 P0 / 0 P1 终审 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `03-memory-architecture-and-eval.md` 与 2 张新总地图交付链接，确认后进入高频核心真题返修队列首篇 **#8 `00-interview-questions/Q02-kv-cache-and-compaction.md`**（注意 `type: question` 保留并打磨 50–60s 自然口播稿）。
 
 - **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 高风险 #6 单篇返修（6/20，第二梯队高风险底座与核心真题首篇收官！）：[01-foundations/01-four-paradigms-and-six-layers.md](01-foundations/01-four-paradigms-and-six-layers.md)**（0 P0 / 0 P1）。① 彻底撤掉旧版简陋 ASCII 框图，拆碎所有 250–360 字密集巨段为 ≤160 字清爽阶梯，并以“修支付回调接口偶发超时并提 PR”单一实战场景贯通四阶段演进、六大耦合职责与 3 条连锁故障链；② 补齐 `CLI`、`响应预填充`、`Meta-Harness` 白话释义、第 5 节 30 秒白板总导航 + 2 句高频直球追问反杀口径，并清除第 6 节内部 YAML 字段黑话；③ 在 `01-foundations/assets/` 渲染并逐像素验收 2 张 2× Retina 高清总地图（`four-paradigms-evolution-map.png` 四阶段演进与联合进化规律图、`harness-six-layers-coupling.png` 零交叉平面 SVG 六层运行时闭环 + 6a/6b 拆分 + 全程白盒观测条 + 3 条连锁故障链）。首轮裁判 A 抓出 3 项 P0（图 2 左侧回流框误塞“多租户隔离/白盒记录”、第 6 节泄露 `本仓库 YAML 代码`、第 5 节错词 `存量后台 Agent`）与 5 项 P1，裁判 B 抓出 1 项 P0（正文与图 2 连锁 2 混淆跨厂商 KV 缓存写入/未命中单价差与总账单倍数）与 3 项 P1；合并修复重绘图 2 后，双裁判二轮均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
