@@ -855,6 +855,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-harness-core/README.md",
+        "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "07-harness-rsi/README.md",
         "AGENTS.md",
         "PROGRESS.md",
@@ -937,17 +938,17 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "01-foundations/GLOSSARY.md",
-        "02-harness-core/cases/claude-vs-codex-goal-mode.md"
+        "02-harness-core/assets/2611.41417-no-reset-divergence-and-window.png",
+        "02-harness-core/assets/2611.41417-seq-rl-pipeline-and-transfer.png",
+        "02-harness-core/cases/claude-vs-codex-goal-mode.md",
+        "02-harness-core/papers/2606.20683-agent-harness-survey.md"
       ],
       "glossary_body_refs": [
         "ablation",
         "context-reset",
         "context-rot",
         "deterministic-verifier",
-        "harness",
-        "oracle",
-        "persistent-goal-loop",
-        "trajectory"
+        "harness"
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
