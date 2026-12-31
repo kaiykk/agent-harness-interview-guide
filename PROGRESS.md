@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 5 类病灶与 6 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；按用户确认顺序逐篇攻坚高风险队列（已完成 #1 `tencent-octop-memory.md`） | `IN_PROGRESS (1/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；按用户确认顺序逐篇攻坚高风险队列（已完成 #1 `tencent-octop-memory.md`、#2 `ramp-inspect-background-agent.md`） | `IN_PROGRESS (2/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -62,7 +62,7 @@
 - **高风险必返修（11 篇，建议按底座 → 最重案例 → 高频真题单篇逐个推进）**：
   - 案例/论文（5 篇）：
     1. `[DONE]` `03-memory-and-context/cases/tencent-octop-memory.md`（按 0→1 SOP 彻底重做：去冗余口播、砍 400 字百科段与 9 配置旋钮墙、补 L0/L1/L2 字段演进剧本 + 2 张少字具象 PNG，双裁判 0 P0 / 0 P1 签收）
-    2. `[TODO]` `02-harness-core/cases/ramp-inspect-background-agent.md`（机关三滑向客户端清单 + 缺推分支鉴权拼图 + 0 图 + 去口播）
+    2. `[DONE]` `02-harness-core/cases/ramp-inspect-background-agent.md`（先跑 Step 0 源码探针核验闭源/开源 `OpenCode`/社区复刻边界；以“Slack 修结账页折扣按钮与精度 Bug”单一场景重写 0→1 阶梯、去 56s 冗余口播与客户端清单化、补 `tool.execute.before` 伪代码与推分支/开 PR 双令牌隔离拼图 + 2 张 2× Retina 高清图 + 3 张追问应答卡，双裁判 0 P0 / 0 P1 签收）
     3. `[TODO]` `02-harness-core/cases/stripe-minions-coding-agents.md`（4 条连甩 8+ 工具名 + 蓝图状态机缺单任务演练与 0 图 + 去口播）
     4. `[TODO]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（`Seq-RL` 380 字巨段 + 外榜密集堆砌 + 0 图 + 去口播）
     5. `[TODO]` `02-harness-core/cases/openai-harness-engineering.md`（六层依赖藏折叠区 + 缺 Linter 自愈真实报错样例 + 0 图 + 去口播）
@@ -77,6 +77,10 @@
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 高风险 #2 单篇返修（2/20）：[02-harness-core/cases/ramp-inspect-background-agent.md](02-harness-core/cases/ramp-inspect-background-agent.md)**（0 P0 / 0 P1），同时将「动笔前先查公众号/论文有无对应开源源码（Step 0 源码探针）」永久固化至全局 Skill 与 `AGENTS.md`（`fe695e0`）。本次返修：① Step 0 探针核实 Ramp `Inspect` 内部闭源、底层嵌入开源 `OpenCode`、社区有 `open-inspect/background-agents`（3.6K stars）复刻参考仓，严格隔离一手事实边界；② 以“Slack 改结账页折扣按钮与精度 Bug + 设计师同房圈选 + 个人令牌代开 PR”单一贯穿案例重建 0→1 阶梯，砍掉旧版 56s 电报口播与机关三客户端功能清单化段落，补齐 11 行 `tool.execute.before` 教学伪代码与推分支/开 PR 双令牌信任切缝；③ 渲染并高清验收 2 张 2× Retina 推演图（`ramp-inspect-sandbox-and-sync.png`、`ramp-inspect-auth-and-boundaries.png`）；④ 新增 30 秒白板总览 + 3 张高频追问应答卡（含 Ramp vs Stripe 混合蓝图对照）。首轮裁判 A 抓出 3 项 P0（4 处 >200 字块与顶栏内部流程词、图 2 单字折行 `审！`、追问 3 `Blueprint` 解释），裁判 B 抓出 1 项 P0（图 2 右栏底条漏标“本仓延伸”）及 3 项归属/措辞 P1；合并修复重绘后双裁判二轮均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `ramp-inspect-background-agent.md` 与 2 张新配图交付成果，确认后推进 M1.10 高风险 #3 `02-harness-core/cases/stripe-minions-coding-agents.md`（先跑 Step 0 源码探针）。
 
 - **2026-12-30 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **新增 `type: repo` 真源码剖析长文：[03-memory-and-context/repos/octop-memory.md](03-memory-and-context/repos/octop-memory.md)**（锁定 `TencentCloud/octop-memory` `main` @ `5dfa2d3f7db3ab9afa6679c55ade3b65567f8127` / `release/1.0.10`，0 P0 / 0 P1）。与姊妹篇 `tencent-octop-memory.md` 形成“理念复盘 + 真源码实战”双壁，打通 `Q03` / `Q04` / `INDEX.md` / `03-memory-and-context/README.md` / `repos/README.md` 双向链路，并一举清零全仓最后一个 `Questions with <3 evidence: Q03(2)` 园丁告警！全篇按用户拍板的 7 节大纲写作：① 以极简透明宿主 `pi-agent` 演示 4 根接线（含 KV-Cache 保命边界与 `dsh`/`claude-code` 真实适配器对照）；② 精读 4 块锁定源码（SQLite 14 表+5 FTS5 与 PG 行锁、实锤解密 `memory_save` 跳过 5 步闸门且 HTTP MCP `server/mcp.py:143` 临时实例化 `MemoryService(memory)` 未注册复核调度器、`reconcile_manual_documents` 4 重防误杀、`pipeline/recall/` 5 因子重排 + `_CONTRAST` 反极性去重 + 1500 Token 静态预算）；③ 拆解仓库自带 3 套 `evals/` 活体评测（33 条路由金标 / 18 条召回负例 / 40 轮检查点膨胀压测）；④ 同题硬核横评五大经典流派（Claude Code / Mem0 / Zep-Graphiti / Letta-MemGPT / octop-memory）；⑤ 配备 35 秒白板开场 + 4 张高频追问应答卡（无生硬 50s 口播）及完整折叠源码地图；⑥ 渲染并高清验收 3 张 2× Retina 配图（`pi-octop-wiring-architecture.png`、`octop-source-pipeline-internals.png`、`memory-five-paradigms-matrix.png`）。首轮裁判 A 抓出 3 项 P0（L0/L1/L2 前置铺垫与图 2 L0→L1 提炼节点、段落/术语密度、第 6 节孤儿数字），裁判 B 逐行抓出 6 项 P0（`PROJECT_MAP.md:205–207`、`suppress.py:83`、`host_files.py:401–430`、`server/mcp.py:48–110/128–146`、HTTP MCP `memory_save` 未注册调度器实锤、`sqlite.py` DDL vs 常规 `transaction()` 锁机制）；合并彻底修复并重绘 3 图后，双裁判二轮均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
