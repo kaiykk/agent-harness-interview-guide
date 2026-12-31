@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；**高风险必返修 11/11 全部收官！**（案例/论文 5/5 + 底层坐标系 2/2 + 核心真题 Q02–Q05 4/4），即将进入中风险补图/去口播轻修队列（9 篇） | `IN_PROGRESS (11/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险必返修 **11/11** 全部收官；中风险轻修已完成 **1/9**（`Q01`，**全仓 5 道核心真题 Q01–Q05 已 100% 升级 0→1 + 高清配图版！**），剩余 8 篇中风险持续推进中 | `IN_PROGRESS (12/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -74,9 +74,21 @@
     10. `[DONE]` `00-interview-questions/Q04-eval-and-attribution.md`（拆碎 3×3 复习提纲与 250–300 字巨段、精准拆清 Shopify 30+ 候选团队严查与不同模型实跑集成测试归因、润色 `55.6s` 自然第一人称口播；新增 2 张 2× Retina 高清图含 4 大水分与 3×3 分层矩阵、两类 Oracle 归因树及精确 `90.00% : 10.00%` 类别不平衡横条，双裁判两轮 0 P0 / 0 P1 签收）
     11. `[DONE]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（拆碎 260–340 字拼贴段与嵌套文字防自审时序、同步修复 Shopify 30+ 候选归因与 Stripe Lint 口径、补齐防自审/防注入因果最后一厘米并打磨 `57.1s` 自然口播；新增 2 张 2× Retina 高清图含五层解耦堆叠与可插拔模型接缝、入口鉴权→沙盒→红墙→平台规则与外置个人令牌三区时序及两周 MVP/评审税五招，双裁判两轮 0 P0 / 0 P1 签收，**高风险必返修 11/11 全部收官！**）
 - **中风险补图/去口播轻修（9 篇，文字底子扎实，核心补 1–2 张 PNG 具象图并清理非真题冗余口播）**：
-  - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
+  12. `[DONE]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（保留并打磨 `56.6s` 自然口播、补齐首次术语大白话与 16/16 双向证据链；新增 2 张 2× Retina 高清图含 13 根误差 `≤0.04 px` 的同模型实证柱图与四大耦合决策场景+两步落地地图，双裁判两轮 0 P0 / 0 P1 签收，**全仓 5/5 核心真题 Q01–Q05 100% 视觉收官！**）
+  13. `[TODO]` `01-foundations/02-react-and-feedback-loop.md`
+  14. `[TODO]` `02-harness-core/papers/2606.20683-agent-harness-survey.md`
+  15. `[TODO]` `02-harness-core/cases/anthropic-long-running-harness.md`
+  16. `[TODO]` `02-harness-core/cases/multi-agent-vs-single-agent-debate.md`
+  17. `[TODO]` `05-eval-and-observability/cases/shopify-dispatch-security-harness.md`
+  18. `[TODO]` `03-memory-and-context/cases/tencent-mur-context-compaction.md`
+  19. `[TODO]` `03-memory-and-context/cases/manus-context-engineering.md`
+  20. `[TODO]` `03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 中风险 #12 单篇轻修（12/20，全仓 5/5 核心面试真题 `Q01–Q05` 100% 视觉升级收官！）：[00-interview-questions/Q01-model-vs-harness-bottleneck.md](00-interview-questions/Q01-model-vs-harness-bottleneck.md)**（0 P0 / 0 P1，`56.6s` 自然第一人称口播）。① 在保留扎实主干与 7 对 7 `GLOSSARY.md` 严密双射、16/16 双向证据链的基础上，补齐 `测试时算力扩展` / `词元（Token）` 首次大白话、顺手拆顺长句并打磨 `56.6s` 口播自然过渡；② 在 `00-interview-questions/assets/` 新增 2 张 2× Retina 高清图：`q01-same-model-harness-gap.png`（13 根经裁判 B 源码实测误差 `≤0.04 px` 的 `SWE-bench Verified` 代际拐点 + `Terminal-Bench 2.0` 成功率/超时率/9.5× 输入词元与 `5.3 → 6.3 分钟` 耗时三组柱图 + Context Rot `70%` 经验警戒线与腾讯 MUR `$77.3` 账单底栏）、`q01-coupling-matrix-and-diagnosis.png`（四大关键耦合决策场景 + 六层真值对照排错与换代消融减法两步落地地图）。首轮裁判 B 直接以 0 P0 PASS 签收（3 项轻量精度与对称性 P1），裁判 A 抓出 3 项 P0（`测试时算力扩展` 漏白话释义、图 2“四象限”与场景 D 维度错位与因果跳步、图 2 场景 B `多候选` 排版精修）及 11 项 P1；合并采纳双裁判全部意见重绘两图并二次像素自查消零孤字折行后，裁判 A 二轮以 0 P0 / 0 P1 放行，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `Q01-model-vs-harness-bottleneck.md` 与 **全部 5/5 核心真题 `Q01–Q05` 视觉收官** 成果链接，确认后推进中风险下一篇 **#13 `01-foundations/02-react-and-feedback-loop.md`**（完成后全仓 `01-foundations/` 全部 3/3 底层坐标系也将 100% 升级为高清视觉版）。
 
 - **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 高风险 #11 收官返修（11/20，全部 11 篇高风险必返修队列 11/11 完美收官！）：[00-interview-questions/Q05-background-agents-and-durable-harness.md](00-interview-questions/Q05-background-agents-and-durable-harness.md)**（0 P0 / 0 P1，`57.1s` 自然第一人称口播）。① 拆碎旧版 260–340 字拼贴段与嵌套文字防自审说明，顺手彻底修复裁判 B 此前标出的 Shopify 30+ 候选归因嫁接（与 `shopify-dispatch-security-harness.md`、`Q04` 100% 统一）与折叠库 Stripe Lint 口径，保持 10 个概念与 `GLOSSARY.md` 10 对 10 严格双射；② 在 `00-interview-questions/assets/` 新增 2 张 2× Retina 高清架构图：`q05-five-layer-durable-harness.png`（五层解耦控制面堆叠 + 右侧可插拔大模型接缝 + 底部“迟早拆掉的内层拐杖 vs 越老越值钱的外层护栏”对照）、`q05-security-boundary-and-mvp.png`（入口可信鉴权网关 → 墙左不可信沙盒 → 红虚线信任隔离墙 → 墙右平台分支保护与外置个人令牌代开 PR 三区时序 + 百人团队两周 4 步最小化落地 + 五招压低评审税）。首轮裁判 A 抓出 3 项 P0（图 2 卡片 2 写 `4 步` 只列 3 步、图 1 `修复杂报错` 歧义断句与 `7 / 天回滚` 拆行、正文 L58 单条 224 字过密）及 `同房`→`同一协作会话` 等 5 项 P1，裁判 B 抓出 2 项配图 P0（图 2 左下 `构建前清密钥` 工程时序偏差→`打快照前清密钥`、图 1 漏字 `修复杂报错`）及 3 项 P1；合并修复重绘两图并润色口播气口至 `57.1s` 后，双裁判二轮均以 0 P0 / 0 P1 终审 PASS，全仓 CI 0 报错通过。

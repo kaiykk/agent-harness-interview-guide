@@ -27,6 +27,8 @@
       ],
       "status": "verified",
       "outbound_links": [
+        "00-interview-questions/assets/q01-coupling-matrix-and-diagnosis.png",
+        "00-interview-questions/assets/q01-same-model-harness-gap.png",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
