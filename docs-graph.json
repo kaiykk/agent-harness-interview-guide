@@ -174,6 +174,8 @@
       "outbound_links": [
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/assets/q03-concurrency-and-hard-delete-guard.png",
+        "00-interview-questions/assets/q03-five-defenses-anti-dirty-pipeline.png",
         "01-foundations/03-memory-architecture-and-eval.md",
         "01-foundations/GLOSSARY.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
