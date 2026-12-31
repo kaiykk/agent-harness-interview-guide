@@ -301,6 +301,8 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/assets/q05-five-layer-durable-harness.png",
+        "00-interview-questions/assets/q05-security-boundary-and-mvp.png",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/GLOSSARY.md",
         "02-harness-core/cases/claude-vs-codex-goal-mode.md",
