@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险案例/论文（5/5）与底层坐标系（2/2）已全部收官，高频核心真题已推进至 2/4（`Q02`、`Q03`） | `IN_PROGRESS (9/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险案例/论文（5/5）与底层坐标系（2/2）已全部收官，高频核心真题已推进至 3/4（`Q02`、`Q03`、`Q04`，高风险全队列仅剩最后 1 篇 `Q05`！） | `IN_PROGRESS (10/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -71,12 +71,16 @@
     7. `[DONE]` `01-foundations/03-memory-architecture-and-eval.md`（拆碎 250–340 字八大基准与生命周期密集文献墙，以“半年编码兼生活助理”5 类信息贯通全文，补齐 30 秒白板总导航 + 两句直球追问口径并挂接 `octop-memory` 源码剖析；新增 2 张 2× Retina 高清总图含完整绿色闭环与 9 根误差 `<1px` 的 0–100 标尺柱图，双裁判两轮 0 P0 / 0 P1 签收）
     8. `[DONE]` `00-interview-questions/Q02-kv-cache-and-compaction.md`（拆碎 240–290 字多机制巨段、补齐“双阈值批量滞回/单调边界”首次大白话与 `动作遮蔽`“选中概率清零”严谨表述、润色 58.8s 自然第一人称口播稿；新增 2 张 2× Retina 高清图含第 10→11 步滑窗击穿 vs 锯齿波形与亚像素精确 Lab 01/腾讯账单柱图及四道防线蓝图，双裁判两轮 0 P0 / 0 P1 签收）
     9. `[DONE]` `00-interview-questions/Q03-long-term-memory-hygiene.md`（拆碎 260–340 字六层硬删与多 Agent 并发巨段、补齐“行级乐观锁为何拦不住跨行语义冲突”因果桥接与全部首次术语大白话、将口播压实润色至 `55.3s`；新增 2 张与 F03 清晰分工的 2× Retina 高清图含五道防线病灶映射流水线与并发三关拓扑，双裁判两轮 0 P0 / 0 P1 签收）
-    10. `[TODO]` `00-interview-questions/Q04-eval-and-attribution.md`（0 图 + 3×3 复习提纲 + 电报式口播重写）
+    10. `[DONE]` `00-interview-questions/Q04-eval-and-attribution.md`（拆碎 3×3 复习提纲与 250–300 字巨段、精准拆清 Shopify 30+ 候选团队严查与不同模型实跑集成测试归因、润色 `55.6s` 自然第一人称口播；新增 2 张 2× Retina 高清图含 4 大水分与 3×3 分层矩阵、两类 Oracle 归因树及精确 `90.00% : 10.00%` 类别不平衡横条，双裁判两轮 0 P0 / 0 P1 签收）
     11. `[TODO]` `00-interview-questions/Q05-background-agents-and-durable-harness.md`（0 图 + 嵌套文字防自审时序 + 拼贴段）
 - **中风险补图/去口播轻修（9 篇，文字底子扎实，核心补 1–2 张 PNG 具象图并清理非真题冗余口播）**：
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 高风险 #10 单篇返修（10/20，全仓返修过半、高风险队列仅剩最后 1 篇 `Q05`！）：[00-interview-questions/Q04-eval-and-attribution.md](00-interview-questions/Q04-eval-and-attribution.md)**（0 P0 / 0 P1，`55.6s` 自然第一人称口播）。① 彻底拆碎旧版 3×3 密集提纲与 250–300 字巨段，以“季度复盘汇报省 93% 词元、抽测 10 条 90% 准被三连问打穿”贯通全篇，保持 11 个概念与 `GLOSSARY.md` 11 对 11 严格双射，并顺畅打磨 `55.6s` 口播末句；② 在 `00-interview-questions/assets/` 新增 2 张 2× Retina 高清图：`q04-four-traps-and-3x3-matrix.png`（4 大自嗨水分卡片 + 3×3 分层验收矩阵 + 三线同台对照底栏）、`q04-oracle-ablation-and-judge-locks.png`（两类真值对照 `Oracle` 隔离排错树 + Anthropic 8.3% 消融 + 像素级精确 `90.00% : 10.00%` 类别不平衡废柴裁判陷阱 + 防失真三道锁与 `n=10 [49%, 94%]` 小样本护栏）。首轮裁判 A 直接给出 0 P0 PASS（7 项轻量排版/措辞 P1），裁判 B 精准拦下 1 项旧文遗留的 Shopify 归因 P0（将“团队严查 30+ 候选”与“控制面改用不同模型实跑集成测试”拆清，并提醒下篇 Q05 同步核查 L56）；原地修正并吸收全部 7 项 P1 重绘两图后，双裁判二轮均以 0 P0 / 0 P1 终审 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `Q04-eval-and-attribution.md` 与 2 张新配图交付链接，确认后推进高风险队列收官之战——**#11 `00-interview-questions/Q05-background-agents-and-durable-harness.md`**（同步纠偏裁判 B 顺手标出的 L56 Shopify 归因细节，并保留打磨 50–60s 自然口播）。
 
 - **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 高风险 #9 单篇返修（9/20，高频核心真题队列 2/4 完成！）：[00-interview-questions/Q03-long-term-memory-hygiene.md](00-interview-questions/Q03-long-term-memory-hygiene.md)**（0 P0 / 0 P1，`55.3s` 自然第一人称口播）。① 拆碎旧版 260–340 字双时间轴、六层硬删与多 Agent 并发巨段为清爽阶梯，补齐“行级乐观锁为何拦不住跨记录语义打架（两行记录版本号压根不碰头）”大白话桥接及首次术语释义（`向量库 / 双时间轴 / 语义近邻检索 / PG 数据库 / CAS / NLI`），保持 8 概念与 `GLOSSARY.md` 8 对 8 严格双射；② 在 `00-interview-questions/assets/` 新增 2 张与 `F03` 严格分工不重复的 2× Retina 高清图：`q03-five-defenses-anti-dirty-pipeline.png`（4 大病灶 → 五道防线带 `→` 箭头与病灶拦截映射流水线 + 四级真源金字塔 + 主被动边界与“写后 2 分钟开新窗”双通道补丁）、`q03-concurrency-and-hard-delete-guard.png`（多 Agent 并发写三关拓扑 + 轨 A/B 冲突软失效与隐私硬删分治 + 四项长稳验真指标）。首轮裁判 B 直接给出 0 P0 PASS（2 项轻量 P1），裁判 A 精准拦下 5 项 P0（图 1 孤字折行与“反覆写”错词、行锁跨行盲区因果桥接、首次术语大白话、追问 3 四项指标拆回 `①②③④` 及图 2 标题“三大硬核难点”对齐）；合并修复重绘两图并将口播精准打磨至 `CN=226, est=55.3s` 后，双裁判二轮均以 0 P0 / 0 P1 终审 PASS，全仓 CI 0 报错通过。

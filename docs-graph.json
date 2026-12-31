@@ -231,6 +231,8 @@
       ],
       "status": "verified",
       "outbound_links": [
+        "00-interview-questions/assets/q04-four-traps-and-3x3-matrix.png",
+        "00-interview-questions/assets/q04-oracle-ablation-and-judge-locks.png",
         "01-foundations/02-react-and-feedback-loop.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "01-foundations/GLOSSARY.md",
