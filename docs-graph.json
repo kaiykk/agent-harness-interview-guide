@@ -676,7 +676,12 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "01-foundations/02-react-and-feedback-loop.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/openai-harness-observability-and-boundaries.png",
+        "02-harness-core/assets/openai-harness-six-layers-and-linter.png",
+        "02-harness-core/cases/ramp-inspect-background-agent.md",
+        "02-harness-core/cases/stripe-minions-coding-agents.md",
+        "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
         "cross-model-verification",
@@ -741,6 +746,7 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-harness-core/README.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "04-tools-mcp-skills/README.md",
@@ -799,6 +805,7 @@
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
         "02-harness-core/README.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",
         "04-tools-mcp-skills/README.md",
@@ -1320,6 +1327,7 @@
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/02-react-and-feedback-loop.md",
+        "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
         "02-harness-core/cases/stripe-minions-coding-agents.md",
         "02-harness-core/papers/2606.20683-agent-harness-survey.md",

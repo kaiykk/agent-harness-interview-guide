@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；按用户确认顺序逐篇攻坚高风险队列（已完成 #1 `tencent-octop-memory.md`、#2 `ramp-inspect-background-agent.md`、#3 `stripe-minions-coding-agents.md`、#4 `2611.41417-no-reset-persistent-agents.md`） | `IN_PROGRESS (4/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险案例/论文 5/5 全部收官（`tencent-octop`、`ramp-inspect`、`stripe-minions`、`2611.41417`、`openai-harness`），即将进入底座与核心真题队列 | `IN_PROGRESS (5/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -65,7 +65,7 @@
     2. `[DONE]` `02-harness-core/cases/ramp-inspect-background-agent.md`（先跑 Step 0 源码探针核验闭源/开源 `OpenCode`/社区复刻边界；以“Slack 修结账页折扣按钮与精度 Bug”单一场景重写 0→1 阶梯、去 56s 冗余口播与客户端清单化、补 `tool.execute.before` 伪代码与推分支/开 PR 双令牌隔离拼图 + 2 张 2× Retina 高清图 + 3 张追问应答卡，双裁判 0 P0 / 0 P1 签收）
     3. `[DONE]` `02-harness-core/cases/stripe-minions-coding-agents.md`（Step 0 探针核实内部闭源 + 2024 年底 fork 自开源 `Goose`；以 `billing/refund_tax.rb` 单任务演练重建 0→1 阶梯与 15 行 `Blueprints` 混合编排教学伪代码、去 57s 冗余口播与工具名堆砌 + 2 张 2× Retina 高清图含真拓扑“围墙 × 漏斗 × 双闸门” + 3 张追问应答卡，双裁判 0 P0 / 0 P1 签收）
     4. `[DONE]` `02-harness-core/papers/2611.41417-no-reset-persistent-agents.md`（Step 0 源码探针从官方项目页核实开源 `swebench-pro-sequential` + `meta-agents-research-environments` 两套评测仓、27K 训练集与权重闭源；拆碎 380 字 `Seq-RL` 巨段并补教学伪代码、去 55s 电报口播与外榜堆砌 + 2 张 2× Retina 真数据图表与 `Seq-RL` 拓扑图 + 3 张追问卡，双裁判 0 P0 / 0 P1 签收）
-    5. `[TODO]` `02-harness-core/cases/openai-harness-engineering.md`（六层依赖藏折叠区 + 缺 Linter 自愈真实报错样例 + 0 图 + 去口播）
+    5. `[DONE]` `02-harness-core/cases/openai-harness-engineering.md`（Step 0 探针核实百万行产品仓与自定义 Linter 闭源、底层 `openai/codex` CLI 开源；以构造看板排障案例重写三套机关、将六层单向依赖提入正文并补 `[ARCH-01]` 自愈报错样例、去 57s 电报口播 + 2 张 2× Retina 高清拓扑图含统一向左 `import` 语义箭头 + 3 张追问卡，双裁判 0 P0 / 0 P1 签收，**高风险案例/论文 5/5 全部收官！**）
   - 底座与核心真题（6 篇）：
     6. `[TODO]` `01-foundations/01-four-paradigms-and-six-layers.md`（简陋 ASCII + 单条 320 字甩 9 概念 → 换 2 张 PNG + 强拆巨段）
     7. `[TODO]` `01-foundations/03-memory-architecture-and-eval.md`（0 图 + 八大基准 280 字文献墙 → 补 2 张 PNG + 降密）
@@ -77,6 +77,10 @@
   - `[TODO]` `01-foundations/02-react-and-feedback-loop.md`、`00-interview-questions/Q01-model-vs-harness-bottleneck.md`、`02-harness-core/papers/2606.20683-agent-harness-survey.md`、`02-harness-core/cases/anthropic-long-running-harness.md`、`02-harness-core/cases/multi-agent-vs-single-agent-debate.md`、`05-eval-and-observability/cases/shopify-dispatch-security-harness.md`、`03-memory-and-context/cases/tencent-mur-context-compaction.md`、`03-memory-and-context/cases/manus-context-engineering.md`、`03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 高风险 #5 单篇返修（5/20，第一梯队高风险案例/论文 5/5 全部收官！）：[02-harness-core/cases/openai-harness-engineering.md](02-harness-core/cases/openai-harness-engineering.md)**（0 P0 / 0 P1）。① Step 0 源码探针确认百万行内部 Beta 仓与自定义检查脚本闭源、底层 `openai/codex` CLI 开源；② 以“内部看板首屏超 2 秒且筛选按钮偶发白屏”构造场景串通三套机关，把原藏在折叠区的六层单向依赖（`Types → Config → Repo → Service → Runtime → UI` + `Providers`）提入正文，补齐 `[ARCH-01]` 自愈式自定义 Linter 报错样例，去掉 57s 冗余电报口播并新增 35 秒白板开场 + 3 张追问卡；③ 渲染并逐像素验收 2 张 2× Retina 高清拓扑图（`openai-harness-observability-and-boundaries.png` 4 步双眼自测演练图、`openai-harness-six-layers-and-linter.png` 统一向左 `import` 依赖拓扑图）。首轮双裁判精准拦下两图编号倒置、图 1 偏文字墙与图 2 绿/红箭头同向异义 3 项硬伤 P0；彻底重构图 1、按方案 A 统一图 2 全图 `import` 箭头语义并拆齐三套机关后，二轮双裁判均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报高风险案例/论文 5/5 收官喜讯与 `openai-harness-engineering.md` 交付链接，确认后进入第二梯队高风险底座与面试真题第一篇 **#6 `01-foundations/01-four-paradigms-and-six-layers.md`**。
 
 - **2026-12-31 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 高风险 #4 单篇返修（4/20）：[02-harness-core/papers/2611.41417-no-reset-persistent-agents.md](02-harness-core/papers/2611.41417-no-reset-persistent-agents.md)**（0 P0 / 0 P1）。① Step 0 源码探针直查官方项目主页 `romainfrog.github.io/no-reset/`，核实官方已开源 `RomainFrog/swebench-pro-sequential` 与 `facebookresearch/meta-agents-research-environments` 两套连续评测基准与外壳，但 27K 人工训练场景与 `Seq-RL` 权重未公开；② 彻底拆碎旧版 380 字 `Seq-RL` 巨段与外榜堆砌，补齐带末题边界自洽的教学伪代码、去掉 55s 冗余电报口播，新增 35 秒白板总览与 3 张追问卡；③ 渲染并逐像素验收 2 张 2× Retina 真数据柱图与 `Seq-RL` 拓扑图（`2611.41417-no-reset-divergence-and-window.png`、`2611.41417-seq-rl-pipeline-and-transfer.png`）。裁判 A 首轮即以 0 P0 PASS；裁判 B 逐像素验准全部柱长（误差 ≤1 px）并精准抓出教学伪代码 2 项 P0（`i=5` 末题空切片违背 `R_N=r_N` 与“25% 成功率”反写成“25% 失败残留”）；原地修正并补齐双方 P1 释义后，双裁判 0 P0 / 0 P1 签收，全仓 CI 0 报错通过。
