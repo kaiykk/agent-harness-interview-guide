@@ -110,6 +110,8 @@
       ],
       "status": "verified",
       "outbound_links": [
+        "00-interview-questions/assets/q02-four-defenses-pipeline.png",
+        "00-interview-questions/assets/q02-sliding-vs-hysteresis-kv-cache.png",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
         "02-harness-core/cases/anthropic-long-running-harness.md",
