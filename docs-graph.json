@@ -189,6 +189,7 @@
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "03-memory-and-context/README.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
@@ -254,6 +255,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/03-memory-architecture-and-eval.md",
         "02-harness-core/papers/2611.41417-no-reset-persistent-agents.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
@@ -317,6 +319,7 @@
       ],
       "inbound_links": [
         "00-interview-questions/INDEX.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
         "02-harness-core/README.md",
         "02-harness-core/cases/claude-vs-codex-goal-mode.md",
         "02-harness-core/cases/multi-agent-vs-single-agent-debate.md",
@@ -356,7 +359,12 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
+        "00-interview-questions/Q03-long-term-memory-hygiene.md",
+        "00-interview-questions/Q04-eval-and-attribution.md",
+        "00-interview-questions/Q05-background-agents-and-durable-harness.md",
         "01-foundations/GLOSSARY.md",
+        "01-foundations/assets/four-paradigms-evolution-map.png",
+        "01-foundations/assets/harness-six-layers-coupling.png",
         "02-harness-core/cases/anthropic-long-running-harness.md",
         "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",
@@ -365,6 +373,7 @@
         "03-memory-and-context/cases/manus-context-engineering.md",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
+        "03-memory-and-context/repos/octop-memory.md",
         "05-eval-and-observability/cases/shopify-dispatch-security-harness.md"
       ],
       "glossary_body_refs": [
@@ -1276,6 +1285,7 @@
         "00-interview-questions/INDEX.md",
         "00-interview-questions/Q03-long-term-memory-hygiene.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
+        "01-foundations/01-four-paradigms-and-six-layers.md",
         "03-memory-and-context/README.md",
         "03-memory-and-context/cases/tencent-octop-memory.md",
         "03-memory-and-context/repos/README.md",
