@@ -1136,6 +1136,8 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
+        "03-memory-and-context/assets/tencent-mur-cloud-architecture-and-boundaries.png",
+        "03-memory-and-context/assets/tencent-mur-langfuse-crash-and-four-tiers.png",
         "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md"
       ],
       "glossary_body_refs": [
