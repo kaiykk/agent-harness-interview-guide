@@ -550,7 +550,9 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/anthropic-cross-generation-evolution.png",
+        "02-harness-core/assets/anthropic-triad-loop-and-boundaries.png"
       ],
       "glossary_body_refs": [
         "ablation",
