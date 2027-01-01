@@ -1343,7 +1343,9 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q04-eval-and-attribution.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/GLOSSARY.md",
+        "05-eval-and-observability/assets/shopify-ai-native-appsec-governance.png",
+        "05-eval-and-observability/assets/shopify-dispatch-pipeline-and-oracle.png"
       ],
       "glossary_body_refs": [
         "context-partitioning",
