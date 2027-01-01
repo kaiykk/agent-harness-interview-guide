@@ -658,7 +658,9 @@
       "outbound_links": [
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q05-background-agents-and-durable-harness.md",
-        "01-foundations/GLOSSARY.md"
+        "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/multi-agent-cost-and-decision-tree.png",
+        "02-harness-core/assets/multi-agent-read-write-split-and-three-patterns.png"
       ],
       "glossary_body_refs": [
         "context-rot",
