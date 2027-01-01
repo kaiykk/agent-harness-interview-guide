@@ -864,6 +864,8 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "01-foundations/01-four-paradigms-and-six-layers.md",
         "01-foundations/GLOSSARY.md",
+        "02-harness-core/assets/2606.20683-survey-map-and-boundaries.png",
+        "02-harness-core/assets/2606.20683-three-mechanisms-anatomy.png",
         "02-harness-core/cases/anthropic-long-running-harness.md",
         "02-harness-core/cases/openai-harness-engineering.md",
         "02-harness-core/cases/ramp-inspect-background-agent.md",

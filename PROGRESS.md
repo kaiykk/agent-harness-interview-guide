@@ -11,7 +11,7 @@
 | **M1.7 · 核心文档按 v2 标准逐篇翻新（16 篇）** | 按优先级逐个翻新 `Q01–Q05`（5 篇）→ 大厂实战案例（8 篇）→ 底层坐标系（3 篇），每篇独立双裁判过关再提交 | `DONE` | `INDEPENDENTLY_VERIFIED` |
 | **M1.8 · 顶层主题域架构重构（Domain-First）** | 升级为 `00–07` 八大顶层目录（6 大业务主题域 × `papers/cases/repos/labs` 统一四格），全量无损迁移 183 处链接并升级 `verify_handbook.py` 支持 `topic` 图谱 | `DONE` | `LOCALLY_VERIFIED` |
 | **M1.9 · Wave 1 五篇专题扩充（多智能体 / 持久循环 / DeepSeek Harness）** | 1. 多智能体论战正反合（`DONE`）→ 2. Claude/Codex `/goal` 与 GPT-6.3 Astra Persistent 工程对比（`DONE`）→ 3. `arXiv:2611.41417` No Reset 论文（`DONE`）→ 4. `arXiv:2608.25512` Cordis 原论文（`DONE`）→ 5. `deepseek-harness` 真源码剖析（`DONE`） | `DONE (5/5)` | `INDEPENDENTLY_VERIFIED` |
-| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险必返修 **11/11** 全部收官；中风险轻修已完成 **2/9**（`Q01`、`F02`，**全仓 5/5 核心真题 `Q01–Q05` 与 3/3 底层坐标系 `F01–F03` 已 100% 升级 0→1 + 高清配图版！**），剩余 7 篇中风险持续推进中 | `IN_PROGRESS (13/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
+| **M1.10 · 全仓 23 篇 Ring-4 深度体检与存量 0→1 补图返修** | 3 路独立审计全量扫完 23 篇（3 篇标杆 / 11 篇高风险 / 9 篇中风险）；已固化 6 类病灶（含 Step 0 源码探针）与 7 步纠偏 SOP 至仓库 `AGENTS.md` 与全局 Skill 记忆；高风险必返修 **11/11** 全部收官；中风险轻修已完成 **3/9**（`Q01`、`F02`、`2606.20683`，**全仓 5/5 真题、3/3 底座与 3/3 论文已 100% 升级 0→1 + 高清配图版！**），剩余 6 篇中风险（5 篇经典案例 + 1 篇 Lab）持续推进中 | `IN_PROGRESS (14/20 FIXED)` | `INDEPENDENTLY_VERIFIED` |
 | **M2 · 源码剖析与实验扩展** | `octop-memory` 真源码剖析与五大流派横评（`DONE`，清零 `Q03` 薄证据提示）；服务器侧 `mini-SWE-agent` + Lab 02（`PENDING`） | `IN_PROGRESS` | `INDEPENDENTLY_VERIFIED` |
 
 ## M1.7 逐篇翻新优先级队列（严格单篇闭环，禁止批产）
@@ -76,7 +76,7 @@
 - **中风险补图/去口播轻修（9 篇，文字底子扎实，核心补 1–2 张 PNG 具象图并清理非真题冗余口播）**：
   12. `[DONE]` `00-interview-questions/Q01-model-vs-harness-bottleneck.md`（保留并打磨 `56.6s` 自然口播、补齐首次术语大白话与 16/16 双向证据链；新增 2 张 2× Retina 高清图含 13 根误差 `≤0.04 px` 的同模型实证柱图与四大耦合决策场景+两步落地地图，双裁判两轮 0 P0 / 0 P1 签收，**全仓 5/5 核心真题 Q01–Q05 100% 视觉收官！**）
   13. `[DONE]` `01-foundations/02-react-and-feedback-loop.md`（撤除旧 ASCII 框图、拆顺长段、修正 OpenAI 单向反向依赖口径与补齐 30 秒白板总导航 + 2 句直球追问；新增 2 张 2× Retina 高清图含 11 点最大误差 `0.048 px` 的 `0.95^k` 衰减曲线与零交叉汇流三层验证阶梯图，双裁判两轮 0 P0 / 0 P1 签收，**全仓 3/3 底层坐标系 `F01–F03` 100% 视觉收官！**）
-  14. `[TODO]` `02-harness-core/papers/2606.20683-agent-harness-survey.md`
+  14. `[DONE]` `02-harness-core/papers/2606.20683-agent-harness-survey.md`（Step 0 探针核实官方配套文献索引仓 `ggjy/Awesome-Agent-Engineering`；补齐帕累托/消融/词元 0→1 白话与 30 秒开场 + 2 句直球追问、清理 `单一真源页`/`80K` 元视角词；新增 2 张 2× Retina 高清图含误差 `0.000 px` 零基线柱图与误差 `≤0.048 px` 的 `Terminal-Bench 2.0` 二维帕累托散点图及四阶段×六层×三边界总图，双裁判两轮 0 P0 / 0 P1 签收，**全仓 3/3 论文 100% 视觉收官！**）
   15. `[TODO]` `02-harness-core/cases/anthropic-long-running-harness.md`
   16. `[TODO]` `02-harness-core/cases/multi-agent-vs-single-agent-debate.md`
   17. `[TODO]` `05-eval-and-observability/cases/shopify-dispatch-security-harness.md`
@@ -85,6 +85,10 @@
   20. `[TODO]` `03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/README.md`
 
 ## 交接日志
+
+- **2027-01-01 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
+  - **完成 M1.10 中风险 #14 单篇轻修（14/20，全仓 3/3 论文、3/3 底座、5/5 真题全部 100% 视觉升级收官！）：[02-harness-core/papers/2606.20683-agent-harness-survey.md](02-harness-core/papers/2606.20683-agent-harness-survey.md)**（0 P0 / 0 P1，`type: paper` 无冗余口播）。① Step 0 探针核实论文官方配套文献索引仓 `ggjy/Awesome-Agent-Engineering`（不含可执行运行时代码，数据汇总自公开榜单与各开源脚手架原论文）并写入开篇边界栏；② 清理元视角词（`单一真源页`、`80K`、`本仓库`），补齐 `帕累托权衡路径`、`消融实验`、`词元（Token）`、`扩展思考`、`测试时算力扩展` 首次白话解释及第 4 节 30 秒白板开场 + 2 句直球追问，保持 5 对 5 `GLOSSARY.md` 严密双射；③ 在 `02-harness-core/assets/` 新增 2 张 2× Retina 高清图：`2606.20683-three-mechanisms-anatomy.png`（Llama 3.1 `4.4×` 缩放顶栏 + 3 组核心机制解剖，含 5 根 `0.000 px` 零基线柱图与 4 点误差 `≤0.048 px` 的 `Terminal-Bench 2.0` 二维帕累托散点图）、`2606.20683-survey-map-and-boundaries.png`（四阶段 × 六层收纳柜全局导航 + 3 条硬边界 + 两条防追打红线）。首轮裁判 B 直接以 0 P0 PASS 签收（2 项四舍五入与图例框留白 P1），裁判 A 精准拦下图 1 `多候筛选`、正文元视角词与 `帕累托` 缺白话 3 项 P0 及 6 项 P1；合并修复重绘两图后，裁判 A 二轮签发 0 P0 / 0 P1 PASS，全仓 CI 0 报错通过。
+  - **下一步原子动作**：向用户汇报 `2606.20683-agent-harness-survey.md` 与 **全仓 3/3 论文视觉收官** 交付链接，确认后推进中风险剩余 6 篇的首篇经典案例 **#15 `02-harness-core/cases/anthropic-long-running-harness.md`**（补齐 2 张 2× Retina 高清图并移除旧版 58.3s 电报口播）。
 
 - **2027-01-01 [agy + Upgraded 0→1 Dual Evaluators Round 1 & Round 2] INDEPENDENTLY_VERIFIED**：
   - **完成 M1.10 中风险 #13 单篇轻修（13/20，全仓 3/3 底层坐标系 `F01–F03` 与 5/5 核心真题 `Q01–Q05` 全部 100% 视觉升级收官！）：[01-foundations/02-react-and-feedback-loop.md](01-foundations/02-react-and-feedback-loop.md)**（0 P0 / 0 P1，`type: foundation` 无冗余口播）。① 彻底撤除旧版 ASCII 框图、拆碎 220–260 字长条目为清爽阶梯，保持 7 对 7 `GLOSSARY.md` 严密双射，并补齐第 5 节 30 秒面试白板总导航与 2 句直球追问口径；② 在 `01-foundations/assets/` 新增 2 张 2× Retina 高清总图：`react-evolution-and-three-walls.png`（以“修线上订单接口 HTTP 500 报错”贯通 ReAct 三代演进 + 11 点经裁判 B 复算最大误差 `0.0484 px` 的 `0.95^k` 精确衰减曲线与 `80%–90%+` 目标区间带 + 三堵硬墙）、`three-layer-verification-and-guardrails.png`（零交叉汇流回流通道 + 成本梯度三层外部验证阶梯含第 2 层对称双分支与第 3 层 `✓ 通过 → 放行交付` 终态徽章 + 3 条生产护栏）。首轮裁判 A 精准拦下图 2 第 2 层左分支缺标签与左侧回流线穿框/交叉 2 项 P0 及 5 项 P1，裁判 B 精准抓出正文 L60 遗留的 OpenAI 分层依赖方向偏差 1 项 P0（改为严禁底层越界反向引用高层，与 `openai-harness-engineering.md` 及护栏 2 100% 对齐）及 Anthropic DAW 空壳按钮表述收紧等 2 项 P1；合并修复重构图 2 汇流回流架构后，双裁判二轮均以 0 P0 / 0 P1 签发 PASS，全仓 CI 0 报错通过。
