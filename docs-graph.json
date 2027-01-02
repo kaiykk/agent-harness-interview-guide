@@ -1080,6 +1080,8 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
+        "03-memory-and-context/assets/manus-production-boundaries-and-evolution.png",
+        "03-memory-and-context/assets/manus-six-principles-and-kv-economics.png",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md"
       ],
       "glossary_body_refs": [
