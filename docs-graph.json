@@ -1244,10 +1244,15 @@
         "00-interview-questions/Q01-model-vs-harness-bottleneck.md",
         "00-interview-questions/Q02-kv-cache-and-compaction.md",
         "01-foundations/GLOSSARY.md",
+        "03-memory-and-context/assets/lab01-177step-context-and-cost-curves.png",
+        "03-memory-and-context/assets/lab01-cost-breakdown-and-ttl-sensitivity.png",
         "03-memory-and-context/cases/manus-context-engineering.md",
-        "03-memory-and-context/cases/tencent-mur-context-compaction.md"
+        "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "03-memory-and-context/labs/lab01-kv-cache-sliding-vs-monotonic/run_lab.py"
       ],
       "glossary_body_refs": [
+        "kv-cache",
+        "monotonic-boundary",
         "stub",
         "ttl"
       ],
@@ -1258,6 +1263,7 @@
         "00-interview-questions/Q04-eval-and-attribution.md",
         "03-memory-and-context/README.md",
         "03-memory-and-context/cases/tencent-mur-context-compaction.md",
+        "PROGRESS.md",
         "README.md"
       ]
     },
